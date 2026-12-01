@@ -7,32 +7,32 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3116 |
-| dlaždice dřív (materiál + barva + hmotnost) | 695 |
-| dlaždice teď | 2057 |
-| nabídky spojené podle EAN | 98 |
-| z toho mezi obchody | 71 |
+| nabídky | 3108 |
+| dlaždice dřív (materiál + barva + hmotnost) | 694 |
+| dlaždice teď | 2051 |
+| nabídky spojené podle EAN | 99 |
+| z toho mezi obchody | 72 |
 | skupiny EAN mezi obchody spojené / nespojené | 33 / 8 |
 | skupiny EAN spojené | 46 |
 | skupiny EAN viděné a nespojené | 9 |
-| nabídky na společné dlaždici v jednom obchodě | 1315 |
+| nabídky na společné dlaždici v jednom obchodě | 1310 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 986 |
+| nabídky v revizi | 984 |
 | značky před aliasem / po aliasu | 40 / 38 |
-| materiály před aliasem / po aliasu | 48 / 47 |
+| materiály před aliasem / po aliasu | 47 / 46 |
 | barvy před aliasem / po aliasu | 68 / 68 |
 
 ## Důvody revize
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 718 |
-| missing-color | 283 |
+| missing-diameter | 716 |
+| missing-color | 284 |
 | missing-material | 66 |
 | ean-conflict | 18 |
 | ean-material-conflict | 16 |
-| form-param-disagrees | 9 |
+| form-param-disagrees | 8 |
 | ean-brand-conflict | 4 |
 | ean-weight-conflict | 2 |
 
@@ -55,7 +55,7 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla|zelená|1000`: 129 nabídek, 19 značek.
+Původní klíč `pla|zelená|1000`: 130 nabídek, 19 značek.
 - `offer:materialpro3d:PLA175LB1AGN` — 3DLabPrint · PLA · zelená · 1 kg · 1,75 mm · cívka (materialpro3d, PolyLight 1.0 LW PLA army green filament 1,75 mm 3DLabPrint 1 kg)
 - `ean:5904323179458` — 3DPower · PLA · zelená · 1 kg · cívka (3dfil, 3DPOWER | PLA | Zelená "Military" | 1.75mm | 1kg)
 - `offer:materialpro3d:PLA175AF1GN` — ABAFLEX · PLA · zelená · 1 kg · 1,75 mm · cívka (materialpro3d, PLA zelená 1 kg Abaflex 1,75 mm)

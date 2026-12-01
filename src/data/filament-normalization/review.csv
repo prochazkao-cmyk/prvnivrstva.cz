@@ -28,7 +28,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1181,3dfil,8594233085184,offer:3dfil:1181,missing-diameter,"BAMBU LAB | PLA Matte | Šedá ""popel"" | 1.75mm | 1kg | Refill"
 3dfil:1182,3dfil,8594233085191,offer:3dfil:1182,missing-diameter,"BAMBU LAB | PLA Matte | Béžová ""Desert Tan"" | 1.75mm | 1kg | Refill"
 3dfil:1183,3dfil,8594233085207,offer:3dfil:1183,form-param-disagrees|missing-diameter,"BAMBU LAB | PLA Matte | Žlutá ""citron"" | 1.75mm | 1kg"
-3dfil:1184,3dfil,8594233085214,offer:3dfil:1184,form-param-disagrees|missing-diameter,"BAMBU LAB | PLA Matte | Oranžová ""mandarinka"" | 1.75mm | 1kg"
 3dfil:1185,3dfil,8594233085221,offer:3dfil:1185,missing-diameter,"BAMBU LAB | PLA Matte | Růžová ""Sakura"" | 1.75mm | 1kg | Refill"
 3dfil:1186,3dfil,8594233085238,offer:3dfil:1186,missing-diameter,"BAMBU LAB | PLA Matte | Zelená ""tráva"" | 1.75mm | 1kg | Refill"
 3dfil:1187,3dfil,8594233085245,offer:3dfil:1187,missing-diameter,"BAMBU LAB | PLA Matte | Modrá ""Ice"" | 1.75mm | 1kg | Refill"
@@ -37,6 +36,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1192,3dfil,8594233085290,offer:3dfil:1192,missing-diameter,"BAMBU LAB | PLA Matte | Hnědá ""Dark"" | 1.75mm | 1kg | Refill"
 3dfil:1194,3dfil,8594233085313,offer:3dfil:1194,missing-diameter,"BAMBU LAB | PLA Matte | Modrá ""Dark"" | 1.75mm | 1kg | Refill"
 3dfil:1195,3dfil,8594233085320,offer:3dfil:1195,missing-diameter,"BAMBU LAB | PLA Matte | Černá ""Charcoal"" | 1.75mm | 1kg | Refill"
+3dfil:1253,3dfil,8594233085337,offer:3dfil:1253,missing-diameter,BAMBU LAB | ABS | Černá | 1.75mm | 1kg | Refill
 3dfil:1254,3dfil,8594233085344,offer:3dfil:1254,missing-diameter,BAMBU LAB | ABS | Bílá | 1.75mm | 1kg | Refill
 3dfil:1255,3dfil,8594233085351,offer:3dfil:1255,missing-diameter,BAMBU LAB | ABS | Červená | 1.75mm | 1kg | Refill
 3dfil:1256,3dfil,8594233085368,offer:3dfil:1256,missing-diameter,"BAMBU LAB | ABS | Zelená ""Bambu"" | 1.75mm | 1kg | Refill"
@@ -58,6 +58,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1282,3dfil,8594233082701,offer:3dfil:1282,missing-diameter,ERYONE | PLA Silk Macaron Rainbow | Mini Rainbow | 1.75mm | 1kg
 3dfil:1366,3dfil,8594233085412,offer:3dfil:1366,missing-color|missing-diameter,"BAMBU LAB | PLA Marble | Červená ""granite"" | 1.75mm | 1kg"
 3dfil:1367,3dfil,8594233085429,offer:3dfil:1367,missing-diameter,BAMBU LAB | PLA Silk+ | Titanová šedá | 1.75mm | 1kg | Spool
+3dfil:1375,3dfil,8594233085443,offer:3dfil:1375,missing-diameter,BAMBU LAB | PLA Glow | Zelená | 1.75mm | 1kg
 3dfil:1406,3dfil,8594233082725,offer:3dfil:1406,missing-diameter,ERYONE | PLA Silk Dual-color | Modrá-zelená | 1.75mm | 1kg
 3dfil:1407,3dfil,8594233082732,offer:3dfil:1407,missing-diameter,ERYONE | PLA Silk Triple-color | Červená - Zlatá - Fialová | 1.75mm | 1kg
 3dfil:1409,3dfil,8594233082756,offer:3dfil:1409,missing-diameter,ERYONE | PLA Silk Dual-color | Zlatá-modrá | 1.75mm | 1kg
@@ -85,7 +86,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1539,3dfil,5905143082591,offer:3dfil:1539,missing-diameter,3DPOWER | Pla Dual Silk | Zlatá-růžová | 1.75mm | 1kg
 3dfil:1541,3dfil,8594233087195,offer:3dfil:1541,missing-diameter,3DPOWER | Pla Dual Silk | Zelená-černá | 1.75mm | 1kg
 3dfil:1544,3dfil,8594233087225,offer:3dfil:1544,missing-diameter,3DPOWER | Pla Dual Silk | Červená-zlatá | 1.75mm | 1kg
-3dfil:1546,3dfil,5904323179427,offer:3dfil:1546,missing-diameter,3DPOWER | PLA | Stříbrná | 1.75mm | 1kg
 3dfil:1594,3dfil,8594233089571,offer:3dfil:1594,missing-diameter,"KEXCELLED | PLA Matte | K5M Béžová ""kraft"" | 1.75mm | 1kg"
 3dfil:1610,3dfil,8594233082923,offer:3dfil:1610,missing-diameter,ERYONE | Pla Silk Triple-color | Černá - Modrá - Fialová | 1.75mm | 1kg
 3dfil:1611,3dfil,8594233082930,offer:3dfil:1611,missing-diameter,ERYONE | Pla Silk Dual-color | Černá - Fialová | 1.75mm | 1kg
@@ -125,11 +125,9 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1912,3dfil,8594233080271,offer:3dfil:1912,missing-diameter,ZIRO | PLA | Bílá | 1.75mm | 1kg
 3dfil:1914,3dfil,8594233080295,offer:3dfil:1914,missing-color|missing-diameter,ZIRO | PLA | Azurová | 1.75mm | 1kg
 3dfil:1921,3dfil,8594233083388,offer:3dfil:1921,missing-diameter,ERYONE | Pla Silk | Tmavě zelená | 1.75mm | 1kg
-3dfil:1922,3dfil,8594233083395,offer:3dfil:1922,missing-diameter,ERYONE | Pla Silk | Bílá | 1.75mm | 1kg
 3dfil:1927,3dfil,8594233080080,offer:3dfil:1927,missing-diameter,ERYONE | TPU | Černá | 1.75mm | 1kg
 3dfil:1939,3dfil,8594233083470,offer:3dfil:1939,missing-diameter,ERYONE | Pla Matte | Dual Color - Žlutá-zelená (Shire) | 1.75mm | 1kg
 3dfil:1987,3dfil,8594233083562,offer:3dfil:1987,missing-diameter,ERYONE | Pla | Zelená | 1.75mm | 1kg
-3dfil:1990,3dfil,8594233080233,offer:3dfil:1990,missing-diameter,ERYONE | Pla Silk | Ultra Gold | 1.75mm | 1kg
 3dfil:2008,3dfil,8594233086679,offer:3dfil:2008,missing-color|missing-diameter,GEEETECH | TPU | Transparentní oranžová | 1.75mm | 1kg
 3dfil:2035,3dfil,8594233083609,offer:3dfil:2035,missing-diameter,ERYONE | Pla Silk | Dual-color | Zelená - červená | 1.75mm | 1kg
 3dfil:2047,3dfil,8594233087232,offer:3dfil:2047,missing-color|missing-diameter,3DPOWER | Pla Wood | Natural | 1.75mm | 1kg
@@ -175,7 +173,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:2246,3dfil,5904323179458,ean:5904323179458,missing-diameter,"3DPOWER | PLA | Zelená ""Military"" | 1.75mm | 1kg"
 3dfil:2257,3dfil,8594233086730,offer:3dfil:2257,missing-diameter,GEEETECH | Petg | Růžová | 1.75mm | 1kg
 3dfil:2263,3dfil,8594233086754,offer:3dfil:2263,missing-diameter,"GEEETECH | Petg | Modrá ""Water"" | 1.75mm | 1kg"
-3dfil:2267,3dfil,8594233083814,offer:3dfil:2267,missing-diameter,ERYONE | Pla Silk | Ultra Black | 1.75mm | 1kg
 3dfil:2278,3dfil,8594233081384,offer:3dfil:2278,missing-diameter,ELEGOO | PETG PRO | Olive green | 1.75mm | 1kg
 3dfil:2281,3dfil,8594233081391,offer:3dfil:2281,missing-diameter,ELEGOO | ASA | Black | 1.75mm | 1kg
 3dfil:2283,3dfil,8594233086785,offer:3dfil:2283,missing-diameter,GEEETECH | Pla | Zelená | 1.75mm | 1kg
@@ -254,7 +251,9 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:2868,3dfil,8594233086303,offer:3dfil:2868,missing-diameter,PROF. LAB | PLA Silk | Silver | 1.75mm | 1kg
 3dfil:2881,3dfil,8594233085726,offer:3dfil:2881,missing-diameter,BAMBU LAB | PLA Glow | Modrá | 1.75mm | 1kg
 3dfil:2905,3dfil,8594233084293,offer:3dfil:2905,missing-diameter,ERYONE | Pla+ filament High Speed | Tmavě hnědá | 1.75mm | 1kg
+3dfil:2917,3dfil,,offer:3dfil:2917,missing-diameter,AURAPOL | PLA | Summer Sky | 1.75mm | 1kg
 3dfil:2924,3dfil,8594233085764,offer:3dfil:2924,form-param-disagrees|missing-diameter,"BAMBU LAB | PLA BASIC | Zelená ""jmelí"" | 1.75mm | 1kg | Spool"
+3dfil:2941,3dfil,5906269965355,offer:3dfil:2941,missing-diameter,NEBULA | PETG | Carbon Black | 1.75mm | 1kg
 3dfil:2942,3dfil,5906269965409,offer:3dfil:2942,missing-diameter,NEBULA | PETG | Chocolate Brown | 1.75mm | 1kg
 3dfil:2943,3dfil,5906269965508,ean:5906269965508,missing-diameter,NEBULA | PETG | Gray | 1.75mm | 1kg
 3dfil:2944,3dfil,5906269965553,offer:3dfil:2944,missing-diameter,NEBULA | PETG | Iron Gray | 1.75mm | 1kg
@@ -274,7 +273,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3024,3dfil,8594233081933,offer:3dfil:3024,missing-diameter,ELEGOO | ABS | Šedá | 1.75mm | 1kg
 3dfil:3046,3dfil,8594233084309,offer:3dfil:3046,missing-diameter,ERYONE | TPU | 85A | Černá | 1.75mm | 1kg
 3dfil:3049,3dfil,8594233084316,offer:3dfil:3049,missing-diameter,ERYONE | ASA CF | Černá | 1.75mm | 1kg
-3dfil:3054,3dfil,8594233085832,offer:3dfil:3054,missing-diameter,BAMBU LAB | TPU 90A | Grape Jelly | 1.75mm | 1kg
+3dfil:3053,3dfil,8594233085825,offer:3dfil:3053,missing-color|missing-diameter,BAMBU LAB | TPU 90A | Černá | 1.75mm | 1kg
 3dfil:3055,3dfil,8594233085849,offer:3dfil:3055,missing-diameter,BAMBU LAB | TPU 90A | Cocoa Brown | 1.75mm | 1kg
 3dfil:3064,3dfil,8594233080752,offer:3dfil:3064,missing-diameter,ZIRO | TPU | Flex Rainbow | 1.75mm | 0.8kg - 3dfil.cz
 3dfil:3065,3dfil,8594233080769,offer:3dfil:3065,missing-diameter,ZIRO | TPU | Flex Candy | 1.75mm | 0.8kg - 3dfil.cz
@@ -295,7 +294,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3118,3dfil,8594233085870,offer:3dfil:3118,missing-diameter,BAMBU LAB | ASA | Zelená | 1.75mm | 1kg | Spool
 3dfil:3119,3dfil,8594233085887,offer:3dfil:3119,missing-diameter,BAMBU LAB | PLA BASIC | Černá | 1.75mm | 1kg | Spool
 3dfil:3137,3dfil,5906269965508,ean:5906269965508,missing-diameter,NEBULA | PETG | Arctic Silver | 1.75mm | 1kg
-3dfil:3145,3dfil,8594233087355,offer:3dfil:3145,missing-diameter,Creality | PLA Glow | Hyper Luminuous Green | 1.75mm | 1kg
 3dfil:3146,3dfil,8594233087362,offer:3dfil:3146,missing-diameter,Creality | PLA Glow | Hyper Luminuous Blue | 1.75mm | 1kg
 3dfil:3147,3dfil,8594233087379,offer:3dfil:3147,missing-diameter,Creality | PLA Glow | Hyper Luminuous Yellow | 1.75mm | 1kg
 3dfil:3160,3dfil,8594233087331,offer:3dfil:3160,missing-diameter,3DPOWER | Hyper PA6 | Ink Black (Černá) | 1.75mm | 0.5kg
@@ -319,6 +317,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3262,3dfil,8594233085917,offer:3dfil:3262,missing-diameter,BAMBU LAB | PLA Silk+ | Champagne | 1.75mm | 1kg | Spool
 3dfil:3270,3dfil,8594233085931,offer:3dfil:3270,missing-color|missing-diameter,BAMBU LAB | PLA Silk+ | Rose Gold | 1.75mm | 1kg | Spool
 3dfil:3271,3dfil,8594233085948,offer:3dfil:3271,missing-diameter,"BAMBU LAB | PLA Matte | Fialová ""Plum"" | 1.75mm | 1kg | Refill"
+3dfil:3285,3dfil,8594233082183,offer:3dfil:3285,missing-diameter,ELEGOO | PETG-GF | Grey | 1.75mm | 1kg
 3dfil:3286,3dfil,8594233082190,offer:3dfil:3286,missing-diameter,ELEGOO | PETG-GF | White | 1.75mm | 1kg
 3dfil:3287,3dfil,8594233082206,offer:3dfil:3287,missing-diameter,ELEGOO | PETG-GF | Black | 1.75mm | 1kg
 3dfil:3296,3dfil,8594233082220,offer:3dfil:3296,missing-diameter,ELEGOO | PETG Pro | Light Blue | 1.75mm | 1kg
@@ -385,7 +384,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3540,3dfil,5905143082195,offer:3dfil:3540,missing-diameter,3DPOWER | Hyper PA6 | Natural | 1.75mm | 0.5kg
 3dfil:3612,3dfil,5905143083574,offer:3dfil:3612,missing-diameter,3DPOWER | PETG | Select Černá | 1.75mm | 1kg
 3dfil:3614,3dfil,5905143083567,offer:3dfil:3614,missing-diameter,3DPOWER | PETG | Select Šedá | 1.75mm | 1kg
-3dfil:3616,3dfil,8594233088017,offer:3dfil:3616,missing-diameter,"PROF. LAB | PETG | Modrá ""Ocean"" | 1.75mm | 1kg"
 3dfil:3617,3dfil,8594233088024,offer:3dfil:3617,missing-diameter,PROF. LAB | PETG | MATTE Modrá | 1.75mm | 1kg
 3dfil:3618,3dfil,8594233088031,offer:3dfil:3618,missing-diameter,PROF. LAB | PETG | MATTE Červená | 1.75mm | 1kg
 3dfil:3633,3dfil,5905143082423,offer:3dfil:3633,missing-diameter,3DPOWER | Hyper PA6-CF15 | Ink Black (Černá) | 1.75mm | 0.5kg
@@ -437,6 +435,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3829,3dfil,8594233088482,offer:3dfil:3829,missing-diameter,BAMBU LAB | ABS | Stříbrná | 1.75mm | 1kg | Spool
 3dfil:3830,3dfil,5903707922239,ean:5903707922239,missing-diameter,PROF. LAB | ASA | Bílá | 1.75mm | 1kg
 3dfil:3831,3dfil,5906269969025,offer:3dfil:3831,missing-diameter,NEBULA | PETG | Pink | 1.75mm | 1kg
+3dfil:3833,3dfil,8594233088499,offer:3dfil:3833,missing-diameter,BAMBU LAB | PLA Pure | Absolute Black | 1.75mm | 1kg | Refill
 3dfil:3834,3dfil,8594233088529,offer:3dfil:3834,missing-diameter,BAMBU LAB | PLA Pure | Baby Blue | 1.75mm | 1kg | Refill
 3dfil:3835,3dfil,8594233088512,offer:3dfil:3835,missing-diameter,BAMBU LAB | PLA Pure | Apricot | 1.75mm | 1kg | Refill
 3dfil:3836,3dfil,8594233088536,offer:3dfil:3836,missing-diameter,BAMBU LAB | PLA Pure | Milky Pink | 1.75mm | 1kg | Refill
@@ -456,7 +455,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3966,3dfil,5904323179816,offer:3dfil:3966,missing-diameter,3DPOWER | PLA Silk | Stříbrná | 1.75mm | 1kg
 3dfil:3967,3dfil,5905143082157,offer:3dfil:3967,missing-diameter,3DPOWER | TPU | Tmavě modrá | 1.75mm | 0.5kg
 3dfil:3968,3dfil,8594233088598,offer:3dfil:3968,missing-diameter,BAMBU LAB | PLA-CF | Lava Gray | 1.75mm | 1kg | Spool
-3dfil:3969,3dfil,8594233088604,offer:3dfil:3969,missing-diameter,BAMBU LAB | TPU 90A | Quicksilver | 1.75mm | 1kg
 3dfil:3985,3dfil,5905143083604,offer:3dfil:3985,missing-diameter,3DPOWER | PETG | Select Stříbrná | 1.75mm | 1kg
 3dfil:399,3dfil,8594233082282,offer:3dfil:399,missing-diameter,ERYONE | PLA Silk | Růžová | 1.75mm | 1kg
 3dfil:3999,3dfil,8594233088659,offer:3dfil:3999,missing-color|missing-diameter,Polymaker | PLA Silk | PolyLite Rose Gold | 1.75mm | 1kg
@@ -466,7 +464,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4014,3dfil,8594233088703,offer:3dfil:4014,missing-diameter,Polymaker | PC-ABS | White | 1.75mm | 1kg
 3dfil:402,3dfil,8594233080226,offer:3dfil:402,missing-diameter,ERYONE | PLA Silk | Ultra Silver | 1.75mm | 1kg
 3dfil:4021,3dfil,8594233088734,offer:3dfil:4021,missing-diameter,Polymaker | PLA Matte | Panchroma Matte Pastel Peanut | 1.75mm | 1kg
-3dfil:4027,3dfil,8594233088741,offer:3dfil:4027,missing-diameter,BAMBU LAB | TPU For AMS | Žlutá | 1.75mm | 1kg | Spool
 3dfil:4028,3dfil,8594233088758,offer:3dfil:4028,missing-diameter,BAMBU LAB | ABS | Bílá | 1.75mm | 1kg | Spool
 3dfil:403,3dfil,8594233082312,offer:3dfil:403,missing-diameter,ERYONE | PLA Silk | Ultra Red | 1.75mm | 1kg
 3dfil:4030,3dfil,5903707923939,offer:3dfil:4030,ean-conflict|ean-material-conflict|missing-diameter,PROF. LAB | PETG-CF | Red | 1.75mm | 1kg
@@ -506,18 +503,16 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4167,3dfil,5905143081396,offer:3dfil:4167,missing-diameter,3DPOWER | PETG | Oranžová | 1.75mm | 1kg
 3dfil:417,3dfil,8594233082435,offer:3dfil:417,missing-diameter,ERYONE | PLA+ High Speed | Modrá | 1.75mm | 1kg
 3dfil:4171,3dfil,8594233089069,offer:3dfil:4171,form-param-disagrees|missing-diameter,BAMBU LAB | PETG Basic | Šedá | 1.75mm | 1kg | Spool
-3dfil:4173,3dfil,5903707918577,ean:5903707918577,missing-diameter,PROF. LAB | PETG | Růžová | 1.75mm | 1kg
+3dfil:4173,3dfil,5903707918577,offer:3dfil:4173,missing-diameter,PROF. LAB | PETG | Růžová | 1.75mm | 1kg
 3dfil:4174,3dfil,5903707924226,ean:5903707924226,missing-diameter,PROF. LAB | PETG | Grass Green | 1.75mm | 1kg
 3dfil:418,3dfil,8594233082442,offer:3dfil:418,missing-diameter,ERYONE | PLA+ High Speed | Černá | 1.75mm | 1kg
 3dfil:419,3dfil,8594233087102,offer:3dfil:419,missing-diameter,3DPOWER | ASA | Bílá | 1.75mm | 1kg
 3dfil:422,3dfil,5904323179502,offer:3dfil:422,missing-diameter,3DPOWER | PETG | Šedá | 1.75mm | 1kg
 3dfil:4239,3dfil,5906269969599,offer:3dfil:4239,missing-diameter,"NEBULA | ASA KEVLAR | Black | 1.75mm | 0,8kg"
 3dfil:424,3dfil,5904323179533,offer:3dfil:424,missing-diameter,3DPOWER | PETG | Světle modrá | 1.75mm | 1kg
-3dfil:4242,3dfil,5906269966697,offer:3dfil:4242,missing-diameter,NEBULA | TECH GLASS 807 | Natural | 1.75mm | 1kg
-3dfil:4243,3dfil,8594233089083,offer:3dfil:4243,missing-diameter,ELEGOO | ASA CF | Grey | 1.75mm | 1kg
 3dfil:4244,3dfil,8594233089090,offer:3dfil:4244,missing-diameter,ELEGOO | ASA CF | Sand | 1.75mm | 1kg
-3dfil:4245,3dfil,8594233089106,offer:3dfil:4245,missing-diameter,ELEGOO | ASA CF | Red | 1.75mm | 1kg
 3dfil:4246,3dfil,8594233089113,offer:3dfil:4246,missing-diameter,ELEGOO | ASA CF | Green | 1.75mm | 1kg
+3dfil:4248,3dfil,8594233089120,offer:3dfil:4248,missing-diameter,ELEGOO | PETG-CF | Red | 1.75mm | 1kg
 3dfil:425,3dfil,5904323179557,offer:3dfil:425,missing-diameter,3DPOWER | PETG | Červená | 1.75mm | 1kg
 3dfil:426,3dfil,5904323179564,offer:3dfil:426,missing-diameter,3DPOWER | PETG | Mint mátová | 1.75mm | 1kg
 3dfil:4263,3dfil,8594233089137,offer:3dfil:4263,missing-diameter,ELEGOO | PC-FR | Black | 1.75mm | 1kg
@@ -531,7 +526,9 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4285,3dfil,8594233089205,offer:3dfil:4285,missing-diameter,ERYONE | TPU | Skin | 1.75mm | 1kg
 3dfil:4286,3dfil,8594233089199,offer:3dfil:4286,missing-color|missing-diameter,ERYONE | TPU | Zelená transparent | 1.75mm | 1kg
 3dfil:4288,3dfil,8594233089229,offer:3dfil:4288,missing-diameter,ERYONE | Nylon (PA6) | Clear | 1.75mm | 1kg
+3dfil:4299,3dfil,5906269968462,offer:3dfil:4299,missing-diameter,"NEBULA | PLA Silk | Royal Gold | 1.75mm | 0,5kg"
 3dfil:430,3dfil,5904323179649,offer:3dfil:430,missing-diameter,3DPOWER | PETG | Béžová | 1.75mm | 1kg
+3dfil:4302,3dfil,5906269968516,offer:3dfil:4302,missing-diameter,"NEBULA | PLA Silk | Titanium Silver | 1.75mm | 0,5kg"
 3dfil:4305,3dfil,5906269967984,offer:3dfil:4305,missing-diameter,NEBULA | Nylon | PA12 CF15 Black (Černá) | 1.75mm | 0.5kg
 3dfil:4308,3dfil,8594233089311,offer:3dfil:4308,form-param-disagrees|missing-diameter,BAMBU LAB | PLA Pure | Absolute Black | 1.75mm | 1kg | Spool
 3dfil:431,3dfil,5904323179007,offer:3dfil:431,missing-diameter,3DPOWER | PLA | Bílá | 1.75mm | 1kg
@@ -543,6 +540,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4324,3dfil,8594233089281,offer:3dfil:4324,missing-diameter,ELEGOO | TPU 72D | Green | 1.75mm | 1kg
 3dfil:433,3dfil,5904323179038,offer:3dfil:433,missing-diameter,3DPOWER | PLA | Třešňová | 1.75mm | 1kg
 3dfil:4338,3dfil,8594233089335,offer:3dfil:4338,missing-diameter,BAMBU LAB | PETG Matte | Bílá | 1.75mm | 1kg | Spool
+3dfil:4339,3dfil,8594233089359,offer:3dfil:4339,missing-diameter,BAMBU LAB | PETG Matte | Černá | 1.75mm | 1kg | Spool
 3dfil:434,3dfil,5904323179045,ean:5904323179045,missing-diameter,3DPOWER | PLA | Žlutá | 1.75mm | 1kg
 3dfil:4340,3dfil,8594233089342,offer:3dfil:4340,missing-diameter,BAMBU LAB | PETG Matte | Šedá | 1.75mm | 1kg | Spool
 3dfil:4341,3dfil,8594233089366,offer:3dfil:4341,missing-diameter,BAMBU LAB | PETG Matte | Růžová | 1.75mm | 1kg | Spool
@@ -576,7 +574,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4437,3dfil,8594233087874,ean:8594233087874,missing-diameter,PROF. LAB | PETG | Copper | 1.75mm | 1kg
 3dfil:445,3dfil,5905143081372,offer:3dfil:445,missing-diameter,3DPOWER | PLA | Růžová | 1.75mm | 1kg
 3dfil:446,3dfil,5905143081433,offer:3dfil:446,missing-diameter,3DPOWER | PLA | Světle šedá | 1.75mm | 1kg
-3dfil:4464,3dfil,5906269965003,offer:3dfil:4464,missing-diameter,"NEBULA | ASA 301 | Black | 1.75mm | 0,5kg"
 3dfil:447,3dfil,5905143081921,offer:3dfil:447,missing-color|missing-diameter,3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg
 3dfil:4474,3dfil,8594233089878,offer:3dfil:4474,missing-diameter,NAGA | PEBA | Black | 1.75mm | 1kg
 3dfil:4475,3dfil,8594233089854,offer:3dfil:4475,missing-diameter,NAGA | TPU 95A | Purple | 1.75mm | 1kg
@@ -613,7 +610,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4594,3dfil,5903707922932,offer:3dfil:4594,ean-conflict|ean-material-conflict|missing-color|missing-diameter,PROF. LAB | PLA Wood | Maple Wood | 1.75mm | 1kg
 3dfil:4600,3dfil,8594233089885,offer:3dfil:4600,missing-diameter,NAGA | PEBA | White | 1.75mm | 1kg
 3dfil:4615,3dfil,8595749100040,offer:3dfil:4615,missing-diameter,ALTIKRA | TPU 85A | Oranžová lesklá | 1.75mm | 1kg
-3dfil:4620,3dfil,8594233089892,offer:3dfil:4620,missing-diameter,"BAMBU LAB | SUPPORT | PLA-PETG (Natur) | 1.75mm | 0,5kg | Spool"
+3dfil:4627,3dfil,8594233089908,offer:3dfil:4627,missing-diameter,"BAMBU LAB | SUPPORT | PVA | 1.75mm | 0,5kg | Spool"
 3dfil:4630,3dfil,,offer:3dfil:4630,missing-diameter,BAMBU LAB | PLA Pure | Pure White | 1.75mm | 1kg | Spool
 3dfil:4631,3dfil,8595749100057,offer:3dfil:4631,missing-diameter,ALTIKRA | TPU 85A | Červená lesklá | 1.75mm | 1kg
 3dfil:4632,3dfil,8595749100064,offer:3dfil:4632,missing-diameter,ALTIKRA | TPU 85A | Černá matná | 1.75mm | 1kg
@@ -632,10 +629,12 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4708,3dfil,8595749100101,offer:3dfil:4708,missing-diameter,BAMBU LAB | TPU 85A | Rose Beige/Flesh | 1.75mm | 1kg
 3dfil:4709,3dfil,5903707919130,offer:3dfil:4709,missing-diameter,PROF. LAB | PLA Silk | White | 1.75mm | 1kg
 3dfil:4726,3dfil,,offer:3dfil:4726,missing-diameter,ZIRO | TPU | Red 95A | 1.75mm | 0.8kg
-3dfil:4730,3dfil,,offer:3dfil:4730,missing-diameter,"BAMBU LAB | PLA BASIC | Hnědá ""kakao"" | 1.75mm | 1kg | Refill POŠKOZENÝ OBAL"
 3dfil:4731,3dfil,8594233082237,ean:8594233082237,missing-diameter,ELEGOO | PC | Transparent | 1.75mm | 1kg POŠKOZENÝ OBAL
 3dfil:4747,3dfil,8595749100088,offer:3dfil:4747,ean-brand-conflict|ean-conflict|ean-material-conflict|missing-diameter,BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Spool
+3dfil:4752,3dfil,8595749100125,offer:3dfil:4752,missing-diameter,BAMBU LAB | PLA Silk Multi Color | Dawn Radiance | 1.75mm | 1kg
+3dfil:4755,3dfil,8595749100118,offer:3dfil:4755,missing-diameter,"BAMBU LAB | PET-CF | Černá | 1.75mm | 0,5kg | Spool"
 3dfil:4756,3dfil,,offer:3dfil:4756,missing-diameter,BAMBU LAB | PLA Silk Multi Color | Dawn Radiance | 1.75mm | 1kg
+3dfil:4757,3dfil,,offer:3dfil:4757,missing-diameter,BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Refill
 3dfil:562,3dfil,5904323179793,offer:3dfil:562,missing-diameter,3DPOWER | PLA Silk | Fialová | 1.75mm | 1kg
 3dfil:568,3dfil,5904323179854,offer:3dfil:568,missing-diameter,3DPOWER | PLA Silk | Růžová | 1.75mm | 1kg
 3dfil:861,3dfil,8594233082534,offer:3dfil:861,missing-diameter,ERYONE | PLA Silk Triple-color | Červená - Žlutá - Modrá | 1.75mm | 1kg
@@ -653,7 +652,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:983,3dfil,8594233084583,offer:3dfil:983,missing-diameter,"BAMBU LAB | PLA BASIC | Zelená ""Bambu"" | 1.75mm | 1kg | Refill"
 3dfil:984,3dfil,8594233084590,offer:3dfil:984,missing-diameter,"BAMBU LAB | PLA BASIC | Zelená ""jmelí"" | 1.75mm | 1kg | Refill"
 3dfil:985,3dfil,8594233084606,offer:3dfil:985,missing-diameter,BAMBU LAB | PLA BASIC | Růžová | 1.75mm | 1kg | Refill
-3dfil:986,3dfil,8594233084613,offer:3dfil:986,missing-diameter,BAMBU LAB | PLA BASIC | Magenta | 1.75mm | 1kg | Refill
 3dfil:987,3dfil,8594233084620,offer:3dfil:987,missing-diameter,BAMBU LAB | PLA BASIC | Červená | 1.75mm | 1kg | Refill
 3dfil:988,3dfil,8594233084637,offer:3dfil:988,missing-diameter,BAMBU LAB | PLA BASIC | Fialová | 1.75mm | 1kg | Refill
 3dfil:989,3dfil,8594233084644,offer:3dfil:989,missing-diameter,BAMBU LAB | PLA BASIC | Cyan | 1.75mm | 1kg | Refill
@@ -689,7 +687,7 @@ filamenty-brno:FG-P159-E1,filamenty-brno,5903707922932,offer:filamenty-brno:FG-P
 filamenty-brno:FG-P182-E1,filamenty-brno,5903707923168,offer:filamenty-brno:FG-P182-E1,missing-color,"Filament Professional Lab PLA 1,75 mm 1 kg, Cihlová FG-P182-E1"
 filamenty-brno:FG-P184-E1,filamenty-brno,5903707923182,offer:filamenty-brno:FG-P184-E1,missing-color,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Krémová FG-P184-E1"
 filamenty-brno:FG-P209-E1,filamenty-brno,5903707923922,offer:filamenty-brno:FG-P209-E1,ean-conflict|ean-material-conflict,"Filament Professional Lab PETG+CF 1,75 mm 1 kg, Modrá FG-P209-E1"
-filamenty-brno:FG-P210-E1,filamenty-brno,5903707923939,shop:filamenty-brno:Professional%20Lab**PETG*%C4%8Derven%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PETG+CF 1,75 mm 1 kg, Červená FG-P210-E1"
+filamenty-brno:FG-P210-E1,filamenty-brno,5903707923939,offer:filamenty-brno:FG-P210-E1,ean-conflict|ean-material-conflict,"Filament Professional Lab PETG+CF 1,75 mm 1 kg, Červená FG-P210-E1"
 filamenty-brno:FG-P212-E1,filamenty-brno,5903707923953,offer:filamenty-brno:FG-P212-E1,ean-conflict|ean-material-conflict,"Filament Professional Lab PETG+CF 1,75 mm 1 kg, Zelená FG-P212-E1"
 filamenty-brno:FG-P98-E1,filamenty-brno,5903707920488,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný zlatě-černá FG-P98-E1"
 filamenty-brno:SUN-ABS-FR-PRIR,filamenty-brno,6933582316532,offer:filamenty-brno:SUN-ABS-FR-PRIR,missing-color,"Filament Sunlu ABS FR 1,75 mm 1 kg, Přírodní"
@@ -830,6 +828,7 @@ materialpro3d:PLA175SP05SEAD,materialpro3d,5903175651310,offer:materialpro3d:PLA
 materialpro3d:PLA175SP05SEAL,materialpro3d,5903175651327,offer:materialpro3d:PLA175SP05SEAL,missing-color,"PLA filament Stone Age Light 1,75 mm Spectrum 0,5 kg"
 materialpro3d:PLA175SP05TRD,materialpro3d,5903175651013,offer:materialpro3d:PLA175SP05TRD,missing-color,"PLA termosenzitivní filament Thermo Red 1,75 mm Spectrum 0,5 kg"
 materialpro3d:PLA175SP1AAGD,materialpro3d,5903175651396,offer:materialpro3d:PLA175SP1AAGD,missing-color,"PLA filament Aurora Gold 1,75 mm Spectrum 1 kg"
+materialpro3d:PLA175SP1GID,materialpro3d,5903175658005,offer:materialpro3d:PLA175SP1GID,missing-color,"PLA filament Glow in the Dark Yellowgreen 1,75 mm Spectrum 1 kg"
 materialpro3d:PLA175SP1PTE,materialpro3d,5903175657886,offer:materialpro3d:PLA175SP1PTE,missing-color,"PLA filament Pastel Turquoise 1,75 mm Spectrum 1 kg"
 materialpro3d:PLA175SP1RCU,materialpro3d,5903175657121,offer:materialpro3d:PLA175SP1RCU,missing-color,"PLA filament Rust Copper 1,75 mm Spectrum 1 kg"
 materialpro3d:PLA175SP1TRD,materialpro3d,5903175651358,offer:materialpro3d:PLA175SP1TRD,missing-color,"PLA termosenzitivní filament Thermo Red 1,75 mm Spectrum 1 kg"
@@ -915,7 +914,6 @@ materialpro3d:TIFSC1L01,materialpro3d,5903175652416,offer:materialpro3d:TIFSC1L0
 materialpro3d:TIFSCE101,materialpro3d,5903175659637,offer:materialpro3d:TIFSCE101,missing-material,"Filament Spectrum GreenyPro 1,75 mm DARK GREY 1 kg"
 materialpro3d:TIFSCE103,materialpro3d,5903175659644,offer:materialpro3d:TIFSCE103,missing-material,"Filament Spectrum GreenyPro 1,75 mm LIGHT GREY 1 kg"
 materialpro3d:TIFSCE104,materialpro3d,5903175659651,offer:materialpro3d:TIFSCE104,missing-material,"Filament Spectrum GreenyPro 1,75 mm ULTRAMARINE BLUE 1 kg"
-materialpro3d:TIFSCE120,materialpro3d,5905991400516,offer:materialpro3d:TIFSCE120,missing-color,"Filament Spectrum PLA Nature DARK BEER 0,25 kg"
 materialpro3d:TIFSCE121,materialpro3d,5905991400523,offer:materialpro3d:TIFSCE121,missing-color,"Filament Spectrum PLA Nature FLAX 1,75 mm 0,25 kg"
 materialpro3d:TIFSCE123,materialpro3d,5905991400547,offer:materialpro3d:TIFSCE123,missing-color|missing-diameter,"Filament Spectrum PLA Nature PILS BEER 0,25 kg"
 materialpro3d:TIFSCE125,materialpro3d,5903175659941,offer:materialpro3d:TIFSCE125,missing-color|missing-diameter,Filament Spectrum PLA Nature ALGAE NORI 1 kg
