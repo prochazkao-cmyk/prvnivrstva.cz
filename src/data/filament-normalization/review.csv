@@ -83,10 +83,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1534,3dfil,8594233089663,offer:3dfil:1534,missing-diameter,KEXCELLED | PLA Silk | Fialová | 1.75mm | 1kg
 3dfil:1535,3dfil,8594233089656,offer:3dfil:1535,missing-diameter,KEXCELLED | PLA Silk | Fialová Tmavá | 1.75mm | 1kg
 3dfil:1538,3dfil,5904323179045,ean:5904323179045,missing-diameter,"3DPOWER | Pla | Žlutá ""amber"" | 1.75mm | 1kg"
-3dfil:1539,3dfil,5905143082591,offer:3dfil:1539,missing-diameter,3DPOWER | Pla Dual Silk | Zlatá-růžová | 1.75mm | 1kg
-3dfil:1541,3dfil,8594233087195,offer:3dfil:1541,missing-diameter,3DPOWER | Pla Dual Silk | Zelená-černá | 1.75mm | 1kg
 3dfil:1542,3dfil,5905143082515,offer:3dfil:1542,missing-diameter,3DPOWER | Pla Dual Silk | Zlatá-černá | 1.75mm | 1kg
-3dfil:1544,3dfil,8594233087225,offer:3dfil:1544,missing-diameter,3DPOWER | Pla Dual Silk | Červená-zlatá | 1.75mm | 1kg
 3dfil:1594,3dfil,8594233089571,offer:3dfil:1594,missing-diameter,"KEXCELLED | PLA Matte | K5M Béžová ""kraft"" | 1.75mm | 1kg"
 3dfil:1610,3dfil,8594233082923,offer:3dfil:1610,missing-diameter,ERYONE | Pla Silk Triple-color | Černá - Modrá - Fialová | 1.75mm | 1kg
 3dfil:1611,3dfil,8594233082930,offer:3dfil:1611,missing-diameter,ERYONE | Pla Silk Dual-color | Černá - Fialová | 1.75mm | 1kg
@@ -98,7 +95,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1666,3dfil,8594233083036,offer:3dfil:1666,missing-diameter,ERYONE | Pla Silk Triple-color | Twisted Rainbow-Fire - Červená-Zlatá-Fialová | 1.75mm | 1kg
 3dfil:1667,3dfil,8594233083043,offer:3dfil:1667,missing-diameter,ERYONE | Pla Silk Triple-color | Twisted Rainbow-Shadow - Černá-Modrá-Fialová | 1.75mm | 1kg
 3dfil:1671,3dfil,8594233083067,offer:3dfil:1671,missing-diameter,ERYONE | Pla Silk Triple-color | Zlatá - Zelená - Fialová | 1.75mm | 1kg
-3dfil:1675,3dfil,8594233083081,offer:3dfil:1675,missing-diameter,ERYONE | Pla Silk Dual-color | Žlutá-zelená | 1.75mm | 1kg
 3dfil:1676,3dfil,8594233083098,offer:3dfil:1676,missing-diameter,ERYONE | Pla Silk Triple-color | Oranžová - Modrá - Zelená | 1.75mm | 1kg
 3dfil:1710,3dfil,8594233083135,offer:3dfil:1710,missing-diameter,ERYONE | Pla Silk Triple-color | Fialová - Tyrkysová - Oranžová | 1.75mm | 1kg
 3dfil:1719,3dfil,8594233089588,offer:3dfil:1719,missing-diameter,KEXCELLED | PLA Matte | K5M Mustard Yellow (hořčicová) | 1.75mm | 1kg
@@ -279,7 +275,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3024,3dfil,8594233081933,offer:3dfil:3024,missing-diameter,ELEGOO | ABS | Šedá | 1.75mm | 1kg
 3dfil:3046,3dfil,8594233084309,offer:3dfil:3046,missing-diameter,ERYONE | TPU | 85A | Černá | 1.75mm | 1kg
 3dfil:3049,3dfil,8594233084316,offer:3dfil:3049,missing-diameter,ERYONE | ASA CF | Černá | 1.75mm | 1kg
-3dfil:3053,3dfil,8594233085825,offer:3dfil:3053,missing-color|missing-diameter,BAMBU LAB | TPU 90A | Černá | 1.75mm | 1kg
 3dfil:3055,3dfil,8594233085849,offer:3dfil:3055,missing-diameter,BAMBU LAB | TPU 90A | Cocoa Brown | 1.75mm | 1kg
 3dfil:3064,3dfil,8594233080752,offer:3dfil:3064,missing-diameter,ZIRO | TPU | Flex Rainbow | 1.75mm | 0.8kg - 3dfil.cz
 3dfil:3065,3dfil,8594233080769,offer:3dfil:3065,missing-diameter,ZIRO | TPU | Flex Candy | 1.75mm | 0.8kg - 3dfil.cz
@@ -306,6 +301,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3146,3dfil,8594233087362,offer:3dfil:3146,missing-diameter,Creality | PLA Glow | Hyper Luminuous Blue | 1.75mm | 1kg
 3dfil:3160,3dfil,8594233087331,offer:3dfil:3160,missing-diameter,3DPOWER | Hyper PA6 | Ink Black (Černá) | 1.75mm | 0.5kg
 3dfil:3166,3dfil,5903707918591,ean:5903707918591,missing-diameter,PROF. LAB | PETG | Oranžová | 1.75mm | 1kg
+3dfil:3167,3dfil,5903707918607,ean:5903707918607,missing-diameter,PROF. LAB | PETG | Stříbrná | 1.75mm | 1kg
 3dfil:3168,3dfil,5903707918522,ean:5903707918522,missing-diameter,PROF. LAB | PETG | Šedá | 1.75mm | 1kg
 3dfil:3184,3dfil,8594233086365,offer:3dfil:3184,missing-diameter,PROF. LAB | TPU | Bílá 95A | 1.75mm | 1kg
 3dfil:3185,3dfil,5903707920730,ean:5903707920730,missing-diameter,PROF. LAB | TPU | Oranžová 95A | 1.75mm | 1kg
@@ -365,6 +361,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3462,3dfil,8594233086433,offer:3dfil:3462,missing-diameter,PROF. LAB | TPU | Černá 95A | 1.75mm | 1kg
 3dfil:3464,3dfil,5903707918560,ean:5903707918560,missing-color|missing-diameter,PROF. LAB | PETG | Transparent | 1.75mm | 1kg
 3dfil:3495,3dfil,8594233086464,offer:3dfil:3495,missing-diameter,PROF. LAB | PETG | MATTE Černá | 1.75mm | 1kg
+3dfil:3496,3dfil,8594233086471,offer:3dfil:3496,missing-diameter,PROF. LAB | PETG | MATTE Bílá | 1.75mm | 1kg
 3dfil:3507,3dfil,8594233087393,offer:3dfil:3507,missing-diameter,PROF. LAB | Nylon | PA12 CF15 Black (Černá) | 1.75mm | 1kg
 3dfil:3510,3dfil,8594233087829,offer:3dfil:3510,missing-diameter,BAMBU LAB | PLA Silk+ | Zlatá | 1.75mm | 1kg | Spool
 3dfil:3513,3dfil,5903707923663,ean:5903707923663,missing-diameter,PROF. LAB | PETG | Olivově zelená | 1.75mm | 1kg
@@ -394,7 +391,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3617,3dfil,8594233088024,offer:3dfil:3617,missing-diameter,PROF. LAB | PETG | MATTE Modrá | 1.75mm | 1kg
 3dfil:3618,3dfil,8594233088031,offer:3dfil:3618,missing-diameter,PROF. LAB | PETG | MATTE Červená | 1.75mm | 1kg
 3dfil:3633,3dfil,5905143082423,offer:3dfil:3633,missing-diameter,3DPOWER | Hyper PA6-CF15 | Ink Black (Černá) | 1.75mm | 0.5kg
-3dfil:3634,3dfil,5904323179427,offer:3dfil:3634,missing-diameter,3DPOWER | PLA | Béžová | 1.75mm | 1kg
 3dfil:3635,3dfil,5905143082690,offer:3dfil:3635,missing-diameter,3DPOWER | PETG | Světle šedá | 1.75mm | 1kg
 3dfil:3642,3dfil,5906269968479,offer:3dfil:3642,missing-diameter,NEBULA | PLA Silk | Royal Gold | 1.75mm | 1kg
 3dfil:3643,3dfil,5906269968523,offer:3dfil:3643,missing-diameter,NEBULA | PLA Silk | Titanium Silver | 1.75mm | 1kg
@@ -519,7 +515,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4167,3dfil,5905143081396,offer:3dfil:4167,missing-diameter,3DPOWER | PETG | Oranžová | 1.75mm | 1kg
 3dfil:417,3dfil,8594233082435,offer:3dfil:417,missing-diameter,ERYONE | PLA+ High Speed | Modrá | 1.75mm | 1kg
 3dfil:4171,3dfil,8594233089069,offer:3dfil:4171,form-param-disagrees|missing-diameter,BAMBU LAB | PETG Basic | Šedá | 1.75mm | 1kg | Spool
-3dfil:4173,3dfil,5903707918577,offer:3dfil:4173,missing-diameter,PROF. LAB | PETG | Růžová | 1.75mm | 1kg
 3dfil:4174,3dfil,5903707924226,ean:5903707924226,missing-diameter,PROF. LAB | PETG | Grass Green | 1.75mm | 1kg
 3dfil:418,3dfil,8594233082442,offer:3dfil:418,missing-diameter,ERYONE | PLA+ High Speed | Černá | 1.75mm | 1kg
 3dfil:419,3dfil,5904323179687,offer:3dfil:419,missing-diameter,3DPOWER | ASA | Bílá | 1.75mm | 1kg
@@ -557,7 +552,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4324,3dfil,8594233089281,offer:3dfil:4324,missing-diameter,ELEGOO | TPU 72D | Green | 1.75mm | 1kg
 3dfil:433,3dfil,5904323179038,offer:3dfil:433,missing-diameter,3DPOWER | PLA | Třešňová | 1.75mm | 1kg
 3dfil:4338,3dfil,8594233089335,offer:3dfil:4338,missing-diameter,BAMBU LAB | PETG Matte | Bílá | 1.75mm | 1kg | Spool
-3dfil:4339,3dfil,8594233089359,offer:3dfil:4339,missing-diameter,BAMBU LAB | PETG Matte | Černá | 1.75mm | 1kg | Spool
 3dfil:434,3dfil,5904323179045,ean:5904323179045,missing-diameter,3DPOWER | PLA | Žlutá | 1.75mm | 1kg
 3dfil:4340,3dfil,8594233089342,offer:3dfil:4340,missing-diameter,BAMBU LAB | PETG Matte | Šedá | 1.75mm | 1kg | Spool
 3dfil:4341,3dfil,8594233089366,offer:3dfil:4341,missing-diameter,BAMBU LAB | PETG Matte | Růžová | 1.75mm | 1kg | Spool
@@ -652,11 +646,11 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4747,3dfil,8595749100088,offer:3dfil:4747,ean-brand-conflict|ean-conflict|ean-material-conflict|missing-diameter,BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Spool
 3dfil:4752,3dfil,8595749100125,offer:3dfil:4752,missing-diameter,BAMBU LAB | PLA Silk Multi Color | Dawn Radiance | 1.75mm | 1kg
 3dfil:4755,3dfil,8595749100118,offer:3dfil:4755,missing-diameter,"BAMBU LAB | PET-CF | Černá | 1.75mm | 0,5kg | Spool"
-3dfil:4756,3dfil,,offer:3dfil:4756,missing-diameter,BAMBU LAB | PLA Silk Multi Color | Dawn Radiance | 1.75mm | 1kg
 3dfil:4757,3dfil,,offer:3dfil:4757,missing-diameter,BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Refill
 3dfil:4779,3dfil,5903707924073,offer:3dfil:4779,missing-brand|missing-diameter,Smart Print | PETG-CF | Black | 1.75mm | 1kg
 3dfil:4800,3dfil,5904323179489,offer:3dfil:4800,missing-diameter,3DPOWER | PLA | Zlatá | 1.75mm | 1kg
 3dfil:4801,3dfil,5904323179434,offer:3dfil:4801,missing-diameter,3DPOWER | PLA | Měděná | 1.75mm | 1kg
+3dfil:4806,3dfil,5903707919420,offer:3dfil:4806,missing-diameter,Smart Print | PETG | Šedá | 1.75mm | 1kg
 3dfil:562,3dfil,5904323179793,offer:3dfil:562,missing-diameter,3DPOWER | PLA Silk | Fialová | 1.75mm | 1kg
 3dfil:568,3dfil,5904323179854,offer:3dfil:568,missing-diameter,3DPOWER | PLA Silk | Růžová | 1.75mm | 1kg
 3dfil:854,3dfil,8594233087164,offer:3dfil:854,missing-diameter,3DPOWER | ASA | Černá | 1.75mm | 1kg
@@ -687,21 +681,18 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:997,3dfil,8594233084729,offer:3dfil:997,missing-diameter,BAMBU LAB | PETG Translucent | Pink | 1.75mm | 1kg | Refill
 3dfil:998,3dfil,8594233084736,offer:3dfil:998,missing-diameter,BAMBU LAB | PLA BASIC | Šedá | 1.75mm | 1kg | Refill
 3dfil:999,3dfil,8594233084743,offer:3dfil:999,missing-diameter,BAMBU LAB | PETG Translucent | Olive | 1.75mm | 1kg | Refill
-filamenty-brno:50_201_012300B,filamenty-brno,6976021763566,offer:filamenty-brno:50_201_012300B,missing-color|missing-material,ELEGOO Neptune 4 FDM 3D printer 50.201.012300B
-filamenty-brno:50_201_013300B,filamenty-brno,6976021763573,offer:filamenty-brno:50_201_013300B,missing-color|missing-material,ELEGOO Neptune 4 Pro FDM 3D tiskárna 50.201.013300B
-filamenty-brno:50_201_014300B,filamenty-brno,6976021763597,offer:filamenty-brno:50_201_014300B,missing-color|missing-material,ELEGOO Neptune 4 Max FDM 3D tiskárna 50.201.014300B
-filamenty-brno:50_201_015300B,filamenty-brno,6976021763580,offer:filamenty-brno:50_201_015300B,missing-color|missing-material,ELEGOO Neptune 4 Plus FDM 3D tiskárna 50.201.015300B
-filamenty-brno:50_203_0071,filamenty-brno,6976021769315,offer:filamenty-brno:50_203_0071,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Zelená"
-filamenty-brno:50_203_0072,filamenty-brno,6976021769308,offer:filamenty-brno:50_203_0072,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Tmavě modrá"
+filamenty-brno:50_201_012300B,filamenty-brno,6976021763566,offer:filamenty-brno:50_201_012300B,missing-color|missing-material,3D tiskárna ELEGOO Neptune 4 – FDM 50.201.012300B
+filamenty-brno:50_201_013300B,filamenty-brno,6976021763573,offer:filamenty-brno:50_201_013300B,missing-color|missing-material,3D tiskárna ELEGOO Neptune 4 Pro – FDM 50.201.013300B
+filamenty-brno:50_201_014300B,filamenty-brno,6976021763597,offer:filamenty-brno:50_201_014300B,missing-color|missing-material,3D tiskárna ELEGOO Neptune 4 Max – FDM 50.201.014300B
+filamenty-brno:50_201_015300B,filamenty-brno,6976021763580,offer:filamenty-brno:50_201_015300B,missing-color|missing-material,3D tiskárna ELEGOO Neptune 4 Plus – FDM 50.201.015300B
+filamenty-brno:50_203_0071,filamenty-brno,6976021769315,offer:filamenty-brno:50_203_0071,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Neonově zelená"
 filamenty-brno:50_203_0107,filamenty-brno,6976021769209,offer:filamenty-brno:50_203_0107,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Nebesky modrá"
-filamenty-brno:50_203_0108,filamenty-brno,6976021769179,offer:filamenty-brno:50_203_0108,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Tyrkysová"
+filamenty-brno:50_203_0108,filamenty-brno,6976021769179,offer:filamenty-brno:50_203_0108,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Mořsky zelená"
 filamenty-brno:50_203_0109,filamenty-brno,6976021769193,offer:filamenty-brno:50_203_0109,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Vesmírně šedá"
 filamenty-brno:50_203_0110,filamenty-brno,6976021769568,offer:filamenty-brno:50_203_0110,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Galakticky černá"
 filamenty-brno:50_203_0112,filamenty-brno,6976021769216,offer:filamenty-brno:50_203_0112,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Dřevo"
-filamenty-brno:50_203_0113,filamenty-brno,6976021769575,offer:filamenty-brno:50_203_0113,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Mramor"
 filamenty-brno:50_203_0161,filamenty-brno,6976021769391,offer:filamenty-brno:50_203_0161,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Nebesky modrá"
-filamenty-brno:50_203_0162,filamenty-brno,6976021769377,offer:filamenty-brno:50_203_0162,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Tyrkysová"
-filamenty-brno:50_203_0163,filamenty-brno,6976021769384,offer:filamenty-brno:50_203_0163,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Vesmírně šedá"
+filamenty-brno:50_203_0162,filamenty-brno,6976021769377,offer:filamenty-brno:50_203_0162,missing-color,"Filament ELEGOO PLA+ 1,75 mm 1 kg, Mořsky zelená"
 filamenty-brno:50_203_0191,filamenty-brno,6976021769452,offer:filamenty-brno:50_203_0191,missing-color,"Filament ELEGOO PLA PRO 1,75 mm 1 kg, Tmavě modrá"
 filamenty-brno:50_203_0192,filamenty-brno,6976021769476,offer:filamenty-brno:50_203_0192,missing-color,"Filament ELEGOO PLA PRO 1,75 mm 1 kg, Světle modrá"
 filamenty-brno:50_203_0230,filamenty-brno,6976021769582,offer:filamenty-brno:50_203_0230,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Galakticky fialová"
@@ -712,18 +703,18 @@ filamenty-brno:50_203_0254,filamenty-brno,6976021769643,offer:filamenty-brno:50_
 filamenty-brno:50_203_0261,filamenty-brno,6976021769599,offer:filamenty-brno:50_203_0261,missing-color,"Filament ELEGOO PLA 1,75 mm 1 kg, Paví modř"
 filamenty-brno:50_203_0285,filamenty-brno,6976021769544,offer:filamenty-brno:50_203_0285,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Korálově růžová"
 filamenty-brno:50_203_0286,filamenty-brno,6976021769551,offer:filamenty-brno:50_203_0286,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Mátově zelená"
-filamenty-brno:50_203_0309,filamenty-brno,6932704912805,offer:filamenty-brno:50_203_0309,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Červeno bronzová"
+filamenty-brno:50_203_0309,filamenty-brno,6932704912805,offer:filamenty-brno:50_203_0309,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Červeno-měděná"
 filamenty-brno:50_203_0312,filamenty-brno,6932704908501,offer:filamenty-brno:50_203_0312,missing-color,"Filament ELEGOO Rapid PETG 1,75 mm 1 kg, Vesmírně šedá"
 filamenty-brno:50_203_0336,filamenty-brno,6932704903421,offer:filamenty-brno:50_203_0336,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Modro-fialově-černá"
 filamenty-brno:50_203_0396,filamenty-brno,6932704912751,offer:filamenty-brno:50_203_0396,missing-color,"Filament ELEGOO PETG - ABS špulka 1,75 mm 1 kg, Vesmírně šedá"
 filamenty-brno:50_203_0449,filamenty-brno,6932704908488,offer:filamenty-brno:50_203_0449,missing-color,"Filament ELEGOO PETG PRO 1,75 mm 1 kg, Olivově zelená"
-filamenty-brno:50_203_0466,filamenty-brno,6932704908181,offer:filamenty-brno:50_203_0466,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Černě fialová"
+filamenty-brno:50_203_0466,filamenty-brno,6932704908181,offer:filamenty-brno:50_203_0466,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Černo-fialová"
 filamenty-brno:50_203_0467,filamenty-brno,6932704908198,offer:filamenty-brno:50_203_0467,missing-color,"Filament ELEGOO PLA Silk 1,75 mm 1 kg, Modro-zelená"
-filamenty-brno:50_203_0531,filamenty-brno,6932704920770,offer:filamenty-brno:50_203_0531,missing-color,"Filament ELEGOO PLA Special Marble 1,75 mm 1 kg, Cihlová"
-filamenty-brno:50_203_0532,filamenty-brno,6932704920787,offer:filamenty-brno:50_203_0532,missing-color,"Filament ELEGOO PLA Special Marble 1,75 mm 1 kg, Tmavě šedá"
-filamenty-brno:50_203_0537,filamenty-brno,6932704920978,offer:filamenty-brno:50_203_0537,missing-color,"Filament ELEGOO PLA Special Třpytivá 1,75 mm 1 kg, Tmavě šedá"
-filamenty-brno:50_203_0539,filamenty-brno,6932704920992,offer:filamenty-brno:50_203_0539,missing-color,"Filament ELEGOO PLA Special Třpytivá 1,75 mm 1 kg, Fialově šedá"
-filamenty-brno:50_203_0542,filamenty-brno,6932704921425,offer:filamenty-brno:50_203_0542,missing-color,"Filament ELEGOO PC 1,75 mm 1 kg, Clear black"
+filamenty-brno:50_203_0531,filamenty-brno,6932704920770,offer:filamenty-brno:50_203_0531,missing-color,"Filament ELEGOO PLA Marble 1,75 mm 1 kg, Cihlová"
+filamenty-brno:50_203_0532,filamenty-brno,6932704920787,offer:filamenty-brno:50_203_0532,missing-color,"Filament ELEGOO PLA Marble 1,75 mm 1 kg, Cementově šedá"
+filamenty-brno:50_203_0537,filamenty-brno,6932704920978,offer:filamenty-brno:50_203_0537,missing-color,"Filament ELEGOO PLA Sparkle 1,75 mm 1 kg, Tmavě šedá"
+filamenty-brno:50_203_0539,filamenty-brno,6932704920992,offer:filamenty-brno:50_203_0539,missing-color,"Filament ELEGOO PLA Sparkle 1,75 mm 1 kg, Fialově šedá"
+filamenty-brno:50_203_0542,filamenty-brno,6932704921425,offer:filamenty-brno:50_203_0542,missing-color,"Filament ELEGOO PC 1,75 mm 1 kg, Průsvitná černá"
 filamenty-brno:50_203_0598,filamenty-brno,6932704922811,offer:filamenty-brno:50_203_0598,missing-color,"Filament ELEGOO PLA+ - průhledná špulka 1,75 mm 1 kg, Černá"
 filamenty-brno:50_203_0599,filamenty-brno,6932704922828,offer:filamenty-brno:50_203_0599,missing-color,"Filament ELEGOO PLA+ - průhledná špulka 1,75 mm 1 kg, Bílá"
 filamenty-brno:50_203_0600,filamenty-brno,6932704922835,offer:filamenty-brno:50_203_0600,missing-color,"Filament ELEGOO PLA+ - průhledná špulka 1,75 mm 1 kg, Vesmírně šedá"
@@ -735,30 +726,30 @@ filamenty-brno:50_203_0605,filamenty-brno,6932704922880,offer:filamenty-brno:50_
 filamenty-brno:50_203_0607,filamenty-brno,6932704922903,offer:filamenty-brno:50_203_0607,missing-color,"Filament ELEGOO PLA+ - průhledná špulka 1,75 mm 1 kg, Růžová"
 filamenty-brno:50_203_0623,filamenty-brno,6932704932278,offer:filamenty-brno:50_203_0623,missing-color,"Filament ELEGOO PLA Basic 1,75 mm 1 kg REFILL, Tyrkysově zelená"
 filamenty-brno:50_203_0648,filamenty-brno,6932704920299,shop:filamenty-brno:Elegoo**PETG*%C5%A1ed%C3%A1*500*1.75*spool,ean-conflict|ean-material-conflict,"Filament ELEGOO PETG-CF Carbon fiber 1,75 mm 0,5 kg, Šedá"
-filamenty-brno:50_203_0653,filamenty-brno,6932704920794,offer:filamenty-brno:50_203_0653,missing-color,"Filament ELEGOO Special PLA 1,75 mm 1 kg, Ořech"
-filamenty-brno:50_203_0654,filamenty-brno,6932704920800,offer:filamenty-brno:50_203_0654,missing-color,"Filament ELEGOO Special PLA 1,75 mm 1 kg, Rosewood"
-filamenty-brno:50_203_0656,filamenty-brno,6932704920817,offer:filamenty-brno:50_203_0656,missing-color,"Filament ELEGOO Special PLA 1,75 mm 1 kg, Bříza"
-filamenty-brno:50_203_0657,filamenty-brno,6932704920312,offer:filamenty-brno:50_203_0657,missing-color,"Filament ELEGOO Special PLA 1,75 mm 1 kg, Teak"
-filamenty-brno:50_203_0708B,filamenty-brno,6976021764426,offer:filamenty-brno:50_203_0708B,missing-color,"Filament ELEGOO ASA 1,75 mm 1 kg, Ultra černá"
-filamenty-brno:50_203_0753,filamenty-brno,6932704920619,offer:filamenty-brno:50_203_0753,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Cyan"
-filamenty-brno:50_203_0755,filamenty-brno,6932704920633,offer:filamenty-brno:50_203_0755,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Kakaově hnědá"
-filamenty-brno:50_203_0756,filamenty-brno,6932704920640,offer:filamenty-brno:50_203_0756,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Tmavě růžová"
-filamenty-brno:50_203_0757,filamenty-brno,6932704920657,offer:filamenty-brno:50_203_0757,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Slunečnicově žlutá"
-filamenty-brno:50_203_0758,filamenty-brno,6932704920664,offer:filamenty-brno:50_203_0758,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Kobaltová modrá"
-filamenty-brno:50_203_0759,filamenty-brno,6932704920671,offer:filamenty-brno:50_203_0759,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Jablečně zelená"
-filamenty-brno:50_203_0760,filamenty-brno,6932704920688,offer:filamenty-brno:50_203_0760,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Tyrkysová"
-filamenty-brno:50_203_0765,filamenty-brno,6932704920732,offer:filamenty-brno:50_203_0765,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Translucent"
-filamenty-brno:50_203_0767,filamenty-brno,6932704920756,offer:filamenty-brno:50_203_0767,missing-color,"Filament ELEGOO Basic PLA 1,75 mm 1 kg, Modro šedá"
+filamenty-brno:50_203_0653,filamenty-brno,6932704920794,offer:filamenty-brno:50_203_0653,missing-color,"Filament ELEGOO PLA Wood 1,75 mm 1 kg, Ořech"
+filamenty-brno:50_203_0654,filamenty-brno,6932704920800,offer:filamenty-brno:50_203_0654,missing-color,"Filament ELEGOO PLA Wood 1,75 mm 1 kg, Palisandr"
+filamenty-brno:50_203_0656,filamenty-brno,6932704920817,offer:filamenty-brno:50_203_0656,missing-color,"Filament ELEGOO PLA Wood 1,75 mm 1 kg, Bříza"
+filamenty-brno:50_203_0657,filamenty-brno,6932704920312,offer:filamenty-brno:50_203_0657,missing-color,"Filament ELEGOO PLA Wood 1,75 mm 1 kg, Teak"
+filamenty-brno:50_203_0708B,filamenty-brno,6976021764426,offer:filamenty-brno:50_203_0708B,missing-color,"Filament ELEGOO ASA 1,75 mm 1 kg, Sytě černá"
+filamenty-brno:50_203_0755,filamenty-brno,6932704920633,offer:filamenty-brno:50_203_0755,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Kakaově hnědá"
+filamenty-brno:50_203_0756,filamenty-brno,6932704920640,offer:filamenty-brno:50_203_0756,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Sytě růžová"
+filamenty-brno:50_203_0757,filamenty-brno,6932704920657,offer:filamenty-brno:50_203_0757,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Sluneční žlutá"
+filamenty-brno:50_203_0758,filamenty-brno,6932704920664,offer:filamenty-brno:50_203_0758,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Kobaltově modrá"
+filamenty-brno:50_203_0759,filamenty-brno,6932704920671,offer:filamenty-brno:50_203_0759,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Jablečně zelená"
+filamenty-brno:50_203_0760,filamenty-brno,6932704920688,offer:filamenty-brno:50_203_0760,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Tyrkysově zelená"
+filamenty-brno:50_203_0765,filamenty-brno,6932704920732,offer:filamenty-brno:50_203_0765,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Průsvitná"
+filamenty-brno:50_203_0767,filamenty-brno,6932704920756,offer:filamenty-brno:50_203_0767,missing-color,"Filament ELEGOO PLA Basic - rozebíratelná špulka 1,75 mm 1 kg, Mlžně modrá"
+filamenty-brno:50_203_0777,filamenty-brno,6932704921203,offer:filamenty-brno:50_203_0777,missing-color,"Filament ELEGOO PETG 1,75 mm 1 kg, Průsvitná olivově zelená"
 filamenty-brno:50_203_0818,filamenty-brno,6932704920473,offer:filamenty-brno:50_203_0818,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Tmavě modrá"
 filamenty-brno:50_203_0819,filamenty-brno,6932704920480,offer:filamenty-brno:50_203_0819,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Neonově zelená"
 filamenty-brno:50_203_0822,filamenty-brno,6932704920510,offer:filamenty-brno:50_203_0822,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Nebesky modrá"
-filamenty-brno:50_203_0823,filamenty-brno,6932704920527,offer:filamenty-brno:50_203_0823,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Tyrkysová"
+filamenty-brno:50_203_0823,filamenty-brno,6932704920527,offer:filamenty-brno:50_203_0823,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Mořsky zelená"
 filamenty-brno:50_203_0824,filamenty-brno,6932704920534,offer:filamenty-brno:50_203_0824,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Vesmírně šedá"
 filamenty-brno:50_203_0828,filamenty-brno,6932704920572,offer:filamenty-brno:50_203_0828,missing-color,"Filament ELEGOO PLA RFID 1,75 mm 1 kg, Průsvitná"
 filamenty-brno:50_203_0847,filamenty-brno,6932704921289,offer:filamenty-brno:50_203_0847,missing-color,"Filament ELEGOO ABS 1,75 mm 1 kg, Olivově zelená"
 filamenty-brno:50_203_0849,filamenty-brno,6932704921302,offer:filamenty-brno:50_203_0849,missing-color,"Filament ELEGOO ABS 1,75 mm 1 kg, Oranžovo-žlutá"
 filamenty-brno:50_203_0850,filamenty-brno,6932704921319,offer:filamenty-brno:50_203_0850,missing-color,"Filament ELEGOO ABS 1,75 mm 1 kg, Námořnicky modrá"
-filamenty-brno:50_204_0104,filamenty-brno,6932704905401,offer:filamenty-brno:50_204_0104,missing-color|missing-material,ELEGOO držák velké cívky 5 kg pro OrangeStorm Giga
+filamenty-brno:50_204_0104,filamenty-brno,6932704905401,offer:filamenty-brno:50_204_0104,missing-color|missing-material,"Držák cívky ELEGOO pro OrangeStorm Giga, 5 kg"
 filamenty-brno:FG-P102-E1,filamenty-brno,5903707920525,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný černě-fialová FG-P102-E1"
 filamenty-brno:FG-P109-E1,filamenty-brno,5903707920594,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1"
 filamenty-brno:FG-P159-E1,filamenty-brno,5903707922932,offer:filamenty-brno:FG-P159-E1,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA 1,75 mm 1 kg, Javorová FG-P159-E1"
