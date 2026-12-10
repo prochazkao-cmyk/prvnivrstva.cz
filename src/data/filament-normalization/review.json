@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3253,
-    "cardsBefore": 714,
-    "cardsAfter": 2165,
-    "offersMatchedByEan": 108,
-    "offersMatchedAcrossShopsByEan": 79,
-    "eanGroupsMerged": 49,
-    "eanGroupsCrossShop": 45,
-    "eanGroupsCrossShopMerged": 35,
-    "eanGroupsCrossShopBlocked": 10,
-    "eanGroupsBlocked": 11,
-    "eanGroupsSeen": 60,
-    "offersSharingShopKey": 1353,
-    "shopKeyCards": 324,
+    "offers": 3217,
+    "cardsBefore": 715,
+    "cardsAfter": 2151,
+    "offersMatchedByEan": 101,
+    "offersMatchedAcrossShopsByEan": 70,
+    "eanGroupsMerged": 46,
+    "eanGroupsCrossShop": 43,
+    "eanGroupsCrossShopMerged": 31,
+    "eanGroupsCrossShopBlocked": 12,
+    "eanGroupsBlocked": 13,
+    "eanGroupsSeen": 59,
+    "offersSharingShopKey": 1332,
+    "shopKeyCards": 321,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1073,
+    "reviewOffers": 1064,
     "brandsBefore": 42,
     "brandsAfter": 40,
-    "materialsBefore": 52,
-    "materialsAfter": 51,
-    "colorsBefore": 69,
-    "colorsAfter": 69,
+    "materialsBefore": 51,
+    "materialsAfter": 50,
+    "colorsBefore": 70,
+    "colorsAfter": 70,
     "reasons": {
       "ean-brand-conflict": 4,
-      "ean-conflict": 22,
-      "ean-material-conflict": 20,
+      "ean-conflict": 26,
+      "ean-material-conflict": 24,
       "ean-weight-conflict": 2,
-      "form-param-disagrees": 8,
-      "missing-color": 341,
-      "missing-diameter": 747,
+      "form-param-disagrees": 9,
+      "missing-color": 334,
+      "missing-diameter": 742,
       "missing-material": 69
     }
   },
   "splitExamples": [
     {
       "previousKey": "pla||1000",
-      "previousOffers": 143,
+      "previousOffers": 138,
       "previousBrands": 17,
       "cards": [
         {
@@ -221,19 +221,6 @@
       "reasons": []
     },
     {
-      "ean": "5903707918546",
-      "status": "merged",
-      "shops": [
-        "filamenty-brno",
-        "materialpro3d"
-      ],
-      "offerIds": [
-        "filamenty-brno:FG-P30-E1",
-        "materialpro3d:PETG175PL1RD"
-      ],
-      "reasons": []
-    },
-    {
       "ean": "5903707918553",
       "status": "merged",
       "shops": [
@@ -392,6 +379,80 @@
       ]
     },
     {
+      "ean": "5903707920532",
+      "status": "blocked",
+      "shops": [
+        "3dfil",
+        "filamenty-brno"
+      ],
+      "offerIds": [
+        "3dfil:2398",
+        "filamenty-brno:FG-P103-E1"
+      ],
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ],
+      "offers": [
+        {
+          "offerId": "3dfil:2398",
+          "shopId": "3dfil",
+          "productName": "PROF. LAB | Pla Dual Silk | Černá-modrá | 1.75mm | 1kg",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict",
+            "missing-diameter"
+          ]
+        },
+        {
+          "offerId": "filamenty-brno:FG-P103-E1",
+          "shopId": "filamenty-brno",
+          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict"
+          ]
+        }
+      ]
+    },
+    {
+      "ean": "5903707920549",
+      "status": "blocked",
+      "shops": [
+        "3dfil",
+        "filamenty-brno"
+      ],
+      "offerIds": [
+        "3dfil:2686",
+        "filamenty-brno:FG-P104-E1"
+      ],
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ],
+      "offers": [
+        {
+          "offerId": "3dfil:2686",
+          "shopId": "3dfil",
+          "productName": "PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict",
+            "missing-diameter"
+          ]
+        },
+        {
+          "offerId": "filamenty-brno:FG-P104-E1",
+          "shopId": "filamenty-brno",
+          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict"
+          ]
+        }
+      ]
+    },
+    {
       "ean": "5903707920594",
       "status": "blocked",
       "shops": [
@@ -505,19 +566,6 @@
       ]
     },
     {
-      "ean": "5903707922222",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:3492",
-        "filamenty-brno:FG-P132-E1"
-      ],
-      "reasons": []
-    },
-    {
       "ean": "5903707922239",
       "status": "merged",
       "shops": [
@@ -570,44 +618,6 @@
       "reasons": []
     },
     {
-      "ean": "5903707922932",
-      "status": "blocked",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:4594",
-        "filamenty-brno:FG-P159-E1"
-      ],
-      "reasons": [
-        "ean-conflict",
-        "ean-material-conflict"
-      ],
-      "offers": [
-        {
-          "offerId": "3dfil:4594",
-          "shopId": "3dfil",
-          "productName": "PROF. LAB | PLA Wood | Maple Wood | 1.75mm | 1kg",
-          "reasons": [
-            "ean-conflict",
-            "ean-material-conflict",
-            "missing-color",
-            "missing-diameter"
-          ]
-        },
-        {
-          "offerId": "filamenty-brno:FG-P159-E1",
-          "shopId": "filamenty-brno",
-          "productName": "Filament Professional Lab PLA 1,75 mm 1 kg, Javorová FG-P159-E1",
-          "reasons": [
-            "ean-conflict",
-            "ean-material-conflict"
-          ]
-        }
-      ]
-    },
-    {
       "ean": "5903707923663",
       "status": "merged",
       "shops": [
@@ -626,12 +636,10 @@
       "ean": "5903707923670",
       "status": "merged",
       "shops": [
-        "3dfil",
         "filamenty-brno",
         "materialpro3d"
       ],
       "offerIds": [
-        "3dfil:4031",
         "filamenty-brno:FG-P196-E1",
         "materialpro3d:PETG175PL1CN"
       ],
@@ -716,15 +724,15 @@
       ]
     },
     {
-      "ean": "5903707923939",
+      "ean": "5903707923946",
       "status": "blocked",
       "shops": [
         "3dfil",
         "filamenty-brno"
       ],
       "offerIds": [
-        "3dfil:4030",
-        "filamenty-brno:FG-P210-E1"
+        "3dfil:3651",
+        "filamenty-brno:FG-P211-E1"
       ],
       "reasons": [
         "ean-conflict",
@@ -732,9 +740,9 @@
       ],
       "offers": [
         {
-          "offerId": "3dfil:4030",
+          "offerId": "3dfil:3651",
           "shopId": "3dfil",
-          "productName": "PROF. LAB | PETG-CF | Red | 1.75mm | 1kg",
+          "productName": "PROF. LAB | PETG-CF | Grey | 1.75mm | 1kg",
           "reasons": [
             "ean-conflict",
             "ean-material-conflict",
@@ -742,9 +750,9 @@
           ]
         },
         {
-          "offerId": "filamenty-brno:FG-P210-E1",
+          "offerId": "filamenty-brno:FG-P211-E1",
           "shopId": "filamenty-brno",
-          "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Červená FG-P210-E1",
+          "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Šedá FG-P211-E1",
           "reasons": [
             "ean-conflict",
             "ean-material-conflict"
@@ -790,17 +798,41 @@
       ]
     },
     {
-      "ean": "5903707924042",
-      "status": "merged",
+      "ean": "5903707923960",
+      "status": "blocked",
       "shops": [
         "3dfil",
         "filamenty-brno"
       ],
       "offerIds": [
-        "3dfil:3535",
-        "filamenty-brno:FG-P221-E1"
+        "3dfil:4029",
+        "filamenty-brno:FG-P213-E1"
       ],
-      "reasons": []
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ],
+      "offers": [
+        {
+          "offerId": "3dfil:4029",
+          "shopId": "3dfil",
+          "productName": "PROF. LAB | PETG-CF | Purple | 1.75mm | 1kg",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict",
+            "missing-diameter"
+          ]
+        },
+        {
+          "offerId": "filamenty-brno:FG-P213-E1",
+          "shopId": "filamenty-brno",
+          "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Fialová FG-P213-E1",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict"
+          ]
+        }
+      ]
     },
     {
       "ean": "5903707924059",
@@ -996,19 +1028,6 @@
       "reasons": []
     },
     {
-      "ean": "8594210630406",
-      "status": "merged",
-      "shops": [
-        "filamenty-brno",
-        "materialpro3d"
-      ],
-      "offerIds": [
-        "filamenty-brno:ABA-PETG-PLUS-REFILL-CER",
-        "materialpro3d:PETGREF175AF1BK"
-      ],
-      "reasons": []
-    },
-    {
       "ean": "8594210630499",
       "status": "merged",
       "shops": [
@@ -1169,6 +1188,18 @@
       "reasons": []
     },
     {
+      "ean": "8594233089540",
+      "status": "merged",
+      "shops": [
+        "3dfil"
+      ],
+      "offerIds": [
+        "3dfil:4391",
+        "3dfil:4392"
+      ],
+      "reasons": []
+    },
+    {
       "ean": "8595749100088",
       "status": "blocked",
       "shops": [
@@ -1281,16 +1312,6 @@
       ]
     },
     {
-      "offerId": "3dfil:1009",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA BASIC | Hnědá \"kakao\" | 1.75mm | 1kg | Refill",
-      "ean": "6977252426985",
-      "cardId": "offer:3dfil:1009",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:1010",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PLA BASIC | Žlutá \"slunečnice\" | 1.75mm | 1kg | Refill",
@@ -1367,16 +1388,6 @@
       "productName": "BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Refill",
       "ean": "8594233084927",
       "cardId": "offer:3dfil:1124",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:1125",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA Silk+ | Bílá | 1.75mm | 1kg | Spool",
-      "ean": "8594233084934",
-      "cardId": "offer:3dfil:1125",
       "reasons": [
         "missing-diameter"
       ]
@@ -1482,11 +1493,11 @@
       ]
     },
     {
-      "offerId": "3dfil:1181",
+      "offerId": "3dfil:1180",
       "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA Matte | Šedá \"popel\" | 1.75mm | 1kg | Refill",
-      "ean": "8594233085184",
-      "cardId": "offer:3dfil:1181",
+      "productName": "BAMBU LAB | PLA Matte | Hnědá \"Latte\" | 1.75mm | 1kg | Refill",
+      "ean": "8594233085177",
+      "cardId": "offer:3dfil:1180",
       "reasons": [
         "missing-diameter"
       ]
@@ -1548,6 +1559,16 @@
       "productName": "BAMBU LAB | PLA Matte | Fialová \"Lilac\" | 1.75mm | 1kg | Refill",
       "ean": "8594233085269",
       "cardId": "offer:3dfil:1189",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:1190",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PLA Matte | Červená \"Scarlet\" | 1.75mm | 1kg | Refill",
+      "ean": "8594233085276",
+      "cardId": "offer:3dfil:1190",
       "reasons": [
         "missing-diameter"
       ]
@@ -1814,16 +1835,6 @@
       ]
     },
     {
-      "offerId": "3dfil:1375",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA Glow | Zelená | 1.75mm | 1kg",
-      "ean": "8594233085443",
-      "cardId": "offer:3dfil:1375",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:1382",
       "shopId": "3dfil",
       "productName": "ERYONE | PLA Silk | Stříbrná | 1.75mm | 1kg",
@@ -1849,6 +1860,16 @@
       "productName": "ERYONE | PLA Silk Triple-color | Červená - Zlatá - Fialová | 1.75mm | 1kg",
       "ean": "8594233082732",
       "cardId": "offer:3dfil:1407",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:1408",
+      "shopId": "3dfil",
+      "productName": "ERYONE | PLA Matte | Zelená oliva | 1.75mm | 1kg",
+      "ean": "8594233082749",
+      "cardId": "offer:3dfil:1408",
       "reasons": [
         "missing-diameter"
       ]
@@ -1984,6 +2005,16 @@
       ]
     },
     {
+      "offerId": "3dfil:1454",
+      "shopId": "3dfil",
+      "productName": "ERYONE | PLA Matte Dual Color | Červená-žlutá (Maple Leaf) | 1.75mm | 1kg",
+      "ean": "8594233082886",
+      "cardId": "offer:3dfil:1454",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:1455",
       "shopId": "3dfil",
       "productName": "ERYONE | Pla Matte | Triple Color - Růžová-zelená-modrá (Fairy) | 1.75mm | 1kg",
@@ -2029,16 +2060,6 @@
       "productName": "KEXCELLED | Pla Silk | Oranžová | 1.75mm | 1kg",
       "ean": "8720574342376",
       "cardId": "offer:3dfil:1531",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:1533",
-      "shopId": "3dfil",
-      "productName": "KEXCELLED | Pla | Žlutá | 1.75mm | 1kg",
-      "ean": "8594233089601",
-      "cardId": "offer:3dfil:1533",
       "reasons": [
         "missing-diameter"
       ]
@@ -2745,19 +2766,9 @@
     {
       "offerId": "3dfil:2140",
       "shopId": "3dfil",
-      "productName": "ERYONE | Pla+ filament High Speed | Hnědá | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Hnědá | 1.75mm | 1kg",
       "ean": "8594233083760",
       "cardId": "offer:3dfil:2140",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:2142",
-      "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Šedá | 1.75mm | 1kg",
-      "ean": "8594233083784",
-      "cardId": "offer:3dfil:2142",
       "reasons": [
         "missing-diameter"
       ]
@@ -2830,6 +2841,16 @@
       "productName": "ZIRO | PLA Glow | Zelená | 1.75mm | 1kg",
       "ean": "8594233080523",
       "cardId": "offer:3dfil:2179",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:2181",
+      "shopId": "3dfil",
+      "productName": "ERYONE | PLA+ | Šedá | 1.75mm | 1kg",
+      "ean": "8594233083807",
+      "cardId": "offer:3dfil:2181",
       "reasons": [
         "missing-diameter"
       ]
@@ -2935,26 +2956,6 @@
       ]
     },
     {
-      "offerId": "3dfil:2206",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | Rapid PETG | Green | 1.75mm | 1kg",
-      "ean": "8594233081308",
-      "cardId": "offer:3dfil:2206",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:2207",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | Rapid PETG | Blue | 1.75mm | 1kg",
-      "ean": "8594233081315",
-      "cardId": "offer:3dfil:2207",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:224",
       "shopId": "3dfil",
       "productName": "KEXCELLED | PETG | Bílá | 1.75mm | 1kg",
@@ -3020,16 +3021,6 @@
       "productName": "ERYONE | PLA | Šedá \"Signal\" | 1.75mm | 1kg",
       "ean": "8594233083821",
       "cardId": "offer:3dfil:2291",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:2296",
-      "shopId": "3dfil",
-      "productName": "ERYONE | Pla Silk | Ultra Copper | 1.75mm | 1kg",
-      "ean": "8594233083838",
-      "cardId": "offer:3dfil:2296",
       "reasons": [
         "missing-diameter"
       ]
@@ -3221,9 +3212,11 @@
       "offerId": "3dfil:2398",
       "shopId": "3dfil",
       "productName": "PROF. LAB | Pla Dual Silk | Černá-modrá | 1.75mm | 1kg",
-      "ean": "8594233086211",
+      "ean": "5903707920532",
       "cardId": "offer:3dfil:2398",
       "reasons": [
+        "ean-conflict",
+        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -3583,16 +3576,6 @@
       ]
     },
     {
-      "offerId": "3dfil:2645",
-      "shopId": "3dfil",
-      "productName": "ERYONE | Asa HS | Oranžová | 1.75mm | 1kg",
-      "ean": "8594233084118",
-      "cardId": "offer:3dfil:2645",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:2653",
       "shopId": "3dfil",
       "productName": "ERYONE | PETG CF | Zelená \"tráva | 1.75mm | 1kg",
@@ -3615,7 +3598,7 @@
     {
       "offerId": "3dfil:2658",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Mátová | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Mátová | 1.75mm | 1kg",
       "ean": "8594233084163",
       "cardId": "offer:3dfil:2658",
       "reasons": [
@@ -3659,6 +3642,18 @@
       "ean": "8594233081551",
       "cardId": "offer:3dfil:2685",
       "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:2686",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg",
+      "ean": "5903707920549",
+      "cardId": "offer:3dfil:2686",
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -3828,7 +3823,7 @@
     {
       "offerId": "3dfil:2905",
       "shopId": "3dfil",
-      "productName": "ERYONE | Pla+ filament High Speed | Tmavě hnědá | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Tmavě hnědá | 1.75mm | 1kg",
       "ean": "8594233084293",
       "cardId": "offer:3dfil:2905",
       "reasons": [
@@ -3892,16 +3887,6 @@
       "productName": "NEBULA | PETG | Gray | 1.75mm | 1kg",
       "ean": "5906269965508",
       "cardId": "ean:5906269965508",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:2944",
-      "shopId": "3dfil",
-      "productName": "NEBULA | PETG | Iron Gray | 1.75mm | 1kg",
-      "ean": "5906269965553",
-      "cardId": "offer:3dfil:2944",
       "reasons": [
         "missing-diameter"
       ]
@@ -3997,6 +3982,16 @@
       ]
     },
     {
+      "offerId": "3dfil:2992",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PLA BASIC | Hnědá \"kakao\" | 1.75mm | 1kg | Spool",
+      "ean": "8594233085801",
+      "cardId": "offer:3dfil:2992",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:3019",
       "shopId": "3dfil",
       "productName": "ELEGOO | ABS | Černá | 1.75mm | 1kg",
@@ -4073,6 +4068,17 @@
       "ean": "8594233084316",
       "cardId": "offer:3dfil:3049",
       "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3053",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | TPU 90A | Černá | 1.75mm | 1kg",
+      "ean": "8594233085825",
+      "cardId": "offer:3dfil:3053",
+      "reasons": [
+        "missing-color",
         "missing-diameter"
       ]
     },
@@ -4786,16 +4792,6 @@
       ]
     },
     {
-      "offerId": "3dfil:3394",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PETG Basic | Šedá | 1.75mm | 1kg | Refill",
-      "ean": "8594233086020",
-      "cardId": "offer:3dfil:3394",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:3395",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PETG Basic | Tmavě hnědá | 1.75mm | 1kg | Refill",
@@ -4933,16 +4929,6 @@
       "cardId": "ean:5903707918560",
       "reasons": [
         "missing-color",
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3492",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | ASA | Černá | 1.75mm | 1kg",
-      "ean": "5903707922222",
-      "cardId": "ean:5903707922222",
-      "reasons": [
         "missing-diameter"
       ]
     },
@@ -5172,7 +5158,7 @@
       "shopId": "3dfil",
       "productName": "PROF. LAB | PETG | MATTE Béžová | 1.75mm | 1kg",
       "ean": "5903707924042",
-      "cardId": "ean:5903707924042",
+      "cardId": "offer:3dfil:3535",
       "reasons": [
         "missing-diameter"
       ]
@@ -5223,6 +5209,26 @@
       "productName": "3DPOWER | PETG | Select Šedá | 1.75mm | 1kg",
       "ean": "5905143083567",
       "cardId": "offer:3dfil:3614",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3615",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG | Oak | 1.75mm | 1kg",
+      "ean": "8594233088000",
+      "cardId": "offer:3dfil:3615",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3616",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG | Modrá \"Ocean\" | 1.75mm | 1kg",
+      "ean": "5903707923731",
+      "cardId": "offer:3dfil:3616",
       "reasons": [
         "missing-diameter"
       ]
@@ -5284,6 +5290,18 @@
       "ean": "5906269968523",
       "cardId": "offer:3dfil:3643",
       "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3651",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG-CF | Grey | 1.75mm | 1kg",
+      "ean": "5903707923946",
+      "cardId": "offer:3dfil:3651",
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -5437,26 +5455,6 @@
       "productName": "PROF. LAB | ABS | Šedá | 1.75mm | 1kg",
       "ean": "5903707918300",
       "cardId": "ean:5903707918300",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3705",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | PETG | Black | 1.75mm | 1kg | Plastic Spool",
-      "ean": null,
-      "cardId": "offer:3dfil:3705",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3707",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA BASIC | Šedá | 1.75mm | 1kg | Spool",
-      "ean": "8594233089489",
-      "cardId": "offer:3dfil:3707",
       "reasons": [
         "missing-diameter"
       ]
@@ -5770,6 +5768,16 @@
       "productName": "NEBULA | PETG | Pink | 1.75mm | 1kg",
       "ean": "5906269969025",
       "cardId": "offer:3dfil:3831",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3832",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PLA Pure | Pure White | 1.75mm | 1kg | Refill",
+      "ean": "8594233088505",
+      "cardId": "offer:3dfil:3832",
       "reasons": [
         "missing-diameter"
       ]
@@ -6127,21 +6135,11 @@
       ]
     },
     {
-      "offerId": "3dfil:403",
+      "offerId": "3dfil:4029",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA Silk | Ultra Red | 1.75mm | 1kg",
-      "ean": "8594233082312",
-      "cardId": "offer:3dfil:403",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4030",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG-CF | Red | 1.75mm | 1kg",
-      "ean": "5903707923939",
-      "cardId": "offer:3dfil:4030",
+      "productName": "PROF. LAB | PETG-CF | Purple | 1.75mm | 1kg",
+      "ean": "5903707923960",
+      "cardId": "offer:3dfil:4029",
       "reasons": [
         "ean-conflict",
         "ean-material-conflict",
@@ -6149,11 +6147,11 @@
       ]
     },
     {
-      "offerId": "3dfil:4031",
+      "offerId": "3dfil:403",
       "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | Cyan | 1.75mm | 1kg",
-      "ean": "5903707923670",
-      "cardId": "ean:5903707923670",
+      "productName": "ERYONE | PLA Silk | Ultra Red | 1.75mm | 1kg",
+      "ean": "8594233082312",
+      "cardId": "offer:3dfil:403",
       "reasons": [
         "missing-diameter"
       ]
@@ -6255,7 +6253,7 @@
     {
       "offerId": "3dfil:410",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Zelená | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Zelená | 1.75mm | 1kg",
       "ean": "8594233082374",
       "cardId": "offer:3dfil:410",
       "reasons": [
@@ -6275,7 +6273,7 @@
     {
       "offerId": "3dfil:411",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Žlutá | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Žlutá | 1.75mm | 1kg",
       "ean": "8594233082381",
       "cardId": "offer:3dfil:411",
       "reasons": [
@@ -6317,7 +6315,7 @@
     {
       "offerId": "3dfil:412",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Magenta | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Magenta | 1.75mm | 1kg",
       "ean": "8594233082398",
       "cardId": "offer:3dfil:412",
       "reasons": [
@@ -6407,7 +6405,7 @@
     {
       "offerId": "3dfil:413",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Azurová modrá | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Azurová modrá | 1.75mm | 1kg",
       "ean": "8594233082404",
       "cardId": "offer:3dfil:413",
       "reasons": [
@@ -6489,7 +6487,7 @@
     {
       "offerId": "3dfil:416",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Červená | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Červená | 1.75mm | 1kg",
       "ean": "8594233082428",
       "cardId": "offer:3dfil:416",
       "reasons": [
@@ -6529,10 +6527,21 @@
     {
       "offerId": "3dfil:417",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Modrá | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Modrá | 1.75mm | 1kg",
       "ean": "8594233082435",
       "cardId": "offer:3dfil:417",
       "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4170",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Translucent | Clear | 1.75mm | 1kg | Spool",
+      "ean": "8594233089076",
+      "cardId": "offer:3dfil:4170",
+      "reasons": [
+        "form-param-disagrees",
         "missing-diameter"
       ]
     },
@@ -6560,7 +6569,7 @@
     {
       "offerId": "3dfil:418",
       "shopId": "3dfil",
-      "productName": "ERYONE | PLA+ High Speed | Černá | 1.75mm | 1kg",
+      "productName": "ERYONE | PLA+ HS | Černá | 1.75mm | 1kg",
       "ean": "8594233082442",
       "cardId": "offer:3dfil:418",
       "reasons": [
@@ -6760,6 +6769,16 @@
       ]
     },
     {
+      "offerId": "3dfil:4287",
+      "shopId": "3dfil",
+      "productName": "ERYONE | Nylon (PA6) | White | 1.75mm | 1kg",
+      "ean": "8594233089212",
+      "cardId": "offer:3dfil:4287",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:4288",
       "shopId": "3dfil",
       "productName": "ERYONE | Nylon (PA6) | Clear | 1.75mm | 1kg",
@@ -6852,16 +6871,6 @@
       ]
     },
     {
-      "offerId": "3dfil:4320",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | TPU 72D | Black | 1.75mm | 1kg",
-      "ean": "8594233089243",
-      "cardId": "offer:3dfil:4320",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4322",
       "shopId": "3dfil",
       "productName": "ELEGOO | TPU 72D | White | 1.75mm | 1kg",
@@ -6923,16 +6932,6 @@
       ]
     },
     {
-      "offerId": "3dfil:4341",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PETG Matte | Růžová | 1.75mm | 1kg | Spool",
-      "ean": "8594233089366",
-      "cardId": "offer:3dfil:4341",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4343",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PETG Matte | Zelená \"Avocado\" | 1.75mm | 1kg | Spool",
@@ -6958,16 +6957,6 @@
       "productName": "BAMBU LAB | PETG Matte | Bílá | 1.75mm | 1kg | Refill",
       "ean": "8594233089410",
       "cardId": "offer:3dfil:4345",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4346",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PETG Matte | Černá | 1.75mm | 1kg | Refill",
-      "ean": "8594233089403",
-      "cardId": "offer:3dfil:4346",
       "reasons": [
         "missing-diameter"
       ]
@@ -7068,6 +7057,26 @@
       "productName": "BAMBU LAB | PETG Matte | Lime | 1.75mm | 1kg | Refill",
       "ean": "8594233089533",
       "cardId": "offer:3dfil:4390",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4391",
+      "shopId": "3dfil",
+      "productName": "ERYONE | TPU | 85A | Transparentní modrá | 1.75mm | 1kg",
+      "ean": "8594233089540",
+      "cardId": "ean:8594233089540",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4392",
+      "shopId": "3dfil",
+      "productName": "ERYONE | TPU | 85A | Transparentní červená | 1.75mm | 1kg",
+      "ean": "8594233089540",
+      "cardId": "ean:8594233089540",
       "reasons": [
         "missing-diameter"
       ]
@@ -7588,15 +7597,12 @@
       ]
     },
     {
-      "offerId": "3dfil:4594",
+      "offerId": "3dfil:4599",
       "shopId": "3dfil",
-      "productName": "PROF. LAB | PLA Wood | Maple Wood | 1.75mm | 1kg",
-      "ean": "5903707922932",
-      "cardId": "offer:3dfil:4594",
+      "productName": "BAMBU LAB | PLA Silk Multi Color | Aurora Purple | 1.75mm | 1kg",
+      "ean": "8594233086136",
+      "cardId": "offer:3dfil:4599",
       "reasons": [
-        "ean-conflict",
-        "ean-material-conflict",
-        "missing-color",
         "missing-diameter"
       ]
     },
@@ -7613,7 +7619,7 @@
     {
       "offerId": "3dfil:4615",
       "shopId": "3dfil",
-      "productName": "ALTIKRA | TPU 85A | Oranžová lesklá | 1.75mm | 1kg",
+      "productName": "ALTIKRA | TPU 85A | Glossy Orange | 1.75mm | 1kg",
       "ean": "8595749100040",
       "cardId": "offer:3dfil:4615",
       "reasons": [
@@ -7643,7 +7649,7 @@
     {
       "offerId": "3dfil:4631",
       "shopId": "3dfil",
-      "productName": "ALTIKRA | TPU 85A | Červená lesklá | 1.75mm | 1kg",
+      "productName": "ALTIKRA | TPU 85A | Glossy Red | 1.75mm | 1kg",
       "ean": "8595749100057",
       "cardId": "offer:3dfil:4631",
       "reasons": [
@@ -7653,7 +7659,7 @@
     {
       "offerId": "3dfil:4632",
       "shopId": "3dfil",
-      "productName": "ALTIKRA | TPU 85A | Černá matná | 1.75mm | 1kg",
+      "productName": "ALTIKRA | TPU 85A | Matte Black | 1.75mm | 1kg",
       "ean": "8595749100064",
       "cardId": "offer:3dfil:4632",
       "reasons": [
@@ -7683,7 +7689,7 @@
     {
       "offerId": "3dfil:4651",
       "shopId": "3dfil",
-      "productName": "ALTIKRA | TPU 90A | Černá matná | 1.75mm | 1kg",
+      "productName": "ALTIKRA | TPU 90A | Matte Black | 1.75mm | 1kg",
       "ean": "8595749100033",
       "cardId": "offer:3dfil:4651",
       "reasons": [
@@ -7883,16 +7889,6 @@
       "productName": "Smart Print | PETG | Šedá | 1.75mm | 1kg",
       "ean": "5903707919420",
       "cardId": "offer:3dfil:4806",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4812",
-      "shopId": "3dfil",
-      "productName": "ERYONE | PPS CF10 | Black | 1.75mm | 0,5kg",
-      "ean": "8595749100149",
-      "cardId": "offer:3dfil:4812",
       "reasons": [
         "missing-diameter"
       ]
@@ -8219,16 +8215,6 @@
       ]
     },
     {
-      "offerId": "3dfil:998",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA BASIC | Šedá | 1.75mm | 1kg | Refill",
-      "ean": "8594233084736",
-      "cardId": "offer:3dfil:998",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:999",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PETG Translucent | Olive | 1.75mm | 1kg | Refill",
@@ -8236,17 +8222,6 @@
       "cardId": "offer:3dfil:999",
       "reasons": [
         "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "filamenty-brno:50_201_012300B",
-      "shopId": "filamenty-brno",
-      "productName": "3D tiskárna ELEGOO Neptune 4 – FDM 50.201.012300B",
-      "ean": "6976021763566",
-      "cardId": "offer:filamenty-brno:50_201_012300B",
-      "reasons": [
-        "missing-color",
-        "missing-material"
       ]
     },
     {
@@ -8844,16 +8819,6 @@
       ]
     },
     {
-      "offerId": "filamenty-brno:50_203_0819",
-      "shopId": "filamenty-brno",
-      "productName": "Filament ELEGOO PLA RFID 1,75 mm 1 kg, Neonově zelená",
-      "ean": "6932704920480",
-      "cardId": "offer:filamenty-brno:50_203_0819",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
       "offerId": "filamenty-brno:50_203_0822",
       "shopId": "filamenty-brno",
       "productName": "Filament ELEGOO PLA RFID 1,75 mm 1 kg, Nebesky modrá",
@@ -8946,6 +8911,28 @@
       ]
     },
     {
+      "offerId": "filamenty-brno:FG-P103-E1",
+      "shopId": "filamenty-brno",
+      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1",
+      "ean": "5903707920532",
+      "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool",
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ]
+    },
+    {
+      "offerId": "filamenty-brno:FG-P104-E1",
+      "shopId": "filamenty-brno",
+      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1",
+      "ean": "5903707920549",
+      "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool",
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ]
+    },
+    {
       "offerId": "filamenty-brno:FG-P109-E1",
       "shopId": "filamenty-brno",
       "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
@@ -8962,17 +8949,6 @@
       "productName": "Filament Professional Lab PLA-CF Carbon Fiber 1,75 mm 1 kg, Černá FG-P129-E1",
       "ean": "5903707922192",
       "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*%C4%8Dern%C3%A1*1000*1.75*spool",
-      "reasons": [
-        "ean-conflict",
-        "ean-material-conflict"
-      ]
-    },
-    {
-      "offerId": "filamenty-brno:FG-P159-E1",
-      "shopId": "filamenty-brno",
-      "productName": "Filament Professional Lab PLA 1,75 mm 1 kg, Javorová FG-P159-E1",
-      "ean": "5903707922932",
-      "cardId": "offer:filamenty-brno:FG-P159-E1",
       "reasons": [
         "ean-conflict",
         "ean-material-conflict"
@@ -9010,11 +8986,11 @@
       ]
     },
     {
-      "offerId": "filamenty-brno:FG-P210-E1",
+      "offerId": "filamenty-brno:FG-P211-E1",
       "shopId": "filamenty-brno",
-      "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Červená FG-P210-E1",
-      "ean": "5903707923939",
-      "cardId": "offer:filamenty-brno:FG-P210-E1",
+      "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Šedá FG-P211-E1",
+      "ean": "5903707923946",
+      "cardId": "offer:filamenty-brno:FG-P211-E1",
       "reasons": [
         "ean-conflict",
         "ean-material-conflict"
@@ -9026,6 +9002,17 @@
       "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Zelená FG-P212-E1",
       "ean": "5903707923953",
       "cardId": "offer:filamenty-brno:FG-P212-E1",
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ]
+    },
+    {
+      "offerId": "filamenty-brno:FG-P213-E1",
+      "shopId": "filamenty-brno",
+      "productName": "Filament Professional Lab PETG+CF 1,75 mm 1 kg, Fialová FG-P213-E1",
+      "ean": "5903707923960",
+      "cardId": "offer:filamenty-brno:FG-P213-E1",
       "reasons": [
         "ean-conflict",
         "ean-material-conflict"
@@ -9148,16 +9135,6 @@
       "productName": "Filament Sunlu PLA 1,75 mm 1 kg, Transparentní pomerančová",
       "ean": "6933582324094",
       "cardId": "offer:filamenty-brno:SUN-PLA-TRANS-POM",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
-      "offerId": "filamenty-brno:SUN-PLA-WOOD-DREVO",
-      "shopId": "filamenty-brno",
-      "productName": "Filament Sunlu PLA WOOD 1,75 mm 1 kg, Dřevo",
-      "ean": "6933582315467",
-      "cardId": "offer:filamenty-brno:SUN-PLA-WOOD-DREVO",
       "reasons": [
         "missing-color"
       ]
@@ -9467,6 +9444,16 @@
       "productName": "MEDICAL filament přírodní 1,75 mm Smartfil 750 g",
       "ean": "8434000004904",
       "cardId": "offer:materialpro3d:MEDI175SF75NL",
+      "reasons": [
+        "missing-material"
+      ]
+    },
+    {
+      "offerId": "materialpro3d:MTL175CF75BCU",
+      "shopId": "materialpro3d",
+      "productName": "METAL filament COPPERFILL 1,75 mm ColorFabb 750 g",
+      "ean": "8719033555174",
+      "cardId": "offer:materialpro3d:MTL175CF75BCU",
       "reasons": [
         "missing-material"
       ]
@@ -10234,16 +10221,6 @@
       ]
     },
     {
-      "offerId": "materialpro3d:PLA175AP1SBH",
-      "shopId": "materialpro3d",
-      "productName": "PLA filament Sandy Blush 1,75 mm Aurapol 1 kg",
-      "ean": "739988435701",
-      "cardId": "offer:materialpro3d:PLA175AP1SBH",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
       "offerId": "materialpro3d:PLA175AP1SR",
       "shopId": "materialpro3d",
       "productName": "PLA filament stříbrný - tmavá šedá perleť 1,75 mm Aurapol 1 kg",
@@ -10914,16 +10891,6 @@
       ]
     },
     {
-      "offerId": "materialpro3d:PLAS175SP1SSR",
-      "shopId": "materialpro3d",
-      "productName": "PLA Silk filament stříbrný Sterling Silver 1,75 mm Spectrum 1 kg",
-      "ean": "5903175652201",
-      "cardId": "offer:materialpro3d:PLAS175SP1SSR",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
       "offerId": "materialpro3d:PLAS175SP1TGN",
       "shopId": "materialpro3d",
       "productName": "PLA Silk filament zelený Tropical Green 1,75 mm Spectrum 1 kg",
@@ -11398,16 +11365,6 @@
       ]
     },
     {
-      "offerId": "materialpro3d:TIFSCE121",
-      "shopId": "materialpro3d",
-      "productName": "Filament Spectrum PLA Nature FLAX 1,75 mm 0,25 kg",
-      "ean": "5905991400523",
-      "cardId": "offer:materialpro3d:TIFSCE121",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
       "offerId": "materialpro3d:TIFSCE123",
       "shopId": "materialpro3d",
       "productName": "Filament Spectrum PLA Nature PILS BEER 0,25 kg",
@@ -11786,16 +11743,6 @@
       "productName": "Filament Spectrum Pastello PLA 1,75 mm LEMON CREAM 1 kg",
       "ean": "5903175655202",
       "cardId": "offer:materialpro3d:TIFSCM122",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
-      "offerId": "materialpro3d:TIFSCM123",
-      "shopId": "materialpro3d",
-      "productName": "Filament Spectrum Pastello PLA 1,75 mm PALE SALMON 1 kg",
-      "ean": "5903175654908",
-      "cardId": "offer:materialpro3d:TIFSCM123",
       "reasons": [
         "missing-color"
       ]

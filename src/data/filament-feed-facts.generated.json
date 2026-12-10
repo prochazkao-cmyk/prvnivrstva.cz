@@ -4,18 +4,18 @@
   "shops": [
     {
       "shopId": "3dfil",
-      "fetchedAt": "2026-12-08T12:32:07.655Z",
-      "xmlBytes": 6581140
+      "fetchedAt": "2026-12-10T16:06:58.590Z",
+      "xmlBytes": 6636746
     },
     {
       "shopId": "filamenty-brno",
-      "fetchedAt": "2026-12-08T12:32:04.213Z",
-      "xmlBytes": 6272116
+      "fetchedAt": "2026-12-10T16:06:54.983Z",
+      "xmlBytes": 6115361
     },
     {
       "shopId": "materialpro3d",
-      "fetchedAt": "2026-12-08T12:32:00.663Z",
-      "xmlBytes": 14942256
+      "fetchedAt": "2026-12-10T16:06:51.302Z",
+      "xmlBytes": 14877232
     }
   ],
   "offers": {
@@ -69,14 +69,6 @@
     },
     "3dfil:1008": {
       "ean": "8594233084828",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:1009": {
-      "ean": "6977252426985",
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
@@ -144,14 +136,6 @@
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:1125": {
-      "ean": "8594233084934",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -235,8 +219,8 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:1181": {
-      "ean": "8594233085184",
+    "3dfil:1180": {
+      "ean": "8594233085177",
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
@@ -285,6 +269,14 @@
     },
     "3dfil:1189": {
       "ean": "8594233085269",
+      "invalidEan": null,
+      "form": "refill",
+      "formRule": "param-refill",
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:1190": {
+      "ean": "8594233085276",
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
@@ -499,14 +491,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:1375": {
-      "ean": "8594233085443",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:1382": {
       "ean": "8594233082718",
       "invalidEan": null,
@@ -525,6 +509,14 @@
     },
     "3dfil:1407": {
       "ean": "8594233082732",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:1408": {
+      "ean": "8594233082749",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -635,6 +627,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
+    "3dfil:1454": {
+      "ean": "8594233082886",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
     "3dfil:1455": {
       "ean": "8594233082893",
       "invalidEan": null,
@@ -669,14 +669,6 @@
     },
     "3dfil:1531": {
       "ean": "8720574342376",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:1533": {
-      "ean": "8594233089601",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -1243,14 +1235,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:2142": {
-      "ean": "8594233083784",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:2164": {
       "ean": "8594233080479",
       "invalidEan": null,
@@ -1301,6 +1285,14 @@
     },
     "3dfil:2179": {
       "ean": "8594233080523",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:2181": {
+      "ean": "8594233083807",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -1387,22 +1379,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:2206": {
-      "ean": "8594233081308",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:2207": {
-      "ean": "8594233081315",
-      "invalidEan": null,
-      "form": "spool",
-      "formRule": "param-spool",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:224": {
       "ean": "8720574346633",
       "invalidEan": null,
@@ -1453,14 +1429,6 @@
     },
     "3dfil:2291": {
       "ean": "8594233083821",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:2296": {
-      "ean": "8594233083838",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -1612,7 +1580,7 @@
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
     "3dfil:2398": {
-      "ean": "8594233086211",
+      "ean": "5903707920532",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -1899,14 +1867,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:2645": {
-      "ean": "8594233084118",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:2653": {
       "ean": "8594233084132",
       "invalidEan": null,
@@ -1960,6 +1920,14 @@
       "invalidEan": null,
       "form": "spool",
       "formRule": "param-spool",
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:2686": {
+      "ean": "5903707920549",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -2147,14 +2115,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:2944": {
-      "ean": "5906269965553",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:2945": {
       "ean": "5906269965607",
       "invalidEan": null,
@@ -2227,6 +2187,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
+    "3dfil:2992": {
+      "ean": "8594233085801",
+      "invalidEan": null,
+      "form": "spool",
+      "formRule": "param-spool",
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
     "3dfil:3019": {
       "ean": "8594233081889",
       "invalidEan": null,
@@ -2285,6 +2253,14 @@
     },
     "3dfil:3049": {
       "ean": "8594233084316",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:3053": {
+      "ean": "8594233085825",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -2851,14 +2827,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:3394": {
-      "ean": "8594233086020",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:3395": {
       "ean": "8594233086037",
       "invalidEan": null,
@@ -2965,14 +2933,6 @@
     },
     "3dfil:3464": {
       "ean": "5903707918560",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:3492": {
-      "ean": "5903707922222",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -3203,6 +3163,22 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
+    "3dfil:3615": {
+      "ean": "8594233088000",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:3616": {
+      "ean": "5903707923731",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
     "3dfil:3617": {
       "ean": "8594233088024",
       "invalidEan": null,
@@ -3245,6 +3221,14 @@
     },
     "3dfil:3643": {
       "ean": "5906269968523",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:3651": {
+      "ean": "5903707923946",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -3368,22 +3352,6 @@
       "invalidEan": null,
       "form": null,
       "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:3705": {
-      "ean": null,
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:3707": {
-      "ean": "8594233089489",
-      "invalidEan": null,
-      "form": "spool",
-      "formRule": "param-spool",
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -3632,6 +3600,14 @@
       "invalidEan": null,
       "form": null,
       "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:3832": {
+      "ean": "8594233088505",
+      "invalidEan": null,
+      "form": "refill",
+      "formRule": "param-refill",
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -3915,24 +3891,16 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
+    "3dfil:4029": {
+      "ean": "5903707923960",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
     "3dfil:403": {
       "ean": "8594233082312",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:4030": {
-      "ean": "5903707923939",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:4031": {
-      "ean": "5903707923670",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -4235,6 +4203,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
+    "3dfil:4170": {
+      "ean": "8594233089076",
+      "invalidEan": null,
+      "form": "refill",
+      "formRule": "param-refill",
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
     "3dfil:4171": {
       "ean": "8594233089069",
       "invalidEan": null,
@@ -4411,6 +4387,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
+    "3dfil:4287": {
+      "ean": "8594233089212",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
     "3dfil:4288": {
       "ean": "8594233089229",
       "invalidEan": null,
@@ -4483,14 +4467,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:4320": {
-      "ean": "8594233089243",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:4322": {
       "ean": "8594233089267",
       "invalidEan": null,
@@ -4539,14 +4515,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:4341": {
-      "ean": "8594233089366",
-      "invalidEan": null,
-      "form": "spool",
-      "formRule": "param-spool",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:4343": {
       "ean": "8594233089380",
       "invalidEan": null,
@@ -4565,14 +4533,6 @@
     },
     "3dfil:4345": {
       "ean": "8594233089410",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:4346": {
-      "ean": "8594233089403",
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
@@ -4656,6 +4616,22 @@
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:4391": {
+      "ean": "8594233089540",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
+    },
+    "3dfil:4392": {
+      "ean": "8594233089540",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -5067,8 +5043,8 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:4594": {
-      "ean": "5903707922932",
+    "3dfil:4599": {
+      "ean": "8594233086136",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -5293,14 +5269,6 @@
     },
     "3dfil:4806": {
       "ean": "5903707919420",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:4812": {
-      "ean": "8595749100149",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -5563,14 +5531,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:998": {
-      "ean": "8594233084736",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:999": {
       "ean": "8594233084743",
       "invalidEan": null,
@@ -5578,14 +5538,6 @@
       "formRule": "param-refill",
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "filamenty-brno:50_201_012300B": {
-      "ean": "6976021763566",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
     "filamenty-brno:50_201_013300B": {
       "ean": "6976021763573",
@@ -7491,14 +7443,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Standardní PLA filament"
     },
-    "filamenty-brno:50_203_0819": {
-      "ean": "6932704920480",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Standardní PLA filament"
-    },
     "filamenty-brno:50_203_0820": {
       "ean": "6932704920497",
       "invalidEan": null,
@@ -7875,14 +7819,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PETG filament | PETG+ filament"
     },
-    "filamenty-brno:ABA-PETG-PLUS-REFILL-CER": {
-      "ean": "8594210630406",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PETG filament | PETG+ filament"
-    },
     "filamenty-brno:ABA-PETG-PLUS-SED": {
       "ean": "8594210630550",
       "invalidEan": null,
@@ -8021,14 +7957,6 @@
     },
     "filamenty-brno:FG-P106-E1": {
       "ean": "5903707920563",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA Silk filament"
-    },
-    "filamenty-brno:FG-P107-E1": {
-      "ean": "5903707920570",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -8186,14 +8114,6 @@
       "formRule": null,
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | TPU filament | TPU 95A filamenty"
-    },
-    "filamenty-brno:FG-P127-E1": {
-      "ean": "5903707922178",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PETG filament | Standardní PETG filament"
     },
     "filamenty-brno:FG-P128-E1": {
       "ean": "5903707922185",
@@ -8595,14 +8515,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "filamenty-brno:FG-P198-E1": {
-      "ean": "5903707923694",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "filamenty-brno:FG-P199-E1": {
       "ean": "5903707923700",
       "invalidEan": null,
@@ -8626,6 +8538,14 @@
       "formRule": null,
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | HS PLA filament"
+    },
+    "filamenty-brno:FG-P200-E1": {
+      "ean": "5903707923717",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Filamenty pro 3D tiskárny | PETG filament | Standardní PETG filament"
     },
     "filamenty-brno:FG-P201-E1": {
       "ean": "5903707923724",
@@ -8731,14 +8651,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA Matte filament"
     },
-    "filamenty-brno:FG-P221-E1": {
-      "ean": "5903707924042",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PETG filament | PETG Matte filamenty"
-    },
     "filamenty-brno:FG-P222-E1": {
       "ean": "5903707924059",
       "invalidEan": null,
@@ -8802,14 +8714,6 @@
       "formRule": null,
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | ABS filament | ABS+ filamenty"
-    },
-    "filamenty-brno:FG-P30-E1": {
-      "ean": "5903707918546",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
     "filamenty-brno:FG-P31-E1": {
       "ean": "5903707918553",
@@ -9019,14 +8923,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Standardní PLA filament"
     },
-    "filamenty-brno:FG-P68-E1": {
-      "ean": "5903707918928",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Standardní PLA filament"
-    },
     "filamenty-brno:FG-P7-E1": {
       "ean": "5903707918317",
       "invalidEan": null,
@@ -9189,14 +9085,6 @@
     },
     "filamenty-brno:FG-P90-E1": {
       "ean": "5903707919147",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "filamenty-brno:FG-P91-E1": {
-      "ean": "5903707920419",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -9427,14 +9315,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "filamenty-brno:SUN-PA6-GF-CER": {
-      "ean": "6933582323899",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "filamenty-brno:SUN-PA6-GF-SED": {
       "ean": "6933582323905",
       "invalidEan": null,
@@ -9461,14 +9341,6 @@
     },
     "filamenty-brno:SUN-PETG-LUM-CERV": {
       "ean": "6933582315795",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PETG filament | Standardní PETG filament"
-    },
-    "filamenty-brno:SUN-PETG-LUM-MOD": {
-      "ean": "6933582315818",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -9549,14 +9421,6 @@
     },
     "filamenty-brno:SUN-PLA-DUH3": {
       "ean": "6933582316624",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Standardní PLA filament"
-    },
-    "filamenty-brno:SUN-PLA-DUH4": {
-      "ean": "6933582316631",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -10339,14 +10203,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Special PLA filament"
     },
-    "filamenty-brno:SUN-PLA-WOOD-DREVO": {
-      "ean": "6933582315467",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Standardní PLA filament"
-    },
     "filamenty-brno:SUN-PLA-WOOD-JAVOR": {
       "ean": "6933582315450",
       "invalidEan": null,
@@ -10539,14 +10395,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "filamenty-brno:SUN-SILK-PLA-PLUS-DUH1": {
-      "ean": "6933582315535",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
-    },
     "filamenty-brno:SUN-SILK-PLA-PLUS-DUH2": {
       "ean": "6933582315542",
       "invalidEan": null,
@@ -10579,14 +10427,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
     },
-    "filamenty-brno:SUN-SILK-PLA-PLUS-MOD-FIA-CERV-ZLA": {
-      "ean": "6933582322281",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
-    },
     "filamenty-brno:SUN-SILK-PLA-PLUS-MOD-FIA-ORA-ZLU": {
       "ean": "6933582322274",
       "invalidEan": null,
@@ -10597,14 +10437,6 @@
     },
     "filamenty-brno:SUN-SILK-PLA-PLUS-MOD-ZEL": {
       "ean": "6933582315610",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
-    },
-    "filamenty-brno:SUN-SILK-PLA-PLUS-MOD-ZEL-FIA": {
-      "ean": "6933582315696",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -11675,6 +11507,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
+    "materialpro3d:ASA175SP1DBK": {
+      "ean": "5903175650085",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
+    },
     "materialpro3d:ASA175SP1DGY": {
       "ean": "5903175650108",
       "invalidEan": null,
@@ -12451,6 +12291,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
+    "materialpro3d:MTL175CF75BCU": {
+      "ean": "8719033555174",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
+    },
     "materialpro3d:MTL175CF75BZ": {
       "ean": "8719033555075",
       "invalidEan": null,
@@ -12605,14 +12453,6 @@
     },
     "materialpro3d:NYLLW175SP05NL": {
       "ean": "5903175651419",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:NYLLW175SP1BK": {
-      "ean": "5903175659538",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -13723,6 +13563,14 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
+    "materialpro3d:PETG175DD5BK": {
+      "ean": "5902280030973",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
+    },
     "materialpro3d:PETG175DD5BOE": {
       "ean": null,
       "invalidEan": null,
@@ -13837,14 +13685,6 @@
     },
     "materialpro3d:PETG175PA1JGNNFC": {
       "ean": "8594173675537",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:PETG175PA1MBKNFC": {
-      "ean": "8594173675766",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -14403,14 +14243,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:PETG175SP1LG": {
-      "ean": "5903175653901",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:PETG175SP1LGN": {
       "ean": "5903175657565",
       "invalidEan": null,
@@ -14437,14 +14269,6 @@
     },
     "materialpro3d:PETG175SP1NBE": {
       "ean": "5903175652119",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:PETG175SP1OG": {
-      "ean": "5903175653932",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -14581,6 +14405,14 @@
     },
     "materialpro3d:PETGC175SF1SBK": {
       "ean": "8434429518358",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
+    },
+    "materialpro3d:PETGCF175FB75BK": {
+      "ean": "5902560992878",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -15355,14 +15187,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:PLA175AP1SBH": {
-      "ean": "739988435701",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:PLA175AP1SR": {
       "ean": "748367684784",
       "invalidEan": null,
@@ -15413,6 +15237,14 @@
     },
     "materialpro3d:PLA175DD1BGN": {
       "ean": "5902280030683",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
+    },
+    "materialpro3d:PLA175DD1BK": {
+      "ean": "5902280030652",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -17419,14 +17251,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:PLA175SP1GIDB": {
-      "ean": "5903175652959",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:PLA175SP1IBGE": {
       "ean": "5903175657053",
       "invalidEan": null,
@@ -18667,14 +18491,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:PLAS175SP1SSR": {
-      "ean": "5903175652201",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:PLAS175SP1TGN": {
       "ean": "5903175652089",
       "invalidEan": null,
@@ -19771,14 +19587,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:TIF052140": {
-      "ean": "8716309088589",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:TIF052180": {
       "ean": "8716309088633",
       "invalidEan": null,
@@ -19837,14 +19645,6 @@
     },
     "materialpro3d:TIF0521V0": {
       "ean": "8716309094702",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIF0521W0": {
-      "ean": "8716309094757",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -20163,14 +19963,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:TIFSC1212": {
-      "ean": "5903175651839",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:TIFSC1213": {
       "ean": "5903175651044",
       "invalidEan": null,
@@ -20213,14 +20005,6 @@
     },
     "materialpro3d:TIFSC1219": {
       "ean": "5903175658319",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSC1221": {
-      "ean": "5903175658364",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -20685,14 +20469,6 @@
     },
     "materialpro3d:TIFSCE118": {
       "ean": "5905991400493",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSCE121": {
-      "ean": "5905991400523",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -21277,22 +21053,6 @@
     },
     "materialpro3d:TIFSCE248": {
       "ean": "5903175654458",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSCE249": {
-      "ean": "5903175654465",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSCE250": {
-      "ean": "5903175654472",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -22499,14 +22259,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:TIFSCF140": {
-      "ean": "5905991405436",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:TIFSCF141": {
       "ean": "5905991405443",
       "invalidEan": null,
@@ -22589,14 +22341,6 @@
     },
     "materialpro3d:TIFSCF151": {
       "ean": "5907138400410",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSCF152": {
-      "ean": "5907138400427",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -22811,14 +22555,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:TIFSCF181": {
-      "ean": "5905991406303",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:TIFSCF182": {
       "ean": "5905991406310",
       "invalidEan": null,
@@ -22893,14 +22629,6 @@
     },
     "materialpro3d:TIFSCF198": {
       "ean": "5907138401349",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSCF199": {
-      "ean": "5907138401356",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -23659,14 +23387,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:TIFSCF305": {
-      "ean": "5907138403695",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:TIFSCF306": {
       "ean": "5907138413595",
       "invalidEan": null,
@@ -24091,14 +23811,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
     },
-    "materialpro3d:TIFSCM123": {
-      "ean": "5903175654908",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
     "materialpro3d:TIFSCM124": {
       "ean": "5903175654892",
       "invalidEan": null,
@@ -24157,6 +23869,14 @@
     },
     "materialpro3d:TIFSCM142": {
       "ean": "5903175659507",
+      "invalidEan": null,
+      "form": null,
+      "formRule": null,
+      "formConflict": false,
+      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
+    },
+    "materialpro3d:TIFSCM143": {
+      "ean": "5903175659460",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -25381,14 +25101,6 @@
     },
     "materialpro3d:TIFSCRA08": {
       "ean": "5905991404224",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | 3D tiskárny"
-    },
-    "materialpro3d:TIFSCRA09": {
-      "ean": "5905991404231",
       "invalidEan": null,
       "form": null,
       "formRule": null,
