@@ -7,28 +7,28 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3217 |
-| dlaždice dřív (materiál + barva + hmotnost) | 715 |
-| dlaždice teď | 2151 |
-| nabídky spojené podle EAN | 101 |
-| z toho mezi obchody | 70 |
-| skupiny EAN mezi obchody spojené / nespojené | 31 / 12 |
-| skupiny EAN spojené | 46 |
+| nabídky | 3216 |
+| dlaždice dřív (materiál + barva + hmotnost) | 714 |
+| dlaždice teď | 2153 |
+| nabídky spojené podle EAN | 99 |
+| z toho mezi obchody | 68 |
+| skupiny EAN mezi obchody spojené / nespojené | 30 / 12 |
+| skupiny EAN spojené | 45 |
 | skupiny EAN viděné a nespojené | 13 |
-| nabídky na společné dlaždici v jednom obchodě | 1332 |
+| nabídky na společné dlaždici v jednom obchodě | 1331 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1064 |
+| nabídky v revizi | 1063 |
 | značky před aliasem / po aliasu | 42 / 40 |
-| materiály před aliasem / po aliasu | 51 / 50 |
+| materiály před aliasem / po aliasu | 52 / 51 |
 | barvy před aliasem / po aliasu | 70 / 70 |
 
 ## Důvody revize
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 742 |
-| missing-color | 334 |
+| missing-diameter | 743 |
+| missing-color | 332 |
 | missing-material | 69 |
 | ean-conflict | 26 |
 | ean-material-conflict | 24 |
@@ -55,7 +55,7 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla||1000`: 138 nabídek, 17 značek.
+Původní klíč `pla||1000`: 137 nabídek, 17 značek.
 - `offer:materialpro3d:PLA175LB1DK` — 3DLabPrint · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PolyLight 1.0 LW PLA dark filament 1,75 mm 3DLabPrint 1 kg)
 - `offer:3dfil:447` — 3DPower · PLA · neuvedeno · 1 kg · cívka (3dfil, 3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg)
 - `offer:materialpro3d:PLA175AP1HSN` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament tělový skin human color 1,75 mm Aurapol 1 kg)
