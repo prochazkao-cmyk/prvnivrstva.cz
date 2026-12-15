@@ -7,41 +7,36 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3216 |
-| dlaždice dřív (materiál + barva + hmotnost) | 714 |
-| dlaždice teď | 2153 |
-| nabídky spojené podle EAN | 99 |
-| z toho mezi obchody | 68 |
-| skupiny EAN mezi obchody spojené / nespojené | 30 / 12 |
-| skupiny EAN spojené | 45 |
-| skupiny EAN viděné a nespojené | 13 |
-| nabídky na společné dlaždici v jednom obchodě | 1331 |
+| nabídky | 3228 |
+| dlaždice dřív (materiál + barva + hmotnost) | 712 |
+| dlaždice teď | 2167 |
+| nabídky spojené podle EAN | 92 |
+| z toho mezi obchody | 61 |
+| skupiny EAN mezi obchody spojené / nespojené | 27 / 10 |
+| skupiny EAN spojené | 42 |
+| skupiny EAN viděné a nespojené | 11 |
+| nabídky na společné dlaždici v jednom obchodě | 1336 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1063 |
-| značky před aliasem / po aliasu | 42 / 40 |
+| nabídky v revizi | 1059 |
+| značky před aliasem / po aliasu | 41 / 39 |
 | materiály před aliasem / po aliasu | 52 / 51 |
-| barvy před aliasem / po aliasu | 70 / 70 |
+| barvy před aliasem / po aliasu | 71 / 71 |
 
 ## Důvody revize
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 743 |
-| missing-color | 332 |
-| missing-material | 69 |
-| ean-conflict | 26 |
-| ean-material-conflict | 24 |
-| form-param-disagrees | 9 |
+| missing-diameter | 744 |
+| missing-color | 329 |
+| missing-material | 67 |
+| ean-conflict | 22 |
+| ean-material-conflict | 20 |
+| form-param-disagrees | 10 |
 | ean-brand-conflict | 4 |
 | ean-weight-conflict | 2 |
 
 ## EAN přes víc obchodů
-
-`ean:5903707918508` — Professional Lab · PETG · černá · 1 kg · 1,75 mm · cívka (EAN 5903707918508)
-- 3dfil `3dfil:2360` — PROF. LAB | PETG | Černá | 1.75mm | 1kg
-- filamenty-brno `filamenty-brno:FG-P26-E1` — Filament Professional Lab PETG 1,75 mm 1 kg, Černá FG-P26-E1
-- materialpro3d `materialpro3d:PETG175PL1BK` — PETG filament 1,75 mm černý Professional Lab 1 kg
 
 `ean:5903707918539` — Professional Lab · PETG · modrá · 1 kg · 1,75 mm · cívka (EAN 5903707918539)
 - 3dfil `3dfil:3826` — PROF. LAB | PETG | Modrá | 1.75mm | 1kg
@@ -53,16 +48,20 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 - filamenty-brno `filamenty-brno:FG-P31-E1` — Filament Professional Lab PETG 1,75 mm 1 kg, Zelená FG-P31-E1
 - materialpro3d `materialpro3d:PETG175PL1GN` — PETG filament 1,75 mm zelený Professional Lab 1 kg
 
+`ean:5903707918584` — Professional Lab · PETG · žlutá · 1 kg · 1,75 mm · cívka (EAN 5903707918584)
+- 3dfil `3dfil:3514` — PROF. LAB | PETG | Žlutá | 1.75mm | 1kg
+- filamenty-brno `filamenty-brno:FG-P34-E1` — Filament Professional Lab PETG 1,75 mm 1 kg, Žlutá FG-P34-E1
+- materialpro3d `materialpro3d:PETG175PL1YW` — PETG filament 1,75 mm žlutý Professional Lab 1 kg
+
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla||1000`: 137 nabídek, 17 značek.
-- `offer:materialpro3d:PLA175LB1DK` — 3DLabPrint · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PolyLight 1.0 LW PLA dark filament 1,75 mm 3DLabPrint 1 kg)
+Původní klíč `pla||1000`: 134 nabídek, 17 značek.
 - `offer:3dfil:447` — 3DPower · PLA · neuvedeno · 1 kg · cívka (3dfil, 3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg)
 - `offer:materialpro3d:PLA175AP1HSN` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament tělový skin human color 1,75 mm Aurapol 1 kg)
+- `offer:3dfil:1013` — Bambu Lab · PLA · neuvedeno · 1 kg · refill (3dfil, BAMBU LAB | PLA BASIC | Tyrkysová | 1.75mm | 1kg | Refill)
 
 ## EAN, které se nespojilo
 
-- EAN 5903707920488 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2395 (PROF. LAB | Pla Dual Silk | Černá-zlatá | 1.75mm | 1kg); filamenty-brno:FG-P98-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný zlatě-černá FG-P98-E1)
 - EAN 5903707920525 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2399 (PROF. LAB | Pla Dual Silk | Černá-fialová | 1.75mm | 1kg); filamenty-brno:FG-P102-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný černě-fialová FG-P102-E1)
 - EAN 5903707920532 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2398 (PROF. LAB | Pla Dual Silk | Černá-modrá | 1.75mm | 1kg); filamenty-brno:FG-P103-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1)
 - EAN 5903707920549 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2686 (PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg); filamenty-brno:FG-P104-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1)
@@ -71,7 +70,6 @@ Původní klíč `pla||1000`: 137 nabídek, 17 značek.
 - EAN 5903707923922 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3653 (PROF. LAB | PETG-CF | Blue | 1.75mm | 1kg); filamenty-brno:FG-P209-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Modrá FG-P209-E1)
 - EAN 5903707923946 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3651 (PROF. LAB | PETG-CF | Grey | 1.75mm | 1kg); filamenty-brno:FG-P211-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Šedá FG-P211-E1)
 - EAN 5903707923953 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3708 (PROF. LAB | PETG-CF | Green | 1.75mm | 1kg); filamenty-brno:FG-P212-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Zelená FG-P212-E1)
-- EAN 5903707923960 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4029 (PROF. LAB | PETG-CF | Purple | 1.75mm | 1kg); filamenty-brno:FG-P213-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Fialová FG-P213-E1)
 - EAN 6932704920299 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3697 (ELEGOO | PETG-CF | Grey | 1.75mm | 1kg); filamenty-brno:50_203_0648 (Filament ELEGOO PETG-CF Carbon fiber 1,75 mm 0,5 kg, Šedá)
 - EAN 6933582322250 — 3dfil, filamenty-brno — ean-brand-conflict, ean-conflict, ean-weight-conflict — 3dfil:4413 (SUNLU | PP | Natur | 1.75mm | 0,8kg); filamenty-brno:SUN-PP-PRI (Filament Sunlu PP 1,75 mm 1 kg, Přírodní)
 - EAN 8595749100088 — 3dfil — ean-brand-conflict, ean-conflict, ean-material-conflict — 3dfil:4705 (ERYONE | ASA | Bílá | 1.75mm | 1kg); 3dfil:4747 (BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Spool)
