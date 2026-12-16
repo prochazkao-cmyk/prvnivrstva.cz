@@ -234,7 +234,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:2671,3dfil,8594233081490,offer:3dfil:2671,missing-diameter,ELEGOO | PLA Silk | Stříbrná | 1.75mm | 1kg
 3dfil:2673,3dfil,8594233081513,offer:3dfil:2673,missing-diameter,ELEGOO | PLA Silk | Coral Pink | 1.75mm | 1kg
 3dfil:2685,3dfil,8594233081551,offer:3dfil:2685,missing-diameter,ELEGOO | PETG Pro | Pink (růžová) | 1.75mm | 1kg
-3dfil:2686,3dfil,5903707920549,offer:3dfil:2686,ean-conflict|ean-material-conflict|missing-diameter,PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg
+3dfil:2686,3dfil,5903707920549,offer:3dfil:2686,missing-diameter,PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg
 3dfil:2698,3dfil,8594233081575,offer:3dfil:2698,missing-diameter,ELEGOO | Rapid PETG | Space Grey | 1.75mm | 1kg
 3dfil:2707,3dfil,8594233080189,offer:3dfil:2707,missing-diameter,ERYONE | Nylon (PA6) | Black | 1.75mm | 1kg
 3dfil:2718,3dfil,8594233081605,offer:3dfil:2718,missing-diameter,ELEGOO | TPU 95A | Red | 1.75mm | 1kg
@@ -759,7 +759,6 @@ filamenty-brno:50_203_0850,filamenty-brno,6932704921319,offer:filamenty-brno:50_
 filamenty-brno:50_204_0104,filamenty-brno,6932704905401,offer:filamenty-brno:50_204_0104,missing-color|missing-material,"Držák cívky ELEGOO pro OrangeStorm Giga, 5 kg"
 filamenty-brno:FG-P102-E1,filamenty-brno,5903707920525,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný černě-fialová FG-P102-E1"
 filamenty-brno:FG-P103-E1,filamenty-brno,5903707920532,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1"
-filamenty-brno:FG-P104-E1,filamenty-brno,5903707920549,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1"
 filamenty-brno:FG-P109-E1,filamenty-brno,5903707920594,shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1"
 filamenty-brno:FG-P129-E1,filamenty-brno,5903707922192,shop:filamenty-brno:Professional%20Lab**PLA*%C4%8Dern%C3%A1*1000*1.75*spool,ean-conflict|ean-material-conflict,"Filament Professional Lab PLA-CF Carbon Fiber 1,75 mm 1 kg, Černá FG-P129-E1"
 filamenty-brno:FG-P182-E1,filamenty-brno,5903707923168,offer:filamenty-brno:FG-P182-E1,missing-color,"Filament Professional Lab PLA 1,75 mm 1 kg, Cihlová FG-P182-E1"
@@ -994,6 +993,7 @@ materialpro3d:TIFSC1L01,materialpro3d,5903175652416,offer:materialpro3d:TIFSC1L0
 materialpro3d:TIFSCE101,materialpro3d,5903175659637,offer:materialpro3d:TIFSCE101,missing-material,"Filament Spectrum GreenyPro 1,75 mm DARK GREY 1 kg"
 materialpro3d:TIFSCE103,materialpro3d,5903175659644,offer:materialpro3d:TIFSCE103,missing-material,"Filament Spectrum GreenyPro 1,75 mm LIGHT GREY 1 kg"
 materialpro3d:TIFSCE104,materialpro3d,5903175659651,offer:materialpro3d:TIFSCE104,missing-material,"Filament Spectrum GreenyPro 1,75 mm ULTRAMARINE BLUE 1 kg"
+materialpro3d:TIFSCE121,materialpro3d,5905991400523,offer:materialpro3d:TIFSCE121,missing-color,"Filament Spectrum PLA Nature FLAX 1,75 mm 0,25 kg"
 materialpro3d:TIFSCE123,materialpro3d,5905991400547,offer:materialpro3d:TIFSCE123,missing-color|missing-diameter,"Filament Spectrum PLA Nature PILS BEER 0,25 kg"
 materialpro3d:TIFSCE125,materialpro3d,5903175659941,offer:materialpro3d:TIFSCE125,missing-color|missing-diameter,Filament Spectrum PLA Nature ALGAE NORI 1 kg
 materialpro3d:TIFSCE128,materialpro3d,5903175659972,offer:materialpro3d:TIFSCE128,missing-color,"Filament Spectrum PLA Nature HEMP 1,75 mm 1 kg"
@@ -1037,6 +1037,7 @@ materialpro3d:TIFSCM175,materialpro3d,5903175659125,offer:materialpro3d:TIFSCM17
 materialpro3d:TIFSCM208,materialpro3d,5903175655462,offer:materialpro3d:TIFSCM208,missing-color,"Filament Spectrum 5PACK PLA SILK 1,75 mm (5x 0,25 kg)"
 materialpro3d:TIFSCM213,materialpro3d,5903175659514,offer:materialpro3d:TIFSCM213,missing-color,"Filament Spectrum 5PACK PLA Crystal 1,75 mm (5x 0,25 kg)"
 materialpro3d:TIFSCM217,materialpro3d,5903175659545,offer:materialpro3d:TIFSCM217,missing-color,"Filament Spectrum 5PACK Pastello PLA 1,75 mm (5x 0,25 kg)"
+materialpro3d:TIFSCM226,materialpro3d,5905991400820,offer:materialpro3d:TIFSCM226,missing-color,"Filament Spectrum PLA SILK RAINBOW 1,75 mm FIRE RED 1 kg"
 materialpro3d:TIFSCM270,materialpro3d,5907138401516,offer:materialpro3d:TIFSCM270,missing-color,"Filament Spectrum PLA Premium 1,75 mm TOOLING TURQUOISE 1 kg"
 materialpro3d:TIFSCR308,materialpro3d,5905991403647,offer:materialpro3d:TIFSCR308,missing-color,"Filament Spectrum ReFill Pastello PLA 1,75 mm LEMON CREAM 1 kg"
 materialpro3d:TIFSCR309,materialpro3d,5905991403654,offer:materialpro3d:TIFSCR309,missing-color,"Filament Spectrum ReFill Pastello PLA 1,75 mm PALE SALMON 1 kg"
