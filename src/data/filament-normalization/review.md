@@ -7,18 +7,18 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3235 |
+| nabídky | 3238 |
 | dlaždice dřív (materiál + barva + hmotnost) | 710 |
-| dlaždice teď | 2170 |
-| nabídky spojené podle EAN | 92 |
-| z toho mezi obchody | 61 |
-| skupiny EAN mezi obchody spojené / nespojené | 27 / 9 |
-| skupiny EAN spojené | 42 |
+| dlaždice teď | 2173 |
+| nabídky spojené podle EAN | 90 |
+| z toho mezi obchody | 59 |
+| skupiny EAN mezi obchody spojené / nespojené | 26 / 9 |
+| skupiny EAN spojené | 41 |
 | skupiny EAN viděné a nespojené | 10 |
-| nabídky na společné dlaždici v jednom obchodě | 1342 |
+| nabídky na společné dlaždici v jednom obchodě | 1344 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1060 |
+| nabídky v revizi | 1064 |
 | značky před aliasem / po aliasu | 41 / 39 |
 | materiály před aliasem / po aliasu | 52 / 51 |
 | barvy před aliasem / po aliasu | 71 / 71 |
@@ -27,8 +27,8 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 744 |
-| missing-color | 331 |
+| missing-diameter | 748 |
+| missing-color | 333 |
 | missing-material | 67 |
 | ean-conflict | 20 |
 | ean-material-conflict | 18 |
@@ -55,10 +55,10 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla||1000`: 135 nabídek, 17 značek.
+Původní klíč `pla||1000`: 136 nabídek, 17 značek.
 - `offer:3dfil:447` — 3DPower · PLA · neuvedeno · 1 kg · cívka (3dfil, 3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg)
 - `offer:materialpro3d:PLA175AP1HSN` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament tělový skin human color 1,75 mm Aurapol 1 kg)
-- `offer:3dfil:1013` — Bambu Lab · PLA · neuvedeno · 1 kg · refill (3dfil, BAMBU LAB | PLA BASIC | Tyrkysová | 1.75mm | 1kg | Refill)
+- `offer:3dfil:1003` — Bambu Lab · PLA · neuvedeno · 1 kg · refill (3dfil, BAMBU LAB | PLA BASIC | Blue Grey | 1.75mm | 1kg | Refill)
 
 ## EAN, které se nespojilo
 
