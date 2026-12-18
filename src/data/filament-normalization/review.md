@@ -7,15 +7,15 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3238 |
+| nabídky | 3232 |
 | dlaždice dřív (materiál + barva + hmotnost) | 710 |
-| dlaždice teď | 2173 |
-| nabídky spojené podle EAN | 90 |
-| z toho mezi obchody | 59 |
-| skupiny EAN mezi obchody spojené / nespojené | 26 / 9 |
-| skupiny EAN spojené | 41 |
+| dlaždice teď | 2172 |
+| nabídky spojené podle EAN | 85 |
+| z toho mezi obchody | 54 |
+| skupiny EAN mezi obchody spojené / nespojené | 24 / 9 |
+| skupiny EAN spojené | 39 |
 | skupiny EAN viděné a nespojené | 10 |
-| nabídky na společné dlaždici v jednom obchodě | 1344 |
+| nabídky na společné dlaždici v jednom obchodě | 1341 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
 | nabídky v revizi | 1064 |
@@ -27,21 +27,16 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 748 |
-| missing-color | 333 |
+| missing-diameter | 751 |
+| missing-color | 331 |
 | missing-material | 67 |
 | ean-conflict | 20 |
 | ean-material-conflict | 18 |
-| form-param-disagrees | 10 |
+| form-param-disagrees | 11 |
 | ean-brand-conflict | 4 |
 | ean-weight-conflict | 2 |
 
 ## EAN přes víc obchodů
-
-`ean:5903707918539` — Professional Lab · PETG · modrá · 1 kg · 1,75 mm · cívka (EAN 5903707918539)
-- 3dfil `3dfil:3826` — PROF. LAB | PETG | Modrá | 1.75mm | 1kg
-- filamenty-brno `filamenty-brno:FG-P29-E1` — Filament Professional Lab PETG 1,75 mm 1 kg, Modrá FG-P29-E1
-- materialpro3d `materialpro3d:PETG175PL1BE` — PETG filament 1,75 mm modrý Professional Lab 1 kg
 
 `ean:5903707918553` — Professional Lab · PETG · zelená · 1 kg · 1,75 mm · cívka (EAN 5903707918553)
 - 3dfil `3dfil:2361` — PROF. LAB | PETG | Zelená | 1.75mm | 1kg
@@ -53,9 +48,14 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 - filamenty-brno `filamenty-brno:FG-P34-E1` — Filament Professional Lab PETG 1,75 mm 1 kg, Žlutá FG-P34-E1
 - materialpro3d `materialpro3d:PETG175PL1YW` — PETG filament 1,75 mm žlutý Professional Lab 1 kg
 
+`ean:5903707918607` — Professional Lab · PETG · stříbrná · 1 kg · 1,75 mm · cívka (EAN 5903707918607)
+- 3dfil `3dfil:3167` — PROF. LAB | PETG | Stříbrná | 1.75mm | 1kg
+- filamenty-brno `filamenty-brno:FG-P36-E1` — Filament Professional Lab PETG 1,75 mm 1 kg, Stříbrná FG-P36-E1
+- materialpro3d `materialpro3d:PETG175PL1SR` — PETG filament 1,75 mm stříbrný Professional Lab 1 kg
+
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla||1000`: 136 nabídek, 17 značek.
+Původní klíč `pla||1000`: 135 nabídek, 17 značek.
 - `offer:3dfil:447` — 3DPower · PLA · neuvedeno · 1 kg · cívka (3dfil, 3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg)
 - `offer:materialpro3d:PLA175AP1HSN` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament tělový skin human color 1,75 mm Aurapol 1 kg)
 - `offer:3dfil:1003` — Bambu Lab · PLA · neuvedeno · 1 kg · refill (3dfil, BAMBU LAB | PLA BASIC | Blue Grey | 1.75mm | 1kg | Refill)
