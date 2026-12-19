@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3232,
-    "cardsBefore": 710,
-    "cardsAfter": 2172,
-    "offersMatchedByEan": 85,
-    "offersMatchedAcrossShopsByEan": 54,
-    "eanGroupsMerged": 39,
+    "offers": 3229,
+    "cardsBefore": 712,
+    "cardsAfter": 2169,
+    "offersMatchedByEan": 82,
+    "offersMatchedAcrossShopsByEan": 51,
+    "eanGroupsMerged": 38,
     "eanGroupsCrossShop": 33,
-    "eanGroupsCrossShopMerged": 24,
-    "eanGroupsCrossShopBlocked": 9,
-    "eanGroupsBlocked": 10,
+    "eanGroupsCrossShopMerged": 23,
+    "eanGroupsCrossShopBlocked": 10,
+    "eanGroupsBlocked": 11,
     "eanGroupsSeen": 49,
-    "offersSharingShopKey": 1341,
+    "offersSharingShopKey": 1343,
     "shopKeyCards": 327,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1064,
+    "reviewOffers": 1063,
     "brandsBefore": 41,
     "brandsAfter": 39,
     "materialsBefore": 52,
@@ -25,19 +25,19 @@
     "colorsAfter": 71,
     "reasons": {
       "ean-brand-conflict": 4,
-      "ean-conflict": 20,
-      "ean-material-conflict": 18,
+      "ean-conflict": 22,
+      "ean-material-conflict": 20,
       "ean-weight-conflict": 2,
       "form-param-disagrees": 11,
-      "missing-color": 331,
-      "missing-diameter": 751,
+      "missing-color": 333,
+      "missing-diameter": 746,
       "missing-material": 67
     }
   },
   "splitExamples": [
     {
       "previousKey": "pla||1000",
-      "previousOffers": 135,
+      "previousOffers": 138,
       "previousBrands": 17,
       "cards": [
         {
@@ -151,19 +151,6 @@
     }
   ],
   "eanGroups": [
-    {
-      "ean": "5903707918508",
-      "status": "merged",
-      "shops": [
-        "filamenty-brno",
-        "materialpro3d"
-      ],
-      "offerIds": [
-        "filamenty-brno:FG-P26-E1",
-        "materialpro3d:PETG175PL1BK"
-      ],
-      "reasons": []
-    },
     {
       "ean": "5903707918539",
       "status": "merged",
@@ -341,6 +328,43 @@
           "offerId": "filamenty-brno:FG-P103-E1",
           "shopId": "filamenty-brno",
           "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict"
+          ]
+        }
+      ]
+    },
+    {
+      "ean": "5903707920549",
+      "status": "blocked",
+      "shops": [
+        "3dfil",
+        "filamenty-brno"
+      ],
+      "offerIds": [
+        "3dfil:2686",
+        "filamenty-brno:FG-P104-E1"
+      ],
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ],
+      "offers": [
+        {
+          "offerId": "3dfil:2686",
+          "shopId": "3dfil",
+          "productName": "PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg",
+          "reasons": [
+            "ean-conflict",
+            "ean-material-conflict",
+            "missing-diameter"
+          ]
+        },
+        {
+          "offerId": "filamenty-brno:FG-P104-E1",
+          "shopId": "filamenty-brno",
+          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1",
           "reasons": [
             "ean-conflict",
             "ean-material-conflict"
@@ -646,12 +670,10 @@
       "status": "merged",
       "shops": [
         "3dfil",
-        "filamenty-brno",
         "materialpro3d"
       ],
       "offerIds": [
         "3dfil:3518",
-        "filamenty-brno:FG-P222-E1",
         "materialpro3d:PETG175PL1MDGN"
       ],
       "reasons": []
@@ -2033,16 +2055,6 @@
       ]
     },
     {
-      "offerId": "3dfil:1675",
-      "shopId": "3dfil",
-      "productName": "ERYONE | Pla Silk Dual-color | Žlutá-zelená | 1.75mm | 1kg",
-      "ean": "8594233083081",
-      "cardId": "offer:3dfil:1675",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:1676",
       "shopId": "3dfil",
       "productName": "ERYONE | Pla Silk Triple-color | Oranžová - Modrá - Zelená | 1.75mm | 1kg",
@@ -2241,17 +2253,6 @@
       "ean": "8594233085504",
       "cardId": "offer:3dfil:1852",
       "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:1867",
-      "shopId": "3dfil",
-      "productName": "ERYONE | Pla Matte | Skin | 1.75mm | 1kg",
-      "ean": "8594233083326",
-      "cardId": "offer:3dfil:1867",
-      "reasons": [
-        "missing-color",
         "missing-diameter"
       ]
     },
@@ -3029,16 +3030,6 @@
       ]
     },
     {
-      "offerId": "3dfil:2400",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | Pla Dual Silk | Růžová-zlatá | 1.75mm | 1kg",
-      "ean": "8594233086235",
-      "cardId": "offer:3dfil:2400",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:2425",
       "shopId": "3dfil",
       "productName": "GEEETECH | PETG | Černá | 1.75mm | 1kg",
@@ -3448,6 +3439,8 @@
       "ean": "5903707920549",
       "cardId": "offer:3dfil:2686",
       "reasons": [
+        "ean-conflict",
+        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -4303,16 +4296,6 @@
       ]
     },
     {
-      "offerId": "3dfil:3243",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | PLA Glow | Zelená | 1.75mm | 1kg",
-      "ean": "8594233082138",
-      "cardId": "offer:3dfil:3243",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:3246",
       "shopId": "3dfil",
       "productName": "ELEGOO | PLA Glow | Žlutá | 1.75mm | 1kg",
@@ -4722,16 +4705,6 @@
       "productName": "PROF. LAB | ASA | Černá | 1.75mm | 1kg",
       "ean": "5903707922222",
       "cardId": "ean:5903707922222",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3495",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | MATTE Černá | 1.75mm | 1kg",
-      "ean": "8594233086464",
-      "cardId": "offer:3dfil:3495",
       "reasons": [
         "missing-diameter"
       ]
@@ -8785,6 +8758,17 @@
       ]
     },
     {
+      "offerId": "filamenty-brno:FG-P104-E1",
+      "shopId": "filamenty-brno",
+      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1",
+      "ean": "5903707920549",
+      "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool",
+      "reasons": [
+        "ean-conflict",
+        "ean-material-conflict"
+      ]
+    },
+    {
       "offerId": "filamenty-brno:FG-P109-E1",
       "shopId": "filamenty-brno",
       "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
@@ -10609,6 +10593,26 @@
       ]
     },
     {
+      "offerId": "materialpro3d:PLAS175SP1CBZ",
+      "shopId": "materialpro3d",
+      "productName": "PLA Silk filament bronzový Cinnamon Bronze 1,75 mm Spectrum 1 kg",
+      "ean": "5903175652164",
+      "cardId": "offer:materialpro3d:PLAS175SP1CBZ",
+      "reasons": [
+        "missing-color"
+      ]
+    },
+    {
+      "offerId": "materialpro3d:PLAS175SP1GGD",
+      "shopId": "materialpro3d",
+      "productName": "PLA Silk filament zlatý Glorious Gold 1,75 mm Spectrum 1 kg",
+      "ean": "5903175652157",
+      "cardId": "offer:materialpro3d:PLAS175SP1GGD",
+      "reasons": [
+        "missing-color"
+      ]
+    },
+    {
       "offerId": "materialpro3d:PLAS175SP1IBE",
       "shopId": "materialpro3d",
       "productName": "PLA Silk filament modrý Indigo Blue 1,75 mm Spectrum 1 kg",
@@ -11531,6 +11535,16 @@
       "productName": "Filament Spectrum Pastello PLA 1,75 mm LEMON CREAM 1 kg",
       "ean": "5903175655202",
       "cardId": "offer:materialpro3d:TIFSCM122",
+      "reasons": [
+        "missing-color"
+      ]
+    },
+    {
+      "offerId": "materialpro3d:TIFSCM123",
+      "shopId": "materialpro3d",
+      "productName": "Filament Spectrum Pastello PLA 1,75 mm PALE SALMON 1 kg",
+      "ean": "5903175654908",
+      "cardId": "offer:materialpro3d:TIFSCM123",
       "reasons": [
         "missing-color"
       ]
