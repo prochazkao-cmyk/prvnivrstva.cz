@@ -118,6 +118,7 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1838,3dfil,8594233086617,offer:3dfil:1838,missing-color|missing-diameter,GEEETECH | Pla | Bílá | 1.75mm | 1kg
 3dfil:1839,3dfil,8594233086624,offer:3dfil:1839,missing-diameter,GEEETECH | Pla | Water Blue | 1.75mm | 1kg
 3dfil:1852,3dfil,8594233085504,offer:3dfil:1852,missing-diameter,"BAMBU LAB | Pla support | PLA-PETG | 1.75mm | 0,5kg | Refill"
+3dfil:1867,3dfil,8594233083326,offer:3dfil:1867,missing-color|missing-diameter,ERYONE | Pla Matte | Skin | 1.75mm | 1kg
 3dfil:1871,3dfil,8594233083340,offer:3dfil:1871,missing-diameter,ERYONE | TPU | Šedá | 1.75mm | 0.5kg
 3dfil:1872,3dfil,8594233083357,offer:3dfil:1872,missing-diameter,ERYONE | TPU | Transparentní | 1.75mm | 0.5kg
 3dfil:1914,3dfil,8594233080295,offer:3dfil:1914,missing-color|missing-diameter,ZIRO | PLA | Azurová | 1.75mm | 1kg
@@ -170,7 +171,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:224,3dfil,8720574346633,offer:3dfil:224,missing-diameter,KEXCELLED | PETG | Bílá | 1.75mm | 1kg
 3dfil:2246,3dfil,5904323179458,ean:5904323179458,missing-diameter,"3DPOWER | PLA | Zelená ""Military"" | 1.75mm | 1kg"
 3dfil:2263,3dfil,8594233086754,offer:3dfil:2263,missing-diameter,"GEEETECH | Petg | Modrá ""Water"" | 1.75mm | 1kg"
-3dfil:2272,3dfil,8594233081360,offer:3dfil:2272,missing-color|missing-diameter,ELEGOO | Pla Wood | Wood Filled | 1.75mm | 1kg
 3dfil:2278,3dfil,8594233081384,offer:3dfil:2278,missing-diameter,ELEGOO | PETG PRO | Olive green | 1.75mm | 1kg
 3dfil:2281,3dfil,8594233081391,offer:3dfil:2281,missing-diameter,ELEGOO | ASA | Black | 1.75mm | 1kg
 3dfil:2283,3dfil,8594233086785,offer:3dfil:2283,missing-diameter,GEEETECH | Pla | Zelená | 1.75mm | 1kg
@@ -304,7 +304,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3118,3dfil,8594233085870,offer:3dfil:3118,missing-diameter,BAMBU LAB | ASA | Zelená | 1.75mm | 1kg | Spool
 3dfil:3119,3dfil,8594233085887,offer:3dfil:3119,missing-diameter,BAMBU LAB | PLA BASIC | Černá | 1.75mm | 1kg | Spool
 3dfil:3137,3dfil,5906269965508,ean:5906269965508,missing-diameter,NEBULA | PETG | Arctic Silver | 1.75mm | 1kg
-3dfil:3146,3dfil,8594233087362,offer:3dfil:3146,missing-diameter,Creality | PLA Glow | Hyper Luminuous Blue | 1.75mm | 1kg
 3dfil:3160,3dfil,8594233087331,offer:3dfil:3160,missing-diameter,3DPOWER | Hyper PA6 | Ink Black (Černá) | 1.75mm | 0.5kg
 3dfil:3166,3dfil,5903707918591,ean:5903707918591,missing-diameter,PROF. LAB | PETG | Oranžová | 1.75mm | 1kg
 3dfil:3167,3dfil,5903707918607,ean:5903707918607,missing-diameter,PROF. LAB | PETG | Stříbrná | 1.75mm | 1kg
@@ -475,7 +474,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4028,3dfil,8594233088758,offer:3dfil:4028,missing-diameter,BAMBU LAB | ABS | Bílá | 1.75mm | 1kg | Spool
 3dfil:403,3dfil,8594233082312,offer:3dfil:403,missing-diameter,ERYONE | PLA Silk | Ultra Red | 1.75mm | 1kg
 3dfil:4033,3dfil,6937285508737,offer:3dfil:4033,missing-diameter,BAMBU LAB | PLA Silk+ | Bílá | 1.75mm | 1kg | Refill
-3dfil:4057,3dfil,8594233088789,offer:3dfil:4057,missing-diameter,BAMBU LAB | PETG Basic | Černá | 1.75mm | 1kg | Spool
 3dfil:4058,3dfil,8594233088765,offer:3dfil:4058,form-param-disagrees|missing-diameter,BAMBU LAB | PLA Silk+ | Titanová šedá | 1.75mm | 1kg | Refill
 3dfil:4059,3dfil,8594233088772,offer:3dfil:4059,missing-diameter,BAMBU LAB | PLA Silk+ | Stříbrná | 1.75mm | 1kg | Refill
 3dfil:406,3dfil,8594233082336,offer:3dfil:406,missing-diameter,ERYONE | PETG | Žlutá | 1.75mm | 1kg
@@ -613,7 +611,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4554,3dfil,8594233089717,offer:3dfil:4554,missing-diameter,BAMBU LAB | TPU 85A | Light Cyan | 1.75mm | 1kg
 3dfil:4555,3dfil,8594233089724,offer:3dfil:4555,missing-diameter,BAMBU LAB | TPU 85A | Lime Green | 1.75mm | 1kg
 3dfil:4564,3dfil,8594233089731,offer:3dfil:4564,missing-diameter,"BAMBU LAB | PA6 CF | Černá | 1.75mm | 0,5kg"
-3dfil:4565,3dfil,8594233089748,offer:3dfil:4565,missing-diameter,BAMBU LAB | TPU 95A HF | Modrá | 1.75mm | 1kg | Spool
 3dfil:4566,3dfil,8594233089755,offer:3dfil:4566,missing-diameter,BAMBU LAB | PETG CF | Malachite Green | 1.75mm | 1kg | Spool
 3dfil:4567,3dfil,8594233089762,offer:3dfil:4567,missing-diameter,BAMBU LAB | PLA Glow | Oranžová | 1.75mm | 1kg
 3dfil:4570,3dfil,8594233089793,offer:3dfil:4570,missing-diameter,BAMBU LAB | PLA-CF | Matcha Green | 1.75mm | 1kg | Spool

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3229,
-    "cardsBefore": 712,
-    "cardsAfter": 2169,
+    "offers": 3220,
+    "cardsBefore": 711,
+    "cardsAfter": 2163,
     "offersMatchedByEan": 82,
     "offersMatchedAcrossShopsByEan": 51,
     "eanGroupsMerged": 38,
@@ -12,11 +12,11 @@
     "eanGroupsCrossShopBlocked": 10,
     "eanGroupsBlocked": 11,
     "eanGroupsSeen": 49,
-    "offersSharingShopKey": 1343,
+    "offersSharingShopKey": 1340,
     "shopKeyCards": 327,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1063,
+    "reviewOffers": 1060,
     "brandsBefore": 41,
     "brandsAfter": 39,
     "materialsBefore": 52,
@@ -30,7 +30,7 @@
       "ean-weight-conflict": 2,
       "form-param-disagrees": 11,
       "missing-color": 333,
-      "missing-diameter": 746,
+      "missing-diameter": 743,
       "missing-material": 67
     }
   },
@@ -2257,6 +2257,17 @@
       ]
     },
     {
+      "offerId": "3dfil:1867",
+      "shopId": "3dfil",
+      "productName": "ERYONE | Pla Matte | Skin | 1.75mm | 1kg",
+      "ean": "8594233083326",
+      "cardId": "offer:3dfil:1867",
+      "reasons": [
+        "missing-color",
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:1871",
       "shopId": "3dfil",
       "productName": "ERYONE | TPU | Šedá | 1.75mm | 0.5kg",
@@ -2779,17 +2790,6 @@
       "ean": "8594233086754",
       "cardId": "offer:3dfil:2263",
       "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:2272",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | Pla Wood | Wood Filled | 1.75mm | 1kg",
-      "ean": "8594233081360",
-      "cardId": "offer:3dfil:2272",
-      "reasons": [
-        "missing-color",
         "missing-diameter"
       ]
     },
@@ -4138,16 +4138,6 @@
       "productName": "NEBULA | PETG | Arctic Silver | 1.75mm | 1kg",
       "ean": "5906269965508",
       "cardId": "ean:5906269965508",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3146",
-      "shopId": "3dfil",
-      "productName": "Creality | PLA Glow | Hyper Luminuous Blue | 1.75mm | 1kg",
-      "ean": "8594233087362",
-      "cardId": "offer:3dfil:3146",
       "reasons": [
         "missing-diameter"
       ]
@@ -5872,16 +5862,6 @@
       ]
     },
     {
-      "offerId": "3dfil:4057",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PETG Basic | Černá | 1.75mm | 1kg | Spool",
-      "ean": "8594233088789",
-      "cardId": "offer:3dfil:4057",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4058",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PLA Silk+ | Titanová šedá | 1.75mm | 1kg | Refill",
@@ -7268,16 +7248,6 @@
       "productName": "BAMBU LAB | PA6 CF | Černá | 1.75mm | 0,5kg",
       "ean": "8594233089731",
       "cardId": "offer:3dfil:4564",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4565",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | TPU 95A HF | Modrá | 1.75mm | 1kg | Spool",
-      "ean": "8594233089748",
-      "cardId": "offer:3dfil:4565",
       "reasons": [
         "missing-diameter"
       ]
