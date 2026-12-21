@@ -7,18 +7,18 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3220 |
-| dlaždice dřív (materiál + barva + hmotnost) | 711 |
-| dlaždice teď | 2163 |
-| nabídky spojené podle EAN | 82 |
-| z toho mezi obchody | 51 |
-| skupiny EAN mezi obchody spojené / nespojené | 23 / 10 |
-| skupiny EAN spojené | 38 |
-| skupiny EAN viděné a nespojené | 11 |
-| nabídky na společné dlaždici v jednom obchodě | 1340 |
+| nabídky | 3225 |
+| dlaždice dřív (materiál + barva + hmotnost) | 710 |
+| dlaždice teď | 2165 |
+| nabídky spojené podle EAN | 92 |
+| z toho mezi obchody | 61 |
+| skupiny EAN mezi obchody spojené / nespojené | 28 / 11 |
+| skupiny EAN spojené | 43 |
+| skupiny EAN viděné a nespojené | 12 |
+| nabídky na společné dlaždici v jednom obchodě | 1338 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1060 |
+| nabídky v revizi | 1074 |
 | značky před aliasem / po aliasu | 41 / 39 |
 | materiály před aliasem / po aliasu | 52 / 51 |
 | barvy před aliasem / po aliasu | 71 / 71 |
@@ -27,12 +27,12 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 743 |
+| missing-diameter | 756 |
 | missing-color | 333 |
 | missing-material | 67 |
-| ean-conflict | 22 |
-| ean-material-conflict | 20 |
-| form-param-disagrees | 11 |
+| ean-conflict | 24 |
+| ean-material-conflict | 22 |
+| form-param-disagrees | 10 |
 | ean-brand-conflict | 4 |
 | ean-weight-conflict | 2 |
 
@@ -68,6 +68,7 @@ Původní klíč `pla||1000`: 138 nabídek, 17 značek.
 - EAN 5903707920594 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2866 (PROF. LAB | Pla Silk | Rainbow | 1.75mm | 1kg); filamenty-brno:FG-P109-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1)
 - EAN 5903707922192 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4092 (PROF. LAB | PLA-CF | Black | 1.75mm | 1kg); filamenty-brno:FG-P129-E1 (Filament Professional Lab PLA-CF Carbon Fiber 1,75 mm 1 kg, Černá FG-P129-E1)
 - EAN 5903707923922 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3653 (PROF. LAB | PETG-CF | Blue | 1.75mm | 1kg); filamenty-brno:FG-P209-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Modrá FG-P209-E1)
+- EAN 5903707923939 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4030 (PROF. LAB | PETG-CF | Red | 1.75mm | 1kg); filamenty-brno:FG-P210-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Červená FG-P210-E1)
 - EAN 5903707923946 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3651 (PROF. LAB | PETG-CF | Grey | 1.75mm | 1kg); filamenty-brno:FG-P211-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Šedá FG-P211-E1)
 - EAN 5903707923953 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3708 (PROF. LAB | PETG-CF | Green | 1.75mm | 1kg); filamenty-brno:FG-P212-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Zelená FG-P212-E1)
 - EAN 6932704920299 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3697 (ELEGOO | PETG-CF | Grey | 1.75mm | 1kg); filamenty-brno:50_203_0648 (Filament ELEGOO PETG-CF Carbon fiber 1,75 mm 0,5 kg, Šedá)
