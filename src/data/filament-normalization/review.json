@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3225,
-    "cardsBefore": 710,
-    "cardsAfter": 2165,
+    "offers": 3219,
+    "cardsBefore": 712,
+    "cardsAfter": 2172,
     "offersMatchedByEan": 92,
-    "offersMatchedAcrossShopsByEan": 61,
+    "offersMatchedAcrossShopsByEan": 63,
     "eanGroupsMerged": 43,
-    "eanGroupsCrossShop": 39,
-    "eanGroupsCrossShopMerged": 28,
+    "eanGroupsCrossShop": 40,
+    "eanGroupsCrossShopMerged": 29,
     "eanGroupsCrossShopBlocked": 11,
     "eanGroupsBlocked": 12,
     "eanGroupsSeen": 55,
-    "offersSharingShopKey": 1338,
-    "shopKeyCards": 327,
+    "offersSharingShopKey": 1324,
+    "shopKeyCards": 326,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1074,
+    "reviewOffers": 1083,
     "brandsBefore": 41,
     "brandsAfter": 39,
     "materialsBefore": 52,
@@ -29,15 +29,15 @@
       "ean-material-conflict": 22,
       "ean-weight-conflict": 2,
       "form-param-disagrees": 10,
-      "missing-color": 333,
-      "missing-diameter": 756,
+      "missing-color": 337,
+      "missing-diameter": 765,
       "missing-material": 67
     }
   },
   "splitExamples": [
     {
       "previousKey": "pla||1000",
-      "previousOffers": 138,
+      "previousOffers": 139,
       "previousBrands": 17,
       "cards": [
         {
@@ -187,19 +187,6 @@
       "offerIds": [
         "3dfil:3826",
         "materialpro3d:PETG175PL1BE"
-      ],
-      "reasons": []
-    },
-    {
-      "ean": "5903707918546",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "materialpro3d"
-      ],
-      "offerIds": [
-        "3dfil:2359",
-        "materialpro3d:PETG175PL1RD"
       ],
       "reasons": []
     },
@@ -525,6 +512,19 @@
       "reasons": []
     },
     {
+      "ean": "5903707922253",
+      "status": "merged",
+      "shops": [
+        "3dfil",
+        "filamenty-brno"
+      ],
+      "offerIds": [
+        "3dfil:3658",
+        "filamenty-brno:FG-P135-E1"
+      ],
+      "reasons": []
+    },
+    {
       "ean": "5903707922260",
       "status": "merged",
       "shops": [
@@ -588,6 +588,19 @@
       "offerIds": [
         "3dfil:4031",
         "materialpro3d:PETG175PL1CN"
+      ],
+      "reasons": []
+    },
+    {
+      "ean": "5903707923748",
+      "status": "merged",
+      "shops": [
+        "3dfil",
+        "filamenty-brno"
+      ],
+      "offerIds": [
+        "3dfil:3515",
+        "filamenty-brno:FG-P203-E1"
       ],
       "reasons": []
     },
@@ -1010,18 +1023,6 @@
       "reasons": []
     },
     {
-      "ean": "8594233080264",
-      "status": "merged",
-      "shops": [
-        "3dfil"
-      ],
-      "offerIds": [
-        "3dfil:3527",
-        "3dfil:3528"
-      ],
-      "reasons": []
-    },
-    {
       "ean": "8594233080394",
       "status": "merged",
       "shops": [
@@ -1165,6 +1166,16 @@
       "productName": "BAMBU LAB | PETG Translucent | Oranžová | 1.75mm | 1kg | Refill",
       "ean": "8594233084750",
       "cardId": "offer:3dfil:1000",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:1001",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Translucent | Purple | 1.75mm | 1kg | Refill",
+      "ean": "8594233084767",
+      "cardId": "offer:3dfil:1001",
       "reasons": [
         "missing-diameter"
       ]
@@ -2257,16 +2268,6 @@
       ]
     },
     {
-      "offerId": "3dfil:1722",
-      "shopId": "3dfil",
-      "productName": "ERYONE | Pla Silk | Steampunk | 1.75mm | 1kg",
-      "ean": "8594233083142",
-      "cardId": "offer:3dfil:1722",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:1724",
       "shopId": "3dfil",
       "productName": "ERYONE | Pla Matte | Rainbow Macaron | 1.75mm | 1kg",
@@ -3111,7 +3112,7 @@
       "shopId": "3dfil",
       "productName": "PROF. LAB | PETG | Červená | 1.75mm | 1kg",
       "ean": "5903707918546",
-      "cardId": "ean:5903707918546",
+      "cardId": "offer:3dfil:2359",
       "reasons": [
         "missing-diameter"
       ]
@@ -4458,6 +4459,16 @@
       ]
     },
     {
+      "offerId": "3dfil:3244",
+      "shopId": "3dfil",
+      "productName": "ELEGOO | PLA Glow | Modrá | 1.75mm | 1kg",
+      "ean": "8594233082145",
+      "cardId": "offer:3dfil:3244",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:3246",
       "shopId": "3dfil",
       "productName": "ELEGOO | PLA Glow | Žlutá | 1.75mm | 1kg",
@@ -4872,6 +4883,16 @@
       ]
     },
     {
+      "offerId": "3dfil:3495",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG | MATTE Černá | 1.75mm | 1kg",
+      "ean": "8594233086464",
+      "cardId": "offer:3dfil:3495",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:3496",
       "shopId": "3dfil",
       "productName": "PROF. LAB | PETG | MATTE Bílá | 1.75mm | 1kg",
@@ -4917,6 +4938,16 @@
       "productName": "PROF. LAB | PETG | Žlutá | 1.75mm | 1kg",
       "ean": "5903707918584",
       "cardId": "ean:5903707918584",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3515",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG | Beige | 1.75mm | 1kg",
+      "ean": "5903707923748",
+      "cardId": "ean:5903707923748",
       "reasons": [
         "missing-diameter"
       ]
@@ -5013,21 +5044,11 @@
       ]
     },
     {
-      "offerId": "3dfil:3527",
-      "shopId": "3dfil",
-      "productName": "ZIRO | Pla Silk | Ember | 1.75mm | 1kg",
-      "ean": "8594233080264",
-      "cardId": "ean:8594233080264",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:3528",
       "shopId": "3dfil",
       "productName": "ZIRO | Pla Silk | Champagne Sheen | 1.75mm | 1kg",
       "ean": "8594233080264",
-      "cardId": "ean:8594233080264",
+      "cardId": "offer:3dfil:3528",
       "reasons": [
         "missing-diameter"
       ]
@@ -5252,6 +5273,16 @@
       "productName": "ERYONE | PLA Silk | Fuchsia Metal | 1.75mm | 1kg",
       "ean": "8594233088062",
       "cardId": "offer:3dfil:3656",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:3658",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | ASA | Šedá | 1.75mm | 1kg",
+      "ean": "5903707922253",
+      "cardId": "ean:5903707922253",
       "reasons": [
         "missing-diameter"
       ]
@@ -6061,6 +6092,16 @@
       "productName": "BAMBU LAB | PLA Silk+ | Bílá | 1.75mm | 1kg | Refill",
       "ean": "6937285508737",
       "cardId": "offer:3dfil:4033",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4057",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Basic | Černá | 1.75mm | 1kg | Spool",
+      "ean": "8594233088789",
+      "cardId": "offer:3dfil:4057",
       "reasons": [
         "missing-diameter"
       ]
@@ -7114,16 +7155,6 @@
       ]
     },
     {
-      "offerId": "3dfil:442",
-      "shopId": "3dfil",
-      "productName": "3DPOWER | PLA | Mátová | 1.75mm | 1kg",
-      "ean": "5904323179472",
-      "cardId": "offer:3dfil:442",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4420",
       "shopId": "3dfil",
       "productName": "NAGA | TPU 95A | Grey | 1.75mm | 1kg",
@@ -7816,7 +7847,7 @@
       "offerId": "3dfil:4776",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PETG Basic | Purple | 1.75mm | 1kg | Refill",
-      "ean": null,
+      "ean": "8595749100262",
       "cardId": "offer:3dfil:4776",
       "reasons": [
         "missing-diameter"
@@ -7826,7 +7857,7 @@
       "offerId": "3dfil:4777",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PETG Basic | Sunflower Yellow | 1.75mm | 1kg | Refill",
-      "ean": null,
+      "ean": "8595749100279",
       "cardId": "offer:3dfil:4777",
       "reasons": [
         "missing-diameter"
@@ -7836,7 +7867,7 @@
       "offerId": "3dfil:4778",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PETG Basic | Hot Pink | 1.75mm | 1kg | Refill",
-      "ean": null,
+      "ean": "8595749100255",
       "cardId": "offer:3dfil:4778",
       "reasons": [
         "missing-diameter"
@@ -7993,6 +8024,80 @@
       ]
     },
     {
+      "offerId": "3dfil:4899",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG | Transparent Blue | 1.75mm | 1kg",
+      "ean": null,
+      "cardId": "offer:3dfil:4899",
+      "reasons": [
+        "missing-color",
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4902",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | PETG | Transparent Green | 1.75mm | 1kg",
+      "ean": "5903707923694",
+      "cardId": "offer:3dfil:4902",
+      "reasons": [
+        "missing-color",
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4905",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | Support for ABS | 1.75mm | 0,5kg | Spool",
+      "ean": "8595749100231",
+      "cardId": "offer:3dfil:4905",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4906",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Basic | Hot Pink | 1.75mm | 1kg | Spool",
+      "ean": "8595749100248",
+      "cardId": "offer:3dfil:4906",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4907",
+      "shopId": "3dfil",
+      "productName": "PROF. LAB | ASA GF | Tmavě hnědá | 1.75mm | 1kg",
+      "ean": null,
+      "cardId": "offer:3dfil:4907",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4914",
+      "shopId": "3dfil",
+      "productName": "NEBULA | PLA Wood | Natural | 1.75mm | 0,8kg",
+      "ean": null,
+      "cardId": "offer:3dfil:4914",
+      "reasons": [
+        "missing-color",
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4915",
+      "shopId": "3dfil",
+      "productName": "NEBULA | PLA Wood | Brown | 1.75mm | 0,8kg",
+      "ean": null,
+      "cardId": "offer:3dfil:4915",
+      "reasons": [
+        "missing-color",
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:562",
       "shopId": "3dfil",
       "productName": "3DPOWER | PLA Silk | Fialová | 1.75mm | 1kg",
@@ -8098,16 +8203,6 @@
       "productName": "BAMBU LAB | PETG HF | Zelená | 1.75mm | 1kg | Spool",
       "ean": "8594233084477",
       "cardId": "offer:3dfil:972",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:973",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA BASIC | Světle šedá | 1.75mm | 1kg | Refill",
-      "ean": "8594233084484",
-      "cardId": "offer:3dfil:973",
       "reasons": [
         "missing-diameter"
       ]
@@ -11211,6 +11306,16 @@
       ]
     },
     {
+      "offerId": "materialpro3d:TIF058113",
+      "shopId": "materialpro3d",
+      "productName": "PLA Silk Rainbow filament modro-zelený 1,75 mm GEMBIRD 1 kg",
+      "ean": "8716309123976",
+      "cardId": "offer:materialpro3d:TIF058113",
+      "reasons": [
+        "missing-color"
+      ]
+    },
+    {
       "offerId": "materialpro3d:TIF058115",
       "shopId": "materialpro3d",
       "productName": "PLA Silk Rainbow filament červeno-fialový 1,75 mm GEMBIRD 1 kg",
@@ -11519,16 +11624,6 @@
       "productName": "Filament Spectrum PLA Magic SILK 1,75 mm FIRE & ICE 0,25 kg",
       "ean": "5905991404644",
       "cardId": "offer:materialpro3d:TIFSCE353",
-      "reasons": [
-        "missing-color"
-      ]
-    },
-    {
-      "offerId": "materialpro3d:TIFSCE354",
-      "shopId": "materialpro3d",
-      "productName": "Filament Spectrum PLA Magic SILK 1,75 mm AURORA BLOOM 0,25 kg",
-      "ean": "5905991404651",
-      "cardId": "offer:materialpro3d:TIFSCE354",
       "reasons": [
         "missing-color"
       ]
