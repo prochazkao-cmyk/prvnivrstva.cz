@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3219,
-    "cardsBefore": 712,
-    "cardsAfter": 2172,
-    "offersMatchedByEan": 92,
+    "offers": 3214,
+    "cardsBefore": 711,
+    "cardsAfter": 2171,
+    "offersMatchedByEan": 90,
     "offersMatchedAcrossShopsByEan": 63,
-    "eanGroupsMerged": 43,
+    "eanGroupsMerged": 42,
     "eanGroupsCrossShop": 40,
     "eanGroupsCrossShopMerged": 29,
     "eanGroupsCrossShopBlocked": 11,
     "eanGroupsBlocked": 12,
-    "eanGroupsSeen": 55,
-    "offersSharingShopKey": 1324,
-    "shopKeyCards": 326,
+    "eanGroupsSeen": 54,
+    "offersSharingShopKey": 1320,
+    "shopKeyCards": 325,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1083,
+    "reviewOffers": 1082,
     "brandsBefore": 41,
     "brandsAfter": 39,
     "materialsBefore": 52,
@@ -28,9 +28,9 @@
       "ean-conflict": 24,
       "ean-material-conflict": 22,
       "ean-weight-conflict": 2,
-      "form-param-disagrees": 10,
-      "missing-color": 337,
-      "missing-diameter": 765,
+      "form-param-disagrees": 8,
+      "missing-color": 336,
+      "missing-diameter": 764,
       "missing-material": 67
     }
   },
@@ -1091,18 +1091,6 @@
       "offerIds": [
         "3dfil:2906",
         "3dfil:4816"
-      ],
-      "reasons": []
-    },
-    {
-      "ean": "8594233087874",
-      "status": "merged",
-      "shops": [
-        "3dfil"
-      ],
-      "offerIds": [
-        "3dfil:3516",
-        "3dfil:4437"
       ],
       "reasons": []
     },
@@ -3837,7 +3825,6 @@
       "ean": "8594233085764",
       "cardId": "offer:3dfil:2924",
       "reasons": [
-        "form-param-disagrees",
         "missing-diameter"
       ]
     },
@@ -4342,17 +4329,6 @@
       "ean": "5903707918607",
       "cardId": "ean:5903707918607",
       "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3181",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PLA Wood | Black Walnut | 1.75mm | 1kg",
-      "ean": "8594233086358",
-      "cardId": "offer:3dfil:3181",
-      "reasons": [
-        "missing-color",
         "missing-diameter"
       ]
     },
@@ -4957,7 +4933,7 @@
       "shopId": "3dfil",
       "productName": "PROF. LAB | PETG | Coffee | 1.75mm | 1kg",
       "ean": "8594233087874",
-      "cardId": "ean:8594233087874",
+      "cardId": "offer:3dfil:3516",
       "reasons": [
         "missing-diameter"
       ]
@@ -5139,16 +5115,6 @@
       "productName": "3DPOWER | PETG | Select Šedá | 1.75mm | 1kg",
       "ean": "5905143083567",
       "cardId": "offer:3dfil:3614",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3615",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | Oak | 1.75mm | 1kg",
-      "ean": "8594233088000",
-      "cardId": "offer:3dfil:3615",
       "reasons": [
         "missing-diameter"
       ]
@@ -6765,7 +6731,6 @@
       "ean": "8594233089311",
       "cardId": "offer:3dfil:4308",
       "reasons": [
-        "form-param-disagrees",
         "missing-diameter"
       ]
     },
@@ -7180,16 +7145,6 @@
       "productName": "SUNLU | PETG HS | MATTE Oranžová | 1.75mm | 1kg",
       "ean": "6933582315351",
       "cardId": "offer:3dfil:4434",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4437",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | Copper | 1.75mm | 1kg",
-      "ean": "8594233087874",
-      "cardId": "ean:8594233087874",
       "reasons": [
         "missing-diameter"
       ]
@@ -8098,6 +8053,36 @@
       ]
     },
     {
+      "offerId": "3dfil:4916",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Basic | Oranžová | 1.75mm | 1kg | Spool",
+      "ean": "6937285510440",
+      "cardId": "offer:3dfil:4916",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4917",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Basic | Tmavě hnědá | 1.75mm | 1kg | Spool",
+      "ean": "6937285510044",
+      "cardId": "offer:3dfil:4917",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
+      "offerId": "3dfil:4918",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PETG Basic | Dark Beige | 1.75mm | 1kg | Spool",
+      "ean": "6937285510792",
+      "cardId": "offer:3dfil:4918",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:562",
       "shopId": "3dfil",
       "productName": "3DPOWER | PLA Silk | Fialová | 1.75mm | 1kg",
@@ -8143,16 +8128,6 @@
       "productName": "ERYONE | PLA Silk Triple-color | Červená - Žlutá - Modrá | 1.75mm | 1kg",
       "ean": "8594233082534",
       "cardId": "offer:3dfil:861",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:865",
-      "shopId": "3dfil",
-      "productName": "ERYONE | PLA Silk Macaron Rainbow | Waterfall Rainbow | 1.75mm | 1kg",
-      "ean": "8594233082565",
-      "cardId": "offer:3dfil:865",
       "reasons": [
         "missing-diameter"
       ]

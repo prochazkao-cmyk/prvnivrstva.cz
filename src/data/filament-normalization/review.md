@@ -7,18 +7,18 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3219 |
-| dlaždice dřív (materiál + barva + hmotnost) | 712 |
-| dlaždice teď | 2172 |
-| nabídky spojené podle EAN | 92 |
+| nabídky | 3214 |
+| dlaždice dřív (materiál + barva + hmotnost) | 711 |
+| dlaždice teď | 2171 |
+| nabídky spojené podle EAN | 90 |
 | z toho mezi obchody | 63 |
 | skupiny EAN mezi obchody spojené / nespojené | 29 / 11 |
-| skupiny EAN spojené | 43 |
+| skupiny EAN spojené | 42 |
 | skupiny EAN viděné a nespojené | 12 |
-| nabídky na společné dlaždici v jednom obchodě | 1324 |
+| nabídky na společné dlaždici v jednom obchodě | 1320 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1083 |
+| nabídky v revizi | 1082 |
 | značky před aliasem / po aliasu | 41 / 39 |
 | materiály před aliasem / po aliasu | 52 / 51 |
 | barvy před aliasem / po aliasu | 71 / 71 |
@@ -27,12 +27,12 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 765 |
-| missing-color | 337 |
+| missing-diameter | 764 |
+| missing-color | 336 |
 | missing-material | 67 |
 | ean-conflict | 24 |
 | ean-material-conflict | 22 |
-| form-param-disagrees | 10 |
+| form-param-disagrees | 8 |
 | ean-brand-conflict | 4 |
 | ean-weight-conflict | 2 |
 
