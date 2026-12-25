@@ -345,27 +345,6 @@
       ]
     },
     {
-      "cardId": "ean:5903707922284",
-      "match": "ean",
-      "ean": "5903707922284",
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "ASA",
-      "color": "červená",
-      "weightGrams": 1000,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "title": "Professional Lab · ASA · červená · 1 kg · 1,75 mm · cívka",
-      "offerIds": [
-        "3dfil:4162",
-        "filamenty-brno:FG-P138-E1"
-      ]
-    },
-    {
       "cardId": "ean:5903707923663",
       "match": "ean",
       "ean": "5903707923663",
@@ -16168,6 +16147,25 @@
       ]
     },
     {
+      "cardId": "offer:filamenty-brno:FG-P138-E1",
+      "match": "single",
+      "ean": null,
+      "brand": "Professional Lab",
+      "productLine": null,
+      "material": "ASA",
+      "color": "červená",
+      "weightGrams": 1000,
+      "diameterMm": 1.75,
+      "form": "spool",
+      "shopIds": [
+        "filamenty-brno"
+      ],
+      "title": "Professional Lab · ASA · červená · 1 kg · 1,75 mm · cívka",
+      "offerIds": [
+        "filamenty-brno:FG-P138-E1"
+      ]
+    },
+    {
       "cardId": "offer:filamenty-brno:FG-P140-E1",
       "match": "single",
       "ean": null,
@@ -18483,25 +18481,6 @@
       "title": "Anycubic · bílá · 1 kg · cívka",
       "offerIds": [
         "materialpro3d:AC0131"
-      ]
-    },
-    {
-      "cardId": "offer:materialpro3d:AC0133",
-      "match": "single",
-      "ean": null,
-      "brand": "Anycubic",
-      "productLine": null,
-      "material": null,
-      "color": "transparentní",
-      "weightGrams": 1000,
-      "diameterMm": null,
-      "form": "spool",
-      "shopIds": [
-        "materialpro3d"
-      ],
-      "title": "Anycubic · transparentní · 1 kg · cívka",
-      "offerIds": [
-        "materialpro3d:AC0133"
       ]
     },
     {
@@ -36512,7 +36491,6 @@
         "filamenty-brno:FG-P101-E1",
         "filamenty-brno:FG-P102-E1",
         "filamenty-brno:FG-P103-E1",
-        "filamenty-brno:FG-P104-E1",
         "filamenty-brno:FG-P105-E1",
         "filamenty-brno:FG-P106-E1",
         "filamenty-brno:FG-P108-E1",
@@ -46510,14 +46488,6 @@
       "diameterMm": null,
       "form": "spool"
     },
-    "3dfil:4162": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "ASA",
-      "color": "červená",
-      "diameterMm": null,
-      "form": "spool"
-    },
     "3dfil:4163": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -50414,14 +50384,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "filamenty-brno:FG-P104-E1": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PLA",
-      "color": "vícebarevná",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "filamenty-brno:FG-P105-E1": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -53219,14 +53181,6 @@
       "productLine": null,
       "material": null,
       "color": "bílá",
-      "diameterMm": null,
-      "form": "spool"
-    },
-    "materialpro3d:AC0133": {
-      "brand": "Anycubic",
-      "productLine": null,
-      "material": null,
-      "color": "transparentní",
       "diameterMm": null,
       "form": "spool"
     },

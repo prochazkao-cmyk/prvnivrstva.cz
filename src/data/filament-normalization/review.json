@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3214,
-    "cardsBefore": 711,
-    "cardsAfter": 2171,
-    "offersMatchedByEan": 90,
-    "offersMatchedAcrossShopsByEan": 63,
-    "eanGroupsMerged": 42,
-    "eanGroupsCrossShop": 40,
-    "eanGroupsCrossShopMerged": 29,
-    "eanGroupsCrossShopBlocked": 11,
-    "eanGroupsBlocked": 12,
-    "eanGroupsSeen": 54,
-    "offersSharingShopKey": 1320,
+    "offers": 3211,
+    "cardsBefore": 710,
+    "cardsAfter": 2170,
+    "offersMatchedByEan": 88,
+    "offersMatchedAcrossShopsByEan": 61,
+    "eanGroupsMerged": 41,
+    "eanGroupsCrossShop": 38,
+    "eanGroupsCrossShopMerged": 28,
+    "eanGroupsCrossShopBlocked": 10,
+    "eanGroupsBlocked": 11,
+    "eanGroupsSeen": 52,
+    "offersSharingShopKey": 1319,
     "shopKeyCards": 325,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1082,
+    "reviewOffers": 1079,
     "brandsBefore": 41,
     "brandsAfter": 39,
     "materialsBefore": 52,
@@ -25,13 +25,13 @@
     "colorsAfter": 71,
     "reasons": {
       "ean-brand-conflict": 4,
-      "ean-conflict": 24,
-      "ean-material-conflict": 22,
+      "ean-conflict": 22,
+      "ean-material-conflict": 20,
       "ean-weight-conflict": 2,
       "form-param-disagrees": 8,
       "missing-color": 336,
-      "missing-diameter": 764,
-      "missing-material": 67
+      "missing-diameter": 762,
+      "missing-material": 66
     }
   },
   "splitExamples": [
@@ -349,43 +349,6 @@
       ]
     },
     {
-      "ean": "5903707920549",
-      "status": "blocked",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:2686",
-        "filamenty-brno:FG-P104-E1"
-      ],
-      "reasons": [
-        "ean-conflict",
-        "ean-material-conflict"
-      ],
-      "offers": [
-        {
-          "offerId": "3dfil:2686",
-          "shopId": "3dfil",
-          "productName": "PROF. LAB | Pla Tri Color Silk | Modrá-zelená-fialová | 1.75mm | 1kg",
-          "reasons": [
-            "ean-conflict",
-            "ean-material-conflict",
-            "missing-diameter"
-          ]
-        },
-        {
-          "offerId": "filamenty-brno:FG-P104-E1",
-          "shopId": "filamenty-brno",
-          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1",
-          "reasons": [
-            "ean-conflict",
-            "ean-material-conflict"
-          ]
-        }
-      ]
-    },
-    {
       "ean": "5903707920594",
       "status": "blocked",
       "shops": [
@@ -547,19 +510,6 @@
       "offerIds": [
         "3dfil:3702",
         "filamenty-brno:FG-P137-E1"
-      ],
-      "reasons": []
-    },
-    {
-      "ean": "5903707922284",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:4162",
-        "filamenty-brno:FG-P138-E1"
       ],
       "reasons": []
     },
@@ -3590,8 +3540,6 @@
       "ean": "5903707920549",
       "cardId": "offer:3dfil:2686",
       "reasons": [
-        "ean-conflict",
-        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -6401,16 +6349,6 @@
       ]
     },
     {
-      "offerId": "3dfil:4162",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | ASA | Červená | 1.75mm | 1kg",
-      "ean": "5903707922284",
-      "cardId": "ean:5903707922284",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4163",
       "shopId": "3dfil",
       "productName": "PROF. LAB | ASA | Modrá | 1.75mm | 1kg",
@@ -9031,17 +8969,6 @@
       ]
     },
     {
-      "offerId": "filamenty-brno:FG-P104-E1",
-      "shopId": "filamenty-brno",
-      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Vícebarevný modro-zeleně-fialová FG-P104-E1",
-      "ean": "5903707920549",
-      "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool",
-      "reasons": [
-        "ean-conflict",
-        "ean-material-conflict"
-      ]
-    },
-    {
       "offerId": "filamenty-brno:FG-P109-E1",
       "shopId": "filamenty-brno",
       "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
@@ -9307,17 +9234,6 @@
       "productName": "Anycubic UV Water Washable 2.0 bílý 1 kg",
       "ean": "6974662351555",
       "cardId": "offer:materialpro3d:AC0131",
-      "reasons": [
-        "missing-diameter",
-        "missing-material"
-      ]
-    },
-    {
-      "offerId": "materialpro3d:AC0133",
-      "shopId": "materialpro3d",
-      "productName": "Anycubic UV Water Washable 2.0 čirý 1 kg",
-      "ean": "6974662351579",
-      "cardId": "offer:materialpro3d:AC0133",
       "reasons": [
         "missing-diameter",
         "missing-material"

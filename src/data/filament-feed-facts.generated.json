@@ -4,18 +4,18 @@
   "shops": [
     {
       "shopId": "3dfil",
-      "fetchedAt": "2026-12-24T07:59:48.193Z",
-      "xmlBytes": 11885870
+      "fetchedAt": "2026-12-25T08:17:20.970Z",
+      "xmlBytes": 11873822
     },
     {
       "shopId": "filamenty-brno",
-      "fetchedAt": "2026-12-24T07:59:43.936Z",
-      "xmlBytes": 5663665
+      "fetchedAt": "2026-12-25T08:17:17.602Z",
+      "xmlBytes": 5654184
     },
     {
       "shopId": "materialpro3d",
-      "fetchedAt": "2026-12-24T07:59:39.555Z",
-      "xmlBytes": 14938499
+      "fetchedAt": "2026-12-25T08:17:13.994Z",
+      "xmlBytes": 14935270
     }
   ],
   "offers": {
@@ -4171,14 +4171,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:4162": {
-      "ean": "5903707922284",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:4163": {
       "ean": "5903707922260",
       "invalidEan": null,
@@ -8075,14 +8067,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA Silk filament"
     },
-    "filamenty-brno:FG-P104-E1": {
-      "ean": "5903707920549",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA Silk filament"
-    },
     "filamenty-brno:FG-P105-E1": {
       "ean": "5903707920556",
       "invalidEan": null,
@@ -10877,14 +10861,6 @@
     },
     "materialpro3d:AC0131": {
       "ean": "6974662351555",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Resiny"
-    },
-    "materialpro3d:AC0133": {
-      "ean": "6974662351579",
       "invalidEan": null,
       "form": null,
       "formRule": null,
