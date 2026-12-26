@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3211,
-    "cardsBefore": 710,
-    "cardsAfter": 2170,
+    "offers": 3200,
+    "cardsBefore": 709,
+    "cardsAfter": 2164,
     "offersMatchedByEan": 88,
     "offersMatchedAcrossShopsByEan": 61,
     "eanGroupsMerged": 41,
@@ -12,11 +12,11 @@
     "eanGroupsCrossShopBlocked": 10,
     "eanGroupsBlocked": 11,
     "eanGroupsSeen": 52,
-    "offersSharingShopKey": 1319,
+    "offersSharingShopKey": 1314,
     "shopKeyCards": 325,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1079,
+    "reviewOffers": 1073,
     "brandsBefore": 41,
     "brandsAfter": 39,
     "materialsBefore": 52,
@@ -28,9 +28,9 @@
       "ean-conflict": 22,
       "ean-material-conflict": 20,
       "ean-weight-conflict": 2,
-      "form-param-disagrees": 8,
+      "form-param-disagrees": 7,
       "missing-color": 336,
-      "missing-diameter": 762,
+      "missing-diameter": 756,
       "missing-material": 66
     }
   },
@@ -1432,17 +1432,6 @@
       ]
     },
     {
-      "offerId": "3dfil:1184",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA Matte | Oranžová \"mandarinka\" | 1.75mm | 1kg",
-      "ean": "8594233085214",
-      "cardId": "offer:3dfil:1184",
-      "reasons": [
-        "form-param-disagrees",
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:1185",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PLA Matte | Růžová \"Sakura\" | 1.75mm | 1kg | Refill",
@@ -2292,16 +2281,6 @@
       "productName": "ERYONE | PETG CF | Černá | 1.75mm | 1kg",
       "ean": "8594233080202",
       "cardId": "ean:8594233080202",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:1816",
-      "shopId": "3dfil",
-      "productName": "GEEETECH | Pla Silk Dual-color | Zlatá - Stříbrná | 1.75mm | 1kg",
-      "ean": "8594233086563",
-      "cardId": "offer:3dfil:1816",
       "reasons": [
         "missing-diameter"
       ]
@@ -3624,16 +3603,6 @@
       ]
     },
     {
-      "offerId": "3dfil:2779",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | PLA Silk | Blue-magenta | 1.75mm | 1kg",
-      "ean": "8594233081643",
-      "cardId": "offer:3dfil:2779",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:2780",
       "shopId": "3dfil",
       "productName": "ELEGOO | PLA Silk | White | 1.75mm | 1kg",
@@ -4073,16 +4042,6 @@
       "productName": "ZIRO | TPU | Flex Fuchsia| 1.75mm | 0.8kg - 3dfil.cz",
       "ean": "8594233080790",
       "cardId": "offer:3dfil:3068",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3069",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | PLA Matte | Zelená \"jablko\" | 1.75mm | 1kg | Refill",
-      "ean": "8594233085856",
-      "cardId": "offer:3dfil:3069",
       "reasons": [
         "missing-diameter"
       ]
@@ -4882,16 +4841,6 @@
       "productName": "PROF. LAB | PETG | Coffee | 1.75mm | 1kg",
       "ean": "8594233087874",
       "cardId": "offer:3dfil:3516",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3517",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | Hnědá | 1.75mm | 1kg",
-      "ean": "8594233087881",
-      "cardId": "offer:3dfil:3517",
       "reasons": [
         "missing-diameter"
       ]
@@ -5934,16 +5883,6 @@
       "productName": "Polymaker | PC-ABS | White | 1.75mm | 1kg",
       "ean": "8594233088703",
       "cardId": "offer:3dfil:4014",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:402",
-      "shopId": "3dfil",
-      "productName": "ERYONE | PLA Silk | Ultra Silver | 1.75mm | 1kg",
-      "ean": "8594233080226",
-      "cardId": "offer:3dfil:402",
       "reasons": [
         "missing-diameter"
       ]

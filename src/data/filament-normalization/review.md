@@ -7,18 +7,18 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3211 |
-| dlaždice dřív (materiál + barva + hmotnost) | 710 |
-| dlaždice teď | 2170 |
+| nabídky | 3200 |
+| dlaždice dřív (materiál + barva + hmotnost) | 709 |
+| dlaždice teď | 2164 |
 | nabídky spojené podle EAN | 88 |
 | z toho mezi obchody | 61 |
 | skupiny EAN mezi obchody spojené / nespojené | 28 / 10 |
 | skupiny EAN spojené | 41 |
 | skupiny EAN viděné a nespojené | 11 |
-| nabídky na společné dlaždici v jednom obchodě | 1319 |
+| nabídky na společné dlaždici v jednom obchodě | 1314 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1079 |
+| nabídky v revizi | 1073 |
 | značky před aliasem / po aliasu | 41 / 39 |
 | materiály před aliasem / po aliasu | 52 / 51 |
 | barvy před aliasem / po aliasu | 71 / 71 |
@@ -27,12 +27,12 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 762 |
+| missing-diameter | 756 |
 | missing-color | 336 |
 | missing-material | 66 |
 | ean-conflict | 22 |
 | ean-material-conflict | 20 |
-| form-param-disagrees | 8 |
+| form-param-disagrees | 7 |
 | ean-brand-conflict | 4 |
 | ean-weight-conflict | 2 |
 

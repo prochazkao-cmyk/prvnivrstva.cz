@@ -4,18 +4,18 @@
   "shops": [
     {
       "shopId": "3dfil",
-      "fetchedAt": "2026-12-25T08:17:20.970Z",
-      "xmlBytes": 11873822
+      "fetchedAt": "2026-12-26T07:56:00.013Z",
+      "xmlBytes": 11776138
     },
     {
       "shopId": "filamenty-brno",
-      "fetchedAt": "2026-12-25T08:17:17.602Z",
-      "xmlBytes": 5654184
+      "fetchedAt": "2026-12-26T07:55:56.402Z",
+      "xmlBytes": 5613595
     },
     {
       "shopId": "materialpro3d",
-      "fetchedAt": "2026-12-25T08:17:13.994Z",
-      "xmlBytes": 14935270
+      "fetchedAt": "2026-12-26T07:55:52.642Z",
+      "xmlBytes": 14923726
     }
   ],
   "offers": {
@@ -277,14 +277,6 @@
     },
     "3dfil:1183": {
       "ean": "8594233085207",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:1184": {
-      "ean": "8594233085214",
       "invalidEan": null,
       "form": "refill",
       "formRule": "param-refill",
@@ -968,14 +960,6 @@
       "invalidEan": null,
       "form": "spool",
       "formRule": "param-spool",
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:1816": {
-      "ean": "8594233086563",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -2019,14 +2003,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "3dfil:2779": {
-      "ean": "8594233081643",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
     "3dfil:2780": {
       "ean": "8594233081650",
       "invalidEan": null,
@@ -2376,14 +2352,6 @@
       "invalidEan": null,
       "form": null,
       "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:3069": {
-      "ean": "8594233085856",
-      "invalidEan": null,
-      "form": "refill",
-      "formRule": "param-refill",
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
@@ -3013,14 +2981,6 @@
     },
     "3dfil:3516": {
       "ean": "8594233087874",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:3517": {
-      "ean": "8594233087881",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -3845,14 +3805,6 @@
     },
     "3dfil:4014": {
       "ean": "8594233088703",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
-    },
-    "3dfil:402": {
-      "ean": "8594233080226",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -8763,14 +8715,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "filamenty-brno:FG-P47-E1": {
-      "ean": "5903707918713",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
-    },
     "filamenty-brno:FG-P48-E1": {
       "ean": "5903707918720",
       "invalidEan": null,
@@ -9427,14 +9371,6 @@
       "formConflict": false,
       "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Special PLA filament"
     },
-    "filamenty-brno:SUN-PLA-LUM-MOD": {
-      "ean": "6933582316600",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Special PLA filament"
-    },
     "filamenty-brno:SUN-PLA-LUM-TEC-MOD": {
       "ean": "6933582323684",
       "invalidEan": null,
@@ -9445,14 +9381,6 @@
     },
     "filamenty-brno:SUN-PLA-LUM-ZEL": {
       "ean": "6933582315757",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | Special PLA filament"
-    },
-    "filamenty-brno:SUN-PLA-LUM-ZLU": {
-      "ean": "6933582315771",
       "invalidEan": null,
       "form": null,
       "formRule": null,
@@ -9755,14 +9683,6 @@
       "formConflict": false,
       "categoryText": "Heureka.cz | Elektronika | Počítače a notebooky | Tiskárny a příslušenství | Náplně a barvy do tiskáren | Tiskové struny"
     },
-    "filamenty-brno:SUN-PLA-PLUS-2-0-CERV": {
-      "ean": "6933582314729",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
-    },
     "filamenty-brno:SUN-PLA-PLUS-2-0-KAST": {
       "ean": "6933582314880",
       "invalidEan": null,
@@ -9853,14 +9773,6 @@
     },
     "filamenty-brno:SUN-PLA-PLUS-CER": {
       "ean": "6933582314279",
-      "invalidEan": null,
-      "form": null,
-      "formRule": null,
-      "formConflict": false,
-      "categoryText": "Filamenty pro 3D tiskárny | PLA filament | PLA+ filament"
-    },
-    "filamenty-brno:SUN-PLA-PLUS-KAV": {
-      "ean": "6933582317225",
       "invalidEan": null,
       "form": null,
       "formRule": null,

@@ -32,7 +32,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1180,3dfil,8594233085177,offer:3dfil:1180,missing-diameter,"BAMBU LAB | PLA Matte | Hnědá ""Latte"" | 1.75mm | 1kg | Refill"
 3dfil:1181,3dfil,8594233085184,offer:3dfil:1181,missing-diameter,"BAMBU LAB | PLA Matte | Šedá ""popel"" | 1.75mm | 1kg | Refill"
 3dfil:1183,3dfil,8594233085207,offer:3dfil:1183,form-param-disagrees|missing-diameter,"BAMBU LAB | PLA Matte | Žlutá ""citron"" | 1.75mm | 1kg"
-3dfil:1184,3dfil,8594233085214,offer:3dfil:1184,form-param-disagrees|missing-diameter,"BAMBU LAB | PLA Matte | Oranžová ""mandarinka"" | 1.75mm | 1kg"
 3dfil:1185,3dfil,8594233085221,offer:3dfil:1185,missing-diameter,"BAMBU LAB | PLA Matte | Růžová ""Sakura"" | 1.75mm | 1kg | Refill"
 3dfil:1186,3dfil,8594233085238,offer:3dfil:1186,missing-diameter,"BAMBU LAB | PLA Matte | Zelená ""tráva"" | 1.75mm | 1kg | Refill"
 3dfil:1187,3dfil,8594233085245,offer:3dfil:1187,missing-diameter,"BAMBU LAB | PLA Matte | Modrá ""Ice"" | 1.75mm | 1kg | Refill"
@@ -118,7 +117,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:1792,3dfil,8594233089670,offer:3dfil:1792,missing-color|missing-diameter,KEXCELLED | PLA Wood | Ivory | 1.75mm | 1kg
 3dfil:1797,3dfil,8594233083258,offer:3dfil:1797,missing-diameter,ERYONE | Pla Silk Macaron Rainbow | Metal Silk | 1.75mm | 1kg
 3dfil:1804,3dfil,8594233080202,ean:8594233080202,missing-diameter,ERYONE | PETG CF | Černá | 1.75mm | 1kg
-3dfil:1816,3dfil,8594233086563,offer:3dfil:1816,missing-diameter,GEEETECH | Pla Silk Dual-color | Zlatá - Stříbrná | 1.75mm | 1kg
 3dfil:1831,3dfil,8594233083289,offer:3dfil:1831,missing-diameter,"ERYONE | Pla Matte | Fialová ""lilac"" | 1.75mm | 1kg"
 3dfil:1834,3dfil,8594233086594,offer:3dfil:1834,missing-diameter,GEEETECH | Pla | Zelené jablko | 1.75mm | 1kg
 3dfil:1837,3dfil,8594233086600,offer:3dfil:1837,missing-diameter,GEEETECH | Pla | Hnědá | 1.75mm | 1kg
@@ -249,7 +247,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:2754,3dfil,8594233085672,offer:3dfil:2754,missing-diameter,BAMBU LAB | PLA Matte | Terracota | 1.75mm | 1kg | Refill
 3dfil:2756,3dfil,8594233085689,offer:3dfil:2756,missing-diameter,"BAMBU LAB | PLA Matte | Modrá ""Sky"" | 1.75mm | 1kg | Refill"
 3dfil:2777,3dfil,8594233081636,offer:3dfil:2777,missing-diameter,ELEGOO | PLA Silk | Red | 1.75mm | 1kg
-3dfil:2779,3dfil,8594233081643,offer:3dfil:2779,missing-diameter,ELEGOO | PLA Silk | Blue-magenta | 1.75mm | 1kg
 3dfil:2780,3dfil,8594233081650,offer:3dfil:2780,missing-diameter,ELEGOO | PLA Silk | White | 1.75mm | 1kg
 3dfil:2781,3dfil,8594233081667,offer:3dfil:2781,missing-diameter,ELEGOO | PLA Silk | Black-green | 1.75mm | 1kg
 3dfil:2831,3dfil,8594233081728,offer:3dfil:2831,missing-color|missing-diameter,ELEGOO | PLA Wood | Teak Wood / Medium Brown | 1.75mm | 1kg
@@ -294,7 +291,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3066,3dfil,8594233080776,offer:3dfil:3066,missing-diameter,ZIRO | TPU | Flex Nightsky 95A | 1.75mm | 0.8kg
 3dfil:3067,3dfil,8594233080783,offer:3dfil:3067,missing-diameter,ZIRO | TPU | Flex Opal | 1.75mm | 0.8kg - 3dfil.cz
 3dfil:3068,3dfil,8594233080790,offer:3dfil:3068,missing-diameter,ZIRO | TPU | Flex Fuchsia| 1.75mm | 0.8kg - 3dfil.cz
-3dfil:3069,3dfil,8594233085856,offer:3dfil:3069,missing-diameter,"BAMBU LAB | PLA Matte | Zelená ""jablko"" | 1.75mm | 1kg | Refill"
 3dfil:3070,3dfil,8594233081957,offer:3dfil:3070,missing-color|missing-diameter,ELEGOO | PLA Wood | Rosewood | 1.75mm | 1kg
 3dfil:3071,3dfil,8594233081964,offer:3dfil:3071,missing-color|missing-diameter,ELEGOO | PLA Wood | Tan Birch | 1.75mm | 1kg
 3dfil:3072,3dfil,8594233081971,offer:3dfil:3072,missing-color|missing-diameter,ELEGOO | PLA Wood | Walnut Wood | 1.75mm | 1kg
@@ -374,7 +370,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:3514,3dfil,5903707918584,ean:5903707918584,missing-diameter,PROF. LAB | PETG | Žlutá | 1.75mm | 1kg
 3dfil:3515,3dfil,5903707923748,ean:5903707923748,missing-diameter,PROF. LAB | PETG | Beige | 1.75mm | 1kg
 3dfil:3516,3dfil,8594233087874,offer:3dfil:3516,missing-diameter,PROF. LAB | PETG | Coffee | 1.75mm | 1kg
-3dfil:3517,3dfil,8594233087881,offer:3dfil:3517,missing-diameter,PROF. LAB | PETG | Hnědá | 1.75mm | 1kg
 3dfil:3518,3dfil,5903707924059,ean:5903707924059,missing-diameter,PROF. LAB | PETG | MATTE Tmavě zelená | 1.75mm | 1kg
 3dfil:3520,3dfil,8594233087928,offer:3dfil:3520,missing-diameter,ERYONE | ASA CF | Tmavě šedá | 1.75mm | 1kg
 3dfil:3521,3dfil,8594233087911,offer:3dfil:3521,missing-diameter,ERYONE | ASA CF | Olivově zelená | 1.75mm | 1kg
@@ -478,7 +473,6 @@ offerId,shopId,ean,cardId,reasons,productName
 3dfil:4002,3dfil,8594233088680,offer:3dfil:4002,missing-diameter,POLYMAKER | PLA | Panchroma Luminuous Yellow | 1.75mm | 1kg
 3dfil:401,3dfil,8594233082305,offer:3dfil:401,missing-diameter,ERYONE | PLA Silk | Modrá | 1.75mm | 1kg
 3dfil:4014,3dfil,8594233088703,offer:3dfil:4014,missing-diameter,Polymaker | PC-ABS | White | 1.75mm | 1kg
-3dfil:402,3dfil,8594233080226,offer:3dfil:402,missing-diameter,ERYONE | PLA Silk | Ultra Silver | 1.75mm | 1kg
 3dfil:4021,3dfil,8594233088734,offer:3dfil:4021,missing-diameter,Polymaker | PLA Matte | Panchroma Matte Pastel Peanut | 1.75mm | 1kg
 3dfil:4028,3dfil,8594233088758,offer:3dfil:4028,missing-diameter,BAMBU LAB | ABS | Bílá | 1.75mm | 1kg | Spool
 3dfil:403,3dfil,8594233082312,offer:3dfil:403,missing-diameter,ERYONE | PLA Silk | Ultra Red | 1.75mm | 1kg
