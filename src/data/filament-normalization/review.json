@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3390,
-    "cardsBefore": 718,
-    "cardsAfter": 2366,
-    "offersMatchedByEan": 99,
-    "offersMatchedAcrossShopsByEan": 85,
-    "eanGroupsMerged": 47,
-    "eanGroupsCrossShop": 52,
-    "eanGroupsCrossShopMerged": 40,
-    "eanGroupsCrossShopBlocked": 12,
-    "eanGroupsBlocked": 12,
-    "eanGroupsSeen": 59,
-    "offersSharingShopKey": 1294,
-    "shopKeyCards": 322,
+    "offers": 3366,
+    "cardsBefore": 719,
+    "cardsAfter": 2353,
+    "offersMatchedByEan": 93,
+    "offersMatchedAcrossShopsByEan": 79,
+    "eanGroupsMerged": 44,
+    "eanGroupsCrossShop": 48,
+    "eanGroupsCrossShopMerged": 37,
+    "eanGroupsCrossShopBlocked": 11,
+    "eanGroupsBlocked": 11,
+    "eanGroupsSeen": 55,
+    "offersSharingShopKey": 1285,
+    "shopKeyCards": 321,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1270,
+    "reviewOffers": 1263,
     "brandsBefore": 42,
     "brandsAfter": 40,
     "materialsBefore": 52,
@@ -25,13 +25,13 @@
     "colorsAfter": 71,
     "reasons": {
       "ean-brand-conflict": 2,
-      "ean-conflict": 24,
-      "ean-material-conflict": 22,
+      "ean-conflict": 22,
+      "ean-material-conflict": 20,
       "ean-weight-conflict": 2,
       "form-param-disagrees": 6,
       "missing-color": 356,
-      "missing-diameter": 953,
-      "missing-material": 66
+      "missing-diameter": 947,
+      "missing-material": 67
     }
   },
   "splitExamples": [
@@ -151,19 +151,6 @@
     }
   ],
   "eanGroups": [
-    {
-      "ean": "5903707918300",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:3703",
-        "filamenty-brno:FG-P3-E1"
-      ],
-      "reasons": []
-    },
     {
       "ean": "5903707918355",
       "status": "merged",
@@ -390,19 +377,6 @@
       "reasons": []
     },
     {
-      "ean": "5903707919000",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:4746",
-        "filamenty-brno:FG-P76-E1"
-      ],
-      "reasons": []
-    },
-    {
       "ean": "5903707919031",
       "status": "merged",
       "shops": [
@@ -501,56 +475,6 @@
           ]
         }
       ]
-    },
-    {
-      "ean": "5903707920594",
-      "status": "blocked",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:2866",
-        "filamenty-brno:FG-P109-E1"
-      ],
-      "reasons": [
-        "ean-conflict",
-        "ean-material-conflict"
-      ],
-      "offers": [
-        {
-          "offerId": "3dfil:2866",
-          "shopId": "3dfil",
-          "productName": "PROF. LAB | Pla Silk | Rainbow | 1.75mm | 1kg",
-          "reasons": [
-            "ean-conflict",
-            "ean-material-conflict",
-            "missing-diameter"
-          ]
-        },
-        {
-          "offerId": "filamenty-brno:FG-P109-E1",
-          "shopId": "filamenty-brno",
-          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
-          "reasons": [
-            "ean-conflict",
-            "ean-material-conflict"
-          ]
-        }
-      ]
-    },
-    {
-      "ean": "5903707920723",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:4164",
-        "filamenty-brno:FG-P122-E1"
-      ],
-      "reasons": []
     },
     {
       "ean": "5903707920730",
@@ -1390,16 +1314,6 @@
       ]
     },
     {
-      "offerId": "3dfil:1124",
-      "shopId": "3dfil",
-      "productName": "BAMBU LAB | TPU For AMS | Černá | 1.75mm | 1kg | Refill",
-      "ean": "8594233084927",
-      "cardId": "offer:3dfil:1124",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:1125",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PLA Silk+ | Bílá | 1.75mm | 1kg | Spool",
@@ -2038,16 +1952,6 @@
       "productName": "ERYONE | PLA Silk Classical Rainbow | 1.75mm | 1kg",
       "ean": "8594233080158",
       "cardId": "offer:3dfil:1435",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:1436",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | PLA Matte | Slate Grey | 1.75mm | 1kg",
-      "ean": "8594233081032",
-      "cardId": "offer:3dfil:1436",
       "reasons": [
         "missing-diameter"
       ]
@@ -3681,16 +3585,6 @@
       ]
     },
     {
-      "offerId": "3dfil:2389",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | ABS | Černá | 1.75mm | 1kg",
-      "ean": "8594233086167",
-      "cardId": "offer:3dfil:2389",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:2395",
       "shopId": "3dfil",
       "productName": "PROF. LAB | Pla Dual Silk | Černá-zlatá | 1.75mm | 1kg",
@@ -4457,8 +4351,6 @@
       "ean": "5903707920594",
       "cardId": "offer:3dfil:2866",
       "reasons": [
-        "ean-conflict",
-        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -6245,16 +6137,6 @@
       ]
     },
     {
-      "offerId": "3dfil:3703",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | ABS | Šedá | 1.75mm | 1kg",
-      "ean": "5903707918300",
-      "cardId": "ean:5903707918300",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:3708",
       "shopId": "3dfil",
       "productName": "PROF. LAB | PETG-CF | Green | 1.75mm | 1kg",
@@ -7435,7 +7317,7 @@
       "shopId": "3dfil",
       "productName": "PROF. LAB | TPU | Modrá 95A | 1.75mm | 1kg",
       "ean": "5903707920723",
-      "cardId": "ean:5903707920723",
+      "cardId": "offer:3dfil:4164",
       "reasons": [
         "missing-diameter"
       ]
@@ -7781,16 +7663,6 @@
       "cardId": "offer:3dfil:4311",
       "reasons": [
         "form-param-disagrees",
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4315",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | Rapid TPU 95A | Red | 1.75mm | 1kg",
-      "ean": "8594233089236",
-      "cardId": "offer:3dfil:4315",
-      "reasons": [
         "missing-diameter"
       ]
     },
@@ -8984,7 +8856,7 @@
       "shopId": "3dfil",
       "productName": "PROF. LAB | PLA | Purple | 1.75mm | 1kg",
       "ean": "5903707919000",
-      "cardId": "ean:5903707919000",
+      "cardId": "offer:3dfil:4746",
       "reasons": [
         "missing-diameter"
       ]
@@ -9573,26 +9445,6 @@
       "cardId": "offer:3dfil:603",
       "reasons": [
         "missing-color",
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:605",
-      "shopId": "3dfil",
-      "productName": "COLORFIL | PLA | White | 1.75mm | 1kg",
-      "ean": "08594233087720",
-      "cardId": "offer:3dfil:605",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:606",
-      "shopId": "3dfil",
-      "productName": "COLORFIL | PLA | Bordeaux | 1.75mm | 1kg",
-      "ean": "5906269960114",
-      "cardId": "offer:3dfil:606",
-      "reasons": [
         "missing-diameter"
       ]
     },
@@ -11015,17 +10867,6 @@
       ]
     },
     {
-      "offerId": "filamenty-brno:FG-P109-E1",
-      "shopId": "filamenty-brno",
-      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
-      "ean": "5903707920594",
-      "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool",
-      "reasons": [
-        "ean-conflict",
-        "ean-material-conflict"
-      ]
-    },
-    {
       "offerId": "filamenty-brno:FG-P129-E1",
       "shopId": "filamenty-brno",
       "productName": "Filament Professional Lab PLA-CF Carbon Fiber 1,75 mm 1 kg, Černá FG-P129-E1",
@@ -11283,6 +11124,17 @@
       "productName": "Anycubic UV Water Washable 2.0 bílý 1 kg",
       "ean": "6974662351555",
       "cardId": "offer:materialpro3d:AC0131",
+      "reasons": [
+        "missing-diameter",
+        "missing-material"
+      ]
+    },
+    {
+      "offerId": "materialpro3d:AC0133",
+      "shopId": "materialpro3d",
+      "productName": "Anycubic UV Water Washable 2.0 čirý 1 kg",
+      "ean": "6974662351579",
+      "cardId": "offer:materialpro3d:AC0133",
       "reasons": [
         "missing-diameter",
         "missing-material"
