@@ -7,18 +7,18 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3366 |
+| nabídky | 3379 |
 | dlaždice dřív (materiál + barva + hmotnost) | 719 |
-| dlaždice teď | 2353 |
-| nabídky spojené podle EAN | 93 |
-| z toho mezi obchody | 79 |
-| skupiny EAN mezi obchody spojené / nespojené | 37 / 11 |
-| skupiny EAN spojené | 44 |
+| dlaždice teď | 2365 |
+| nabídky spojené podle EAN | 94 |
+| z toho mezi obchody | 80 |
+| skupiny EAN mezi obchody spojené / nespojené | 38 / 11 |
+| skupiny EAN spojené | 45 |
 | skupiny EAN viděné a nespojené | 11 |
-| nabídky na společné dlaždici v jednom obchodě | 1285 |
+| nabídky na společné dlaždici v jednom obchodě | 1286 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1263 |
+| nabídky v revizi | 1273 |
 | značky před aliasem / po aliasu | 42 / 40 |
 | materiály před aliasem / po aliasu | 52 / 52 |
 | barvy před aliasem / po aliasu | 71 / 71 |
@@ -27,12 +27,12 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 947 |
-| missing-color | 356 |
+| missing-diameter | 959 |
+| missing-color | 352 |
 | missing-material | 67 |
 | ean-conflict | 22 |
 | ean-material-conflict | 20 |
-| form-param-disagrees | 6 |
+| form-param-disagrees | 8 |
 | ean-brand-conflict | 2 |
 | ean-weight-conflict | 2 |
 
@@ -55,9 +55,9 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla||1000`: 145 nabídek, 20 značek.
+Původní klíč `pla||1000`: 143 nabídek, 20 značek.
 - `offer:3dfil:447` — 3DPower · PLA · neuvedeno · 1 kg · cívka (3dfil, 3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg)
-- `offer:materialpro3d:PLA175AP1HSN` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament tělový skin human color 1,75 mm Aurapol 1 kg)
+- `offer:materialpro3d:PLA175AP1HYT` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament medový semitransparentní 1,75 mm Aurapol 1 kg)
 - `offer:3dfil:1003` — Bambu Lab · PLA · neuvedeno · 1 kg · refill (3dfil, BAMBU LAB | PLA BASIC | Blue Grey | 1.75mm | 1kg | Refill)
 
 ## EAN, které se nespojilo
