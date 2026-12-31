@@ -142,13 +142,11 @@
       "diameterMm": 1.75,
       "form": "spool",
       "shopIds": [
-        "3dfil",
         "filamenty-brno",
         "materialpro3d"
       ],
       "title": "Professional Lab · PETG · žlutá · 1 kg · 1,75 mm · cívka",
       "offerIds": [
-        "3dfil:3514",
         "filamenty-brno:FG-P34-E1",
         "materialpro3d:PETG175PL1YW"
       ]
@@ -321,27 +319,6 @@
       "offerIds": [
         "3dfil:4743",
         "filamenty-brno:FG-P75-E1"
-      ]
-    },
-    {
-      "cardId": "ean:5903707919000",
-      "match": "ean",
-      "ean": "5903707919000",
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PLA",
-      "color": "fialová",
-      "weightGrams": 1000,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "title": "Professional Lab · PLA · fialová · 1 kg · 1,75 mm · cívka",
-      "offerIds": [
-        "3dfil:4746",
-        "filamenty-brno:FG-P76-E1"
       ]
     },
     {
@@ -1714,6 +1691,25 @@
       ]
     },
     {
+      "cardId": "offer:3dfil:1191",
+      "match": "single",
+      "ean": null,
+      "brand": "Bambu Lab",
+      "productLine": null,
+      "material": "PLA Matte",
+      "color": "červená",
+      "weightGrams": 1000,
+      "diameterMm": null,
+      "form": "refill",
+      "shopIds": [
+        "3dfil"
+      ],
+      "title": "Bambu Lab · PLA Matte · červená · 1 kg · refill",
+      "offerIds": [
+        "3dfil:1191"
+      ]
+    },
+    {
       "cardId": "offer:3dfil:1192",
       "match": "single",
       "ean": null,
@@ -2889,25 +2885,6 @@
       "title": "Eryone · PLA Matte · vícebarevná · 1 kg · cívka",
       "offerIds": [
         "3dfil:1528"
-      ]
-    },
-    {
-      "cardId": "offer:3dfil:1529",
-      "match": "single",
-      "ean": null,
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "bílá",
-      "weightGrams": 1000,
-      "diameterMm": null,
-      "form": "spool",
-      "shopIds": [
-        "3dfil"
-      ],
-      "title": "Elegoo · PETG · bílá · 1 kg · cívka",
-      "offerIds": [
-        "3dfil:1529"
       ]
     },
     {
@@ -13551,25 +13528,6 @@
       ]
     },
     {
-      "cardId": "offer:3dfil:4451",
-      "match": "single",
-      "ean": null,
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PLA Marble",
-      "color": null,
-      "weightGrams": 1000,
-      "diameterMm": null,
-      "form": "spool",
-      "shopIds": [
-        "3dfil"
-      ],
-      "title": "Professional Lab · PLA Marble · neuvedeno · 1 kg · cívka",
-      "offerIds": [
-        "3dfil:4451"
-      ]
-    },
-    {
       "cardId": "offer:3dfil:4452",
       "match": "single",
       "ean": null,
@@ -14672,6 +14630,25 @@
       ]
     },
     {
+      "cardId": "offer:3dfil:4680",
+      "match": "single",
+      "ean": null,
+      "brand": "Bambu Lab",
+      "productLine": null,
+      "material": "PLA",
+      "color": "šedá",
+      "weightGrams": 1000,
+      "diameterMm": null,
+      "form": "spool",
+      "shopIds": [
+        "3dfil"
+      ],
+      "title": "Bambu Lab · PLA · šedá · 1 kg · cívka",
+      "offerIds": [
+        "3dfil:4680"
+      ]
+    },
+    {
       "cardId": "offer:3dfil:4681",
       "match": "single",
       "ean": null,
@@ -14897,6 +14874,25 @@
       "title": "Professional Lab · PLA GLOW · modrá · 1 kg · cívka",
       "offerIds": [
         "3dfil:4740"
+      ]
+    },
+    {
+      "cardId": "offer:3dfil:4746",
+      "match": "single",
+      "ean": null,
+      "brand": "Professional Lab",
+      "productLine": null,
+      "material": "PLA",
+      "color": "fialová",
+      "weightGrams": 1000,
+      "diameterMm": null,
+      "form": "spool",
+      "shopIds": [
+        "3dfil"
+      ],
+      "title": "Professional Lab · PLA · fialová · 1 kg · cívka",
+      "offerIds": [
+        "3dfil:4746"
       ]
     },
     {
@@ -15299,44 +15295,6 @@
       ]
     },
     {
-      "cardId": "offer:3dfil:4845",
-      "match": "single",
-      "ean": null,
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "černá",
-      "weightGrams": 1000,
-      "diameterMm": null,
-      "form": "spool",
-      "shopIds": [
-        "3dfil"
-      ],
-      "title": "Elegoo · PETG · černá · 1 kg · cívka",
-      "offerIds": [
-        "3dfil:4845"
-      ]
-    },
-    {
-      "cardId": "offer:3dfil:4846",
-      "match": "single",
-      "ean": null,
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "bílá",
-      "weightGrams": 1000,
-      "diameterMm": null,
-      "form": "spool",
-      "shopIds": [
-        "3dfil"
-      ],
-      "title": "Elegoo · PETG · bílá · 1 kg · cívka",
-      "offerIds": [
-        "3dfil:4846"
-      ]
-    },
-    {
       "cardId": "offer:3dfil:4847",
       "match": "single",
       "ean": null,
@@ -15543,25 +15501,6 @@
       "title": "Professional Lab · PETG · neuvedeno · 1 kg · cívka",
       "offerIds": [
         "3dfil:4899"
-      ]
-    },
-    {
-      "cardId": "offer:3dfil:4902",
-      "match": "single",
-      "ean": null,
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": null,
-      "weightGrams": 1000,
-      "diameterMm": null,
-      "form": "spool",
-      "shopIds": [
-        "3dfil"
-      ],
-      "title": "Professional Lab · PETG · neuvedeno · 1 kg · cívka",
-      "offerIds": [
-        "3dfil:4902"
       ]
     },
     {
@@ -19973,25 +19912,6 @@
       ]
     },
     {
-      "cardId": "offer:filamenty-brno:FG-P128-E1",
-      "match": "single",
-      "ean": null,
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": "černá",
-      "weightGrams": 5000,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "filamenty-brno"
-      ],
-      "title": "Professional Lab · PETG · černá · 5 kg · 1,75 mm · cívka",
-      "offerIds": [
-        "filamenty-brno:FG-P128-E1"
-      ]
-    },
-    {
       "cardId": "offer:filamenty-brno:FG-P134-E1",
       "match": "single",
       "ean": null,
@@ -20312,25 +20232,6 @@
       "title": "Professional Lab · PETG · fialová · 1 kg · 1,75 mm · cívka",
       "offerIds": [
         "filamenty-brno:FG-P213-E1"
-      ]
-    },
-    {
-      "cardId": "offer:filamenty-brno:FG-P26-E1",
-      "match": "single",
-      "ean": null,
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": "černá",
-      "weightGrams": 1000,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "filamenty-brno"
-      ],
-      "title": "Professional Lab · PETG · černá · 1 kg · 1,75 mm · cívka",
-      "offerIds": [
-        "filamenty-brno:FG-P26-E1"
       ]
     },
     {
@@ -21455,6 +21356,25 @@
       ]
     },
     {
+      "cardId": "offer:materialpro3d:ABS175FB85GGY",
+      "match": "single",
+      "ean": null,
+      "brand": "Fiberlogy",
+      "productLine": null,
+      "material": "ABS",
+      "color": "šedá",
+      "weightGrams": 850,
+      "diameterMm": 1.75,
+      "form": "spool",
+      "shopIds": [
+        "materialpro3d"
+      ],
+      "title": "Fiberlogy · ABS · šedá · 850 g · 1,75 mm · cívka",
+      "offerIds": [
+        "materialpro3d:ABS175FB85GGY"
+      ]
+    },
+    {
       "cardId": "offer:materialpro3d:ABS175FB85OT",
       "match": "single",
       "ean": null,
@@ -22345,6 +22265,25 @@
       "title": "Anycubic · transparentní · 1 kg · cívka",
       "offerIds": [
         "materialpro3d:AC0133"
+      ]
+    },
+    {
+      "cardId": "offer:materialpro3d:AK-AK8208",
+      "match": "single",
+      "ean": null,
+      "brand": "AK Interactive",
+      "productLine": null,
+      "material": null,
+      "color": null,
+      "weightGrams": 15,
+      "diameterMm": null,
+      "form": "spool",
+      "shopIds": [
+        "materialpro3d"
+      ],
+      "title": "AK Interactive · neuvedeno · 15 g · cívka",
+      "offerIds": [
+        "materialpro3d:AK-AK8208"
       ]
     },
     {
@@ -23333,25 +23272,6 @@
       "title": "Spectrum · CF · černá · 1,25 kg · 1,75 mm · cívka",
       "offerIds": [
         "materialpro3d:CF5PACK175SP125"
-      ]
-    },
-    {
-      "cardId": "offer:materialpro3d:CLN175SF33NL",
-      "match": "single",
-      "ean": null,
-      "brand": "Smartfil",
-      "productLine": null,
-      "material": null,
-      "color": "přírodní",
-      "weightGrams": 330,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "materialpro3d"
-      ],
-      "title": "Smartfil · přírodní · 330 g · 1,75 mm · cívka",
-      "offerIds": [
-        "materialpro3d:CLN175SF33NL"
       ]
     },
     {
@@ -29546,25 +29466,6 @@
       "title": "Fillamentum · PLA · zelená s třpytkami · 1 kg · 1,75 mm · cívka",
       "offerIds": [
         "materialpro3d:PLA175FM1VOJE"
-      ]
-    },
-    {
-      "cardId": "offer:materialpro3d:PLA175FM1VOST",
-      "match": "single",
-      "ean": null,
-      "brand": "Fillamentum",
-      "productLine": null,
-      "material": "PLA",
-      "color": "modrá s třpytkami",
-      "weightGrams": 1000,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "materialpro3d"
-      ],
-      "title": "Fillamentum · PLA · modrá s třpytkami · 1 kg · 1,75 mm · cívka",
-      "offerIds": [
-        "materialpro3d:PLA175FM1VOST"
       ]
     },
     {
@@ -39241,7 +39142,6 @@
       ],
       "title": "Elegoo · PETG · zelená · 1 kg · 1,75 mm · cívka",
       "offerIds": [
-        "filamenty-brno:50_203_0220",
         "filamenty-brno:50_203_0831",
         "filamenty-brno:50_203_1091"
       ]
@@ -39377,7 +39277,6 @@
       ],
       "title": "Elegoo · PLA · žlutá · 1 kg · 1,75 mm · cívka",
       "offerIds": [
-        "filamenty-brno:50_203_0044",
         "filamenty-brno:50_203_0194",
         "filamenty-brno:50_203_0255",
         "filamenty-brno:50_203_0752",
@@ -40208,10 +40107,10 @@
       "offerIds": [
         "filamenty-brno:FG-P101-E1",
         "filamenty-brno:FG-P102-E1",
-        "filamenty-brno:FG-P103-E1",
         "filamenty-brno:FG-P105-E1",
         "filamenty-brno:FG-P106-E1",
         "filamenty-brno:FG-P108-E1",
+        "filamenty-brno:FG-P109-E1",
         "filamenty-brno:FG-P110-E1",
         "filamenty-brno:FG-P112-E1",
         "filamenty-brno:FG-P117-E1",
@@ -40346,8 +40245,7 @@
       "offerIds": [
         "filamenty-brno:SUN-PLA-LUM-CERV",
         "filamenty-brno:SUN-PLA-MATTE-CERV",
-        "filamenty-brno:SUN-PLA-META-CERV",
-        "filamenty-brno:SUN-PLA-PLUS-2-0-CERV"
+        "filamenty-brno:SUN-PLA-META-CERV"
       ]
     },
     {
@@ -40580,7 +40478,6 @@
       "title": "Sunlu · PLA · transparentní · 1 kg · 1,75 mm · cívka",
       "offerIds": [
         "filamenty-brno:SUN-PLA-TRANS-DUH2",
-        "filamenty-brno:SUN-PLA-TRANS-DUH3",
         "filamenty-brno:SUN-PLA-TRANS-DUH4"
       ]
     },
@@ -40602,7 +40499,6 @@
       "offerIds": [
         "filamenty-brno:SUN-PLA-DUH1",
         "filamenty-brno:SUN-PLA-DUH2",
-        "filamenty-brno:SUN-PLA-DUH3",
         "filamenty-brno:SUN-PLA-HVE-GALAXIE",
         "filamenty-brno:SUN-PLA-MATTE-CER-MOD",
         "filamenty-brno:SUN-PLA-MATTE-CERV-ORA",
@@ -40643,7 +40539,6 @@
       "title": "Sunlu · PLA · zelená · 1 kg · 1,75 mm · cívka",
       "offerIds": [
         "filamenty-brno:SUN-PLA-GALAXY-GAL-ZEL",
-        "filamenty-brno:SUN-PLA-LUM-ZEL",
         "filamenty-brno:SUN-PLA-MATTE-VYH-ZEL",
         "filamenty-brno:SUN-PLA-MENT-ZEL",
         "filamenty-brno:SUN-PLA-META-JAB-ZEL",
@@ -41332,26 +41227,6 @@
         "materialpro3d:SILKD175DD1PKPGD",
         "materialpro3d:SILKD175DD1PKPOE",
         "materialpro3d:SILKD175DD1PKPVT"
-      ]
-    },
-    {
-      "cardId": "shop:materialpro3d:Fiberlogy**ABS*%C5%A1ed%C3%A1*850*1.75*spool",
-      "match": "shop",
-      "ean": null,
-      "brand": "Fiberlogy",
-      "productLine": null,
-      "material": "ABS",
-      "color": "šedá",
-      "weightGrams": 850,
-      "diameterMm": 1.75,
-      "form": "spool",
-      "shopIds": [
-        "materialpro3d"
-      ],
-      "title": "Fiberlogy · ABS · šedá · 850 g · 1,75 mm · cívka",
-      "offerIds": [
-        "materialpro3d:ABS175FB85GGY",
-        "materialpro3d:ABS175FB85GY"
       ]
     },
     {
@@ -43799,8 +43674,7 @@
       "offerIds": [
         "materialpro3d:TIFSCF283",
         "materialpro3d:TIFSCF291",
-        "materialpro3d:TIFSCR605",
-        "materialpro3d:TIFSCR606"
+        "materialpro3d:TIFSCR605"
       ]
     },
     {
@@ -45323,6 +45197,7 @@
       "title": "Spectrum · PLA · béžová · 1 kg · 1,75 mm · cívka",
       "offerIds": [
         "materialpro3d:PLA175SP1IBGE",
+        "materialpro3d:TIFSC1212",
         "materialpro3d:TIFSC1217",
         "materialpro3d:TIFSCF139",
         "materialpro3d:TIFSCF212",
@@ -46331,6 +46206,14 @@
       "diameterMm": null,
       "form": "refill"
     },
+    "3dfil:1191": {
+      "brand": "Bambu Lab",
+      "productLine": null,
+      "material": "PLA Matte",
+      "color": "červená",
+      "diameterMm": null,
+      "form": "refill"
+    },
     "3dfil:1192": {
       "brand": "Bambu Lab",
       "productLine": null,
@@ -46824,14 +46707,6 @@
       "productLine": null,
       "material": "PLA Matte",
       "color": "vícebarevná",
-      "diameterMm": null,
-      "form": "spool"
-    },
-    "3dfil:1529": {
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "bílá",
       "diameterMm": null,
       "form": "spool"
     },
@@ -49683,14 +49558,6 @@
       "diameterMm": null,
       "form": "spool"
     },
-    "3dfil:3514": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": "žlutá",
-      "diameterMm": null,
-      "form": "spool"
-    },
     "3dfil:3515": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -51587,14 +51454,6 @@
       "diameterMm": null,
       "form": "spool"
     },
-    "3dfil:4451": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PLA Marble",
-      "color": null,
-      "diameterMm": null,
-      "form": "spool"
-    },
     "3dfil:4452": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -52067,6 +51926,14 @@
       "diameterMm": null,
       "form": "spool"
     },
+    "3dfil:4680": {
+      "brand": "Bambu Lab",
+      "productLine": null,
+      "material": "PLA",
+      "color": "šedá",
+      "diameterMm": null,
+      "form": "spool"
+    },
     "3dfil:4681": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -52379,22 +52246,6 @@
       "diameterMm": null,
       "form": "spool"
     },
-    "3dfil:4845": {
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "černá",
-      "diameterMm": null,
-      "form": "spool"
-    },
-    "3dfil:4846": {
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "bílá",
-      "diameterMm": null,
-      "form": "spool"
-    },
     "3dfil:4847": {
       "brand": "Elegoo",
       "productLine": null,
@@ -52492,14 +52343,6 @@
       "form": "spool"
     },
     "3dfil:4899": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": null,
-      "diameterMm": null,
-      "form": "spool"
-    },
-    "3dfil:4902": {
       "brand": "Professional Lab",
       "productLine": null,
       "material": "PETG",
@@ -53339,14 +53182,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "filamenty-brno:50_203_0044": {
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PLA",
-      "color": "žlutá",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "filamenty-brno:50_203_0048": {
       "brand": "Elegoo",
       "productLine": null,
@@ -53752,14 +53587,6 @@
       "productLine": null,
       "material": "PETG",
       "color": "modrá",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
-    "filamenty-brno:50_203_0220": {
-      "brand": "Elegoo",
-      "productLine": null,
-      "material": "PETG",
-      "color": "zelená",
       "diameterMm": 1.75,
       "form": "spool"
     },
@@ -55595,14 +55422,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "filamenty-brno:FG-P103-E1": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PLA",
-      "color": "vícebarevná",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "filamenty-brno:FG-P105-E1": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -55620,6 +55439,14 @@
       "form": "spool"
     },
     "filamenty-brno:FG-P108-E1": {
+      "brand": "Professional Lab",
+      "productLine": null,
+      "material": "PLA",
+      "color": "vícebarevná",
+      "diameterMm": 1.75,
+      "form": "spool"
+    },
+    "filamenty-brno:FG-P109-E1": {
       "brand": "Professional Lab",
       "productLine": null,
       "material": "PLA",
@@ -55712,14 +55539,6 @@
       "productLine": null,
       "material": "TPU",
       "color": "transparentní",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
-    "filamenty-brno:FG-P128-E1": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": "černá",
       "diameterMm": 1.75,
       "form": "spool"
     },
@@ -56203,14 +56022,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "filamenty-brno:FG-P26-E1": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PETG",
-      "color": "černá",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "filamenty-brno:FG-P3-E1": {
       "brand": "Professional Lab",
       "productLine": null,
@@ -56424,14 +56235,6 @@
       "productLine": null,
       "material": "PLA",
       "color": "růžová",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
-    "filamenty-brno:FG-P76-E1": {
-      "brand": "Professional Lab",
-      "productLine": null,
-      "material": "PLA",
-      "color": "fialová",
       "diameterMm": 1.75,
       "form": "spool"
     },
@@ -56779,14 +56582,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "filamenty-brno:SUN-PLA-DUH3": {
-      "brand": "Sunlu",
-      "productLine": null,
-      "material": "PLA",
-      "color": "vícebarevná",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "filamenty-brno:SUN-PLA-GALAXY-GAL-ZEL": {
       "brand": "Sunlu",
       "productLine": null,
@@ -56880,14 +56675,6 @@
       "productLine": null,
       "material": "PLA",
       "color": "modrá",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
-    "filamenty-brno:SUN-PLA-LUM-ZEL": {
-      "brand": "Sunlu",
-      "productLine": null,
-      "material": "PLA",
-      "color": "zelená",
       "diameterMm": 1.75,
       "form": "spool"
     },
@@ -57187,14 +56974,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "filamenty-brno:SUN-PLA-PLUS-2-0-CERV": {
-      "brand": "Sunlu",
-      "productLine": null,
-      "material": "PLA",
-      "color": "červená",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "filamenty-brno:SUN-PLA-PLUS-2-0-KAST": {
       "brand": "Sunlu",
       "productLine": null,
@@ -57364,14 +57143,6 @@
       "form": "spool"
     },
     "filamenty-brno:SUN-PLA-TRANS-DUH2": {
-      "brand": "Sunlu",
-      "productLine": null,
-      "material": "PLA",
-      "color": "transparentní",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
-    "filamenty-brno:SUN-PLA-TRANS-DUH3": {
       "brand": "Sunlu",
       "productLine": null,
       "material": "PLA",
@@ -57851,14 +57622,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "materialpro3d:ABS175FB85GY": {
-      "brand": "Fiberlogy",
-      "productLine": null,
-      "material": "ABS",
-      "color": "šedá",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "materialpro3d:ABS175FB85OT": {
       "brand": "Fiberlogy",
       "productLine": null,
@@ -58256,6 +58019,14 @@
       "productLine": null,
       "material": null,
       "color": "transparentní",
+      "diameterMm": null,
+      "form": "spool"
+    },
+    "materialpro3d:AK-AK8208": {
+      "brand": "AK Interactive",
+      "productLine": null,
+      "material": null,
+      "color": null,
       "diameterMm": null,
       "form": "spool"
     },
@@ -58856,14 +58627,6 @@
       "productLine": null,
       "material": "CF",
       "color": "černá",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
-    "materialpro3d:CLN175SF33NL": {
-      "brand": "Smartfil",
-      "productLine": null,
-      "material": null,
-      "color": "přírodní",
       "diameterMm": 1.75,
       "form": "spool"
     },
@@ -63267,14 +63030,6 @@
       "diameterMm": 1.75,
       "form": "spool"
     },
-    "materialpro3d:PLA175FM1VOST": {
-      "brand": "Fillamentum",
-      "productLine": null,
-      "material": "PLA",
-      "color": "modrá s třpytkami",
-      "diameterMm": 1.75,
-      "form": "spool"
-    },
     "materialpro3d:PLA175FM75VCDT": {
       "brand": "Fillamentum",
       "productLine": null,
@@ -67256,6 +67011,14 @@
       "productLine": null,
       "material": "PLA",
       "color": "zelená",
+      "diameterMm": 1.75,
+      "form": "spool"
+    },
+    "materialpro3d:TIFSC1212": {
+      "brand": "Spectrum",
+      "productLine": null,
+      "material": "PLA",
+      "color": "béžová",
       "diameterMm": 1.75,
       "form": "spool"
     },
@@ -72236,14 +71999,6 @@
       "form": "refill"
     },
     "materialpro3d:TIFSCR605": {
-      "brand": "Spectrum",
-      "productLine": null,
-      "material": "ASA",
-      "color": "zelená",
-      "diameterMm": 1.75,
-      "form": "refill"
-    },
-    "materialpro3d:TIFSCR606": {
       "brand": "Spectrum",
       "productLine": null,
       "material": "ASA",

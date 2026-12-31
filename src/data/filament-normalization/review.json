@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
   "summary": {
-    "offers": 3379,
+    "offers": 3364,
     "cardsBefore": 719,
-    "cardsAfter": 2365,
-    "offersMatchedByEan": 94,
-    "offersMatchedAcrossShopsByEan": 80,
-    "eanGroupsMerged": 45,
-    "eanGroupsCrossShop": 49,
-    "eanGroupsCrossShopMerged": 38,
+    "cardsAfter": 2359,
+    "offersMatchedByEan": 91,
+    "offersMatchedAcrossShopsByEan": 77,
+    "eanGroupsMerged": 44,
+    "eanGroupsCrossShop": 48,
+    "eanGroupsCrossShopMerged": 37,
     "eanGroupsCrossShopBlocked": 11,
     "eanGroupsBlocked": 11,
-    "eanGroupsSeen": 56,
-    "offersSharingShopKey": 1286,
-    "shopKeyCards": 321,
+    "eanGroupsSeen": 55,
+    "offersSharingShopKey": 1278,
+    "shopKeyCards": 320,
     "offersMatchedByMap": 0,
     "mapGroupsMerged": 0,
-    "reviewOffers": 1273,
-    "brandsBefore": 42,
-    "brandsAfter": 40,
+    "reviewOffers": 1269,
+    "brandsBefore": 43,
+    "brandsAfter": 41,
     "materialsBefore": 52,
     "materialsAfter": 52,
     "colorsBefore": 71,
@@ -29,8 +29,8 @@
       "ean-material-conflict": 20,
       "ean-weight-conflict": 2,
       "form-param-disagrees": 8,
-      "missing-color": 352,
-      "missing-diameter": 959,
+      "missing-color": 351,
+      "missing-diameter": 956,
       "missing-material": 67
     }
   },
@@ -96,33 +96,6 @@
       ]
     },
     {
-      "cardId": "ean:5903707918584",
-      "title": "Professional Lab · PETG · žlutá · 1 kg · 1,75 mm · cívka",
-      "ean": "5903707918584",
-      "shops": [
-        "3dfil",
-        "filamenty-brno",
-        "materialpro3d"
-      ],
-      "offers": [
-        {
-          "offerId": "3dfil:3514",
-          "shopId": "3dfil",
-          "productName": "PROF. LAB | PETG | Žlutá | 1.75mm | 1kg"
-        },
-        {
-          "offerId": "filamenty-brno:FG-P34-E1",
-          "shopId": "filamenty-brno",
-          "productName": "Filament Professional Lab PETG 1,75 mm 1 kg, Žlutá FG-P34-E1"
-        },
-        {
-          "offerId": "materialpro3d:PETG175PL1YW",
-          "shopId": "materialpro3d",
-          "productName": "PETG filament 1,75 mm žlutý Professional Lab 1 kg"
-        }
-      ]
-    },
-    {
       "cardId": "ean:5903707918607",
       "title": "Professional Lab · PETG · stříbrná · 1 kg · 1,75 mm · cívka",
       "ean": "5903707918607",
@@ -146,6 +119,33 @@
           "offerId": "materialpro3d:PETG175PL1SR",
           "shopId": "materialpro3d",
           "productName": "PETG filament 1,75 mm stříbrný Professional Lab 1 kg"
+        }
+      ]
+    },
+    {
+      "cardId": "ean:5903707923663",
+      "title": "Professional Lab · PETG · olivově zelená / zelená · 1 kg · 1,75 mm · cívka",
+      "ean": "5903707923663",
+      "shops": [
+        "3dfil",
+        "filamenty-brno",
+        "materialpro3d"
+      ],
+      "offers": [
+        {
+          "offerId": "3dfil:3513",
+          "shopId": "3dfil",
+          "productName": "PROF. LAB | PETG | Olivově zelená | 1.75mm | 1kg"
+        },
+        {
+          "offerId": "filamenty-brno:FG-P195-E1",
+          "shopId": "filamenty-brno",
+          "productName": "Filament Professional Lab PETG 1,75 mm 1 kg, Olivově zelená FG-P195-E1"
+        },
+        {
+          "offerId": "materialpro3d:PETG175PL1OGN",
+          "shopId": "materialpro3d",
+          "productName": "PETG filament 1,75 mm olivově zelený Professional Lab 1 kg"
         }
       ]
     }
@@ -235,12 +235,10 @@
       "ean": "5903707918584",
       "status": "merged",
       "shops": [
-        "3dfil",
         "filamenty-brno",
         "materialpro3d"
       ],
       "offerIds": [
-        "3dfil:3514",
         "filamenty-brno:FG-P34-E1",
         "materialpro3d:PETG175PL1YW"
       ],
@@ -390,19 +388,6 @@
       "reasons": []
     },
     {
-      "ean": "5903707919000",
-      "status": "merged",
-      "shops": [
-        "3dfil",
-        "filamenty-brno"
-      ],
-      "offerIds": [
-        "3dfil:4746",
-        "filamenty-brno:FG-P76-E1"
-      ],
-      "reasons": []
-    },
-    {
       "ean": "5903707919048",
       "status": "merged",
       "shops": [
@@ -453,15 +438,15 @@
       ]
     },
     {
-      "ean": "5903707920532",
+      "ean": "5903707920594",
       "status": "blocked",
       "shops": [
         "3dfil",
         "filamenty-brno"
       ],
       "offerIds": [
-        "3dfil:2398",
-        "filamenty-brno:FG-P103-E1"
+        "3dfil:2866",
+        "filamenty-brno:FG-P109-E1"
       ],
       "reasons": [
         "ean-conflict",
@@ -469,9 +454,9 @@
       ],
       "offers": [
         {
-          "offerId": "3dfil:2398",
+          "offerId": "3dfil:2866",
           "shopId": "3dfil",
-          "productName": "PROF. LAB | Pla Dual Silk | Černá-modrá | 1.75mm | 1kg",
+          "productName": "PROF. LAB | Pla Silk | Rainbow | 1.75mm | 1kg",
           "reasons": [
             "ean-conflict",
             "ean-material-conflict",
@@ -479,9 +464,9 @@
           ]
         },
         {
-          "offerId": "filamenty-brno:FG-P103-E1",
+          "offerId": "filamenty-brno:FG-P109-E1",
           "shopId": "filamenty-brno",
-          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1",
+          "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
           "reasons": [
             "ean-conflict",
             "ean-material-conflict"
@@ -1546,6 +1531,16 @@
       ]
     },
     {
+      "offerId": "3dfil:1191",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PLA Matte | Červená \"Dark\" | 1.75mm | 1kg | Refill",
+      "ean": "8594233085283",
+      "cardId": "offer:3dfil:1191",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:1192",
       "shopId": "3dfil",
       "productName": "BAMBU LAB | PLA Matte | Hnědá \"Dark\" | 1.75mm | 1kg | Refill",
@@ -2163,16 +2158,6 @@
       "productName": "ERYONE | Pla Matte | Multicolor / Káva-khaki-bílá | 1.75mm | 1kg",
       "ean": "8594233080035",
       "cardId": "offer:3dfil:1528",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:1529",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | Rapid PETG | White | 1.75mm | 1kg",
-      "ean": "8594233081209",
-      "cardId": "offer:3dfil:1529",
       "reasons": [
         "missing-diameter"
       ]
@@ -3681,8 +3666,6 @@
       "ean": "5903707920532",
       "cardId": "offer:3dfil:2398",
       "reasons": [
-        "ean-conflict",
-        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -4431,6 +4414,8 @@
       "ean": "5903707920594",
       "cardId": "offer:3dfil:2866",
       "reasons": [
+        "ean-conflict",
+        "ean-material-conflict",
         "missing-diameter"
       ]
     },
@@ -5775,16 +5760,6 @@
       "productName": "PROF. LAB | PETG | Olivově zelená | 1.75mm | 1kg",
       "ean": "5903707923663",
       "cardId": "ean:5903707923663",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:3514",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | Žlutá | 1.75mm | 1kg",
-      "ean": "5903707918584",
-      "cardId": "ean:5903707918584",
       "reasons": [
         "missing-diameter"
       ]
@@ -8194,17 +8169,6 @@
       ]
     },
     {
-      "offerId": "3dfil:4451",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PLA | Marble Concrete | 1.75mm | 1kg",
-      "ean": "5903707923151",
-      "cardId": "offer:3dfil:4451",
-      "reasons": [
-        "missing-color",
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4452",
       "shopId": "3dfil",
       "productName": "PROF. LAB | PLA | Marble Brick Red | 1.75mm | 1kg",
@@ -8803,6 +8767,16 @@
       ]
     },
     {
+      "offerId": "3dfil:4680",
+      "shopId": "3dfil",
+      "productName": "BAMBU LAB | PLA Metal | Iron Gray Metallic | 1.75mm | 1kg | Spool",
+      "ean": "8594233089960",
+      "cardId": "offer:3dfil:4680",
+      "reasons": [
+        "missing-diameter"
+      ]
+    },
+    {
       "offerId": "3dfil:4681",
       "shopId": "3dfil",
       "productName": "PROF. LAB | PLA Luminuous | Yellow | 1.75mm | 1kg",
@@ -8967,7 +8941,7 @@
       "shopId": "3dfil",
       "productName": "PROF. LAB | PLA | Purple | 1.75mm | 1kg",
       "ean": "5903707919000",
-      "cardId": "ean:5903707919000",
+      "cardId": "offer:3dfil:4746",
       "reasons": [
         "missing-diameter"
       ]
@@ -9193,26 +9167,6 @@
       ]
     },
     {
-      "offerId": "3dfil:4845",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | PETG HF | Black | 1.75mm | 1kg",
-      "ean": "8595749100163",
-      "cardId": "offer:3dfil:4845",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4846",
-      "shopId": "3dfil",
-      "productName": "ELEGOO | PETG HF | White | 1.75mm | 1kg",
-      "ean": "8595749100170",
-      "cardId": "offer:3dfil:4846",
-      "reasons": [
-        "missing-diameter"
-      ]
-    },
-    {
       "offerId": "3dfil:4847",
       "shopId": "3dfil",
       "productName": "ELEGOO | PETG HF | Brown | 1.75mm | 1kg",
@@ -9340,17 +9294,6 @@
       "productName": "PROF. LAB | PETG | Transparent Blue | 1.75mm | 1kg",
       "ean": null,
       "cardId": "offer:3dfil:4899",
-      "reasons": [
-        "missing-color",
-        "missing-diameter"
-      ]
-    },
-    {
-      "offerId": "3dfil:4902",
-      "shopId": "3dfil",
-      "productName": "PROF. LAB | PETG | Transparent Green | 1.75mm | 1kg",
-      "ean": "5903707923694",
-      "cardId": "offer:3dfil:4902",
       "reasons": [
         "missing-color",
         "missing-diameter"
@@ -10987,10 +10930,10 @@
       ]
     },
     {
-      "offerId": "filamenty-brno:FG-P103-E1",
+      "offerId": "filamenty-brno:FG-P109-E1",
       "shopId": "filamenty-brno",
-      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný modro-černá FG-P103-E1",
-      "ean": "5903707920532",
+      "productName": "Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1",
+      "ean": "5903707920594",
       "cardId": "shop:filamenty-brno:Professional%20Lab**PLA*v%C3%ADcebarevn%C3%A1*1000*1.75*spool",
       "reasons": [
         "ean-conflict",
@@ -11272,6 +11215,18 @@
       ]
     },
     {
+      "offerId": "materialpro3d:AK-AK8208",
+      "shopId": "materialpro3d",
+      "productName": "AK Interactive Component Modeling Putty AK8208 GREEN POWER 2 (2x10cm)",
+      "ean": "8435568301689",
+      "cardId": "offer:materialpro3d:AK-AK8208",
+      "reasons": [
+        "missing-color",
+        "missing-diameter",
+        "missing-material"
+      ]
+    },
+    {
       "offerId": "materialpro3d:ASA175FM75GYBE",
       "shopId": "materialpro3d",
       "productName": "ASA Extrafill \"Grey Blue\" 1,75 mm 3D filament 750 g Fillamentum",
@@ -11337,16 +11292,6 @@
       "productName": "BVOH filament 1,75 mm natural Fiberlogy 0,5 kg",
       "ean": "5902560999631",
       "cardId": "offer:materialpro3d:BVOH175FB05NL",
-      "reasons": [
-        "missing-material"
-      ]
-    },
-    {
-      "offerId": "materialpro3d:CLN175SF33NL",
-      "shopId": "materialpro3d",
-      "productName": "CLEAN filament přírodní 1,75 mm Smartfil 330 g",
-      "ean": "8434000004461",
-      "cardId": "offer:materialpro3d:CLN175SF33NL",
       "reasons": [
         "missing-material"
       ]
