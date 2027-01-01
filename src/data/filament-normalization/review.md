@@ -7,34 +7,34 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 | | počet |
 | --- | ---: |
-| nabídky | 3364 |
-| dlaždice dřív (materiál + barva + hmotnost) | 719 |
-| dlaždice teď | 2359 |
-| nabídky spojené podle EAN | 91 |
-| z toho mezi obchody | 77 |
-| skupiny EAN mezi obchody spojené / nespojené | 37 / 11 |
-| skupiny EAN spojené | 44 |
-| skupiny EAN viděné a nespojené | 11 |
-| nabídky na společné dlaždici v jednom obchodě | 1278 |
+| nabídky | 3342 |
+| dlaždice dřív (materiál + barva + hmotnost) | 717 |
+| dlaždice teď | 2340 |
+| nabídky spojené podle EAN | 89 |
+| z toho mezi obchody | 75 |
+| skupiny EAN mezi obchody spojené / nespojené | 36 / 9 |
+| skupiny EAN spojené | 43 |
+| skupiny EAN viděné a nespojené | 9 |
+| nabídky na společné dlaždici v jednom obchodě | 1277 |
 | nabídky spojené podle mapy | 0 |
 | skupiny mapy spojené | 0 |
-| nabídky v revizi | 1269 |
-| značky před aliasem / po aliasu | 43 / 41 |
-| materiály před aliasem / po aliasu | 52 / 52 |
-| barvy před aliasem / po aliasu | 71 / 71 |
+| nabídky v revizi | 1248 |
+| značky před aliasem / po aliasu | 42 / 40 |
+| materiály před aliasem / po aliasu | 51 / 51 |
+| barvy před aliasem / po aliasu | 70 / 70 |
 
 ## Důvody revize
 
 | důvod | nabídek |
 | --- | ---: |
-| missing-diameter | 956 |
-| missing-color | 351 |
-| missing-material | 67 |
-| ean-conflict | 22 |
-| ean-material-conflict | 20 |
-| form-param-disagrees | 8 |
+| missing-diameter | 938 |
+| missing-color | 347 |
+| missing-material | 66 |
+| ean-conflict | 18 |
+| ean-material-conflict | 16 |
 | ean-brand-conflict | 2 |
 | ean-weight-conflict | 2 |
+| form-param-disagrees | 2 |
 
 ## EAN přes víc obchodů
 
@@ -55,7 +55,7 @@ Klíč je značka, materiál, barva, hmotnost, průměr a balení. Produktová �
 
 ## Příklad rozdělené dlaždice
 
-Původní klíč `pla||1000`: 143 nabídek, 20 značek.
+Původní klíč `pla||1000`: 142 nabídek, 20 značek.
 - `offer:3dfil:447` — 3DPower · PLA · neuvedeno · 1 kg · cívka (3dfil, 3DPOWER | PLA | Tyrkysová | 1.75mm | 1kg)
 - `offer:materialpro3d:PLA175AP1HYT` — Aurapol · PLA · neuvedeno · 1 kg · 1,75 mm · cívka (materialpro3d, PLA filament medový semitransparentní 1,75 mm Aurapol 1 kg)
 - `offer:3dfil:1003` — Bambu Lab · PLA · neuvedeno · 1 kg · refill (3dfil, BAMBU LAB | PLA BASIC | Blue Grey | 1.75mm | 1kg | Refill)
@@ -64,8 +64,6 @@ Původní klíč `pla||1000`: 143 nabídek, 20 značek.
 
 - EAN 5903707918706 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4877 (PROF. LAB | PLA+ | Black | 1.75mm | 1kg); filamenty-brno:FG-P46-E1 (Filament Professional Lab PLA+ 1,75 mm 1 kg, Černá FG-P46-E1)
 - EAN 5903707920525 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2399 (PROF. LAB | Pla Dual Silk | Černá-fialová | 1.75mm | 1kg); filamenty-brno:FG-P102-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Dvoubarevný černě-fialová FG-P102-E1)
-- EAN 5903707920594 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:2866 (PROF. LAB | Pla Silk | Rainbow | 1.75mm | 1kg); filamenty-brno:FG-P109-E1 (Filament Professional Lab PLA Silk 1,75 mm 1 kg, Duhová FG-P109-E1)
-- EAN 5903707922192 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4092 (PROF. LAB | PLA-CF | Black | 1.75mm | 1kg); filamenty-brno:FG-P129-E1 (Filament Professional Lab PLA-CF Carbon Fiber 1,75 mm 1 kg, Černá FG-P129-E1)
 - EAN 5903707923168 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4452 (PROF. LAB | PLA | Marble Brick Red | 1.75mm | 1kg); filamenty-brno:FG-P182-E1 (Filament Professional Lab PLA 1,75 mm 1 kg, Cihlová FG-P182-E1)
 - EAN 5903707923922 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:3653 (PROF. LAB | PETG-CF | Blue | 1.75mm | 1kg); filamenty-brno:FG-P209-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Modrá FG-P209-E1)
 - EAN 5903707923939 — 3dfil, filamenty-brno — ean-conflict, ean-material-conflict — 3dfil:4030 (PROF. LAB | PETG-CF | Red | 1.75mm | 1kg); filamenty-brno:FG-P210-E1 (Filament Professional Lab PETG+CF 1,75 mm 1 kg, Červená FG-P210-E1)
